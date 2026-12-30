@@ -31,8 +31,14 @@ December 2026.
 4. Give the strips to a reader, person or program, with `tools/reader_instructions.txt`.
 5. `python3 tools/check_text.py --dir work/out 07`
 
+## Volume 7: entries and translation
+
+1. **Corrections.** Programs looked for places that might be misread: words in no word list, quotations and citations that do not fit the Tipiṭaka text, impossible letters. An AI model then looked at the scan at each place. Only what the scan shows was changed (157 misreadings). Mistakes of the print are kept and listed in `notes/07.csv`.
+2. **Entries.** A program divides the corrected text into entries, meanings, examples and citations. Places where it went wrong were set by hand. After each run it compares all letters of the entries with the page text.
+3. **Translation.** An AI model translated the Burmese parts by the rules in `docs/translation.md`. A second AI model read all long entries, the short ones with a doubt or warning, and 7% of the other short ones. Programs check brackets, numbers, terms taken over from the book, and that nothing is missing.
+
+No person has reviewed the corrections, the entries or the translation.
+
 ## Planned next
 
-1. Corrections: words that are in no word list, citations that do not match the Tipiṭaka text, unreadable signs.
-2. Entries, one record for each headword, with volume and page. Volume 7 first.
-3. English translation of the Burmese parts. Pāḷi and citations stay as they are.
+The same three steps for the other volumes.

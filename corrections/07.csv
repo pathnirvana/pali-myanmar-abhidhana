@@ -1,0 +1,534 @@
+scan_page,strip,line,kind,old,new,reason,who
+62,L3,3,misread,အနုကဎန,အနုကဍ္ဎန,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+62,R1,5,misread,ဒဍ္ဎီကရဏ,ဒဠှီကရဏ,the scan has ဠှ,Claude
+64,R2,6,book,အဝသိဋ္ဌာ၊,အဝိသိဋ္ဌာ၊,"printed correction, scan page 849 F1 line 5",Claude
+64,R2,11,book,ဝပသမမေဝ,ဝူပသမမေဝ,"printed correction, scan page 849 F1 line 6",Claude
+64,R3,1,misread,အနုကဎန,အနုကဍ္ဎန,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+64,R3,3,misread,အနုကဎတိ,အနုကဍ္ဎတိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+64,R3,6,misread,အာကဎီယတိ,အာကဍ္ဎီယတိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+64,R3,8,misread,အာကဎတိ,အာကဍ္ဎတိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+64,R3,11,misread,အာကဎိတာနိ,အာကဍ္ဎိတာနိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+67,L3,8,book,ဝါတိ ဧတ္ထ ဝါ-,ဝါတိ ဝါ-,"printed correction, scan page 849 F1 line 7",Claude
+76,L3,5,book,အံ၊ဋီ၊၁။၃၀။,အံ၊ဋီ၊၁။၃၁။,"printed correction, scan page 849 F1 line 8",Claude
+88,L1,13,book,ထးပြိုင်မင်း,ထီးပြိုင်မင်း,"printed correction, scan page 849 F1 line 9",Claude
+88,R2,5,misread,ရွေဘလားဖုံး,ရွေတလားဖုံး,"the letter is တ with a very small break, not ဘ; the sign ှ is really not printed (ရွှေတလားဖုံး is meant)",Claude
+90,R3,4,misread,စကြဝဠာဘိုက်ပုံ,စကြဝဠာတိုက်ပုံ,worn တ: the break in the ring is much smaller than the opening of a ဘ,Claude
+94,R1,2,misread,ဋ္ဌ၊ ၃၉,ဋ္ဌ။ ၃၉,the top of a second stroke is there: a broken ။,Claude
+96,L3,1,misread,စက္ကာဘိဝုဎိကာမ,စက္ကာဘိဝုဍ္ဎိကာမ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+96,L3,1,misread,အဘိဝုဎိ,အဘိဝုဍ္ဎိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+96,L3,3,misread,စက္ကာဘိဝုဎိကာမာနံ,စက္ကာဘိဝုဍ္ဎိကာမာနံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+96,R3,7,book,ဂဏ္ဍိကော။,ဂဏ္ဋိကော။,"printed correction, scan page 849 F1 line 11",Claude
+105,R3,2,misread,၃▢၀,၃၀၀,"worn ၀, open on the right; the passage stands on page 300 of the sub-commentary",Claude
+107,R3,5,book,ဘဝန္တိ။ထေရ။၂၂၁။,ဘဝန္တိ။ထေရ။၂၂၀။,"printed correction, scan page 849 F2 line 1",Claude
+110,L1,3,misread,အနုကဎုန,အနုကဍ္ဎန,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+110,L1,6,book,[စက္ခုဒွါရိက+,[စက္ခုဒွါရိကာ+,"printed correction, scan page 849 F2 line 2",Claude
+115,R1,1,misread,မဟာသုငဏ္ဏ,မဟာသုဝဏ္ဏ,worn ဝ: only a small break low on the right; a true င is open about twice as wide,Claude
+115,R2,7,misread,ကြိုးကုတဲ,ကြိုးကုတ်,"the sign is the lower part of a broken ်, not ဲ",Claude
+120,R1,5,book,အဓိ-,အဓီ-,"printed correction, scan page 849 F2 line 3",Claude
+121,R3,7,misread,ငိသုဒ္ဓိ,ဝိသုဒ္ဓိ,"worn ဝ: only a small break on the right, the ends almost meet",Claude
+123,R2,9,book,မူလဋီ၊၁။၂၉။,မူလဋီ၊၁။၇၉။,"printed correction, scan page 849 F2 line 4",Claude
+125,L3,3,misread,သော၊,သော။,the top of a first stroke is there: a broken ။,Claude
+133,R1,5,book,စက္ခုပဿာဒ။,စက္ခုပသာဒ။,"printed correction, scan page 849 F2 line 5",Claude
+135,R1,3,misread,မ္မော၊,ဓမ္မာ၊,"the first sign is ဓ with a break on the right (straight bar inside), not ေ",Claude
+135,R3,2,misread,သောငဋ်,သောဝဋ်,"worn ဝ: thin print, only a small break on the right",Claude
+135,R3,4,misread,ဝဎေယျ,ဝဍ္ဎေယျ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+144,R2,10,misread,၁▢၈,၁၈၈,the figure is a ၈ without its right leg; the left leg is like that of the next ၈; the passage is on page 188,Claude
+145,L3,8,book,ကယိရာ။,ကရေယျ။,"printed correction, scan page 849 F3 line 1",Claude
+145,L3,11,book,ဝိဿဇ္ဇန္တော။,ဝိဿဇ္ဇေန္တော။,"printed correction, scan page 849 F3 line 2",Claude
+147,R3,1,misread,လျုပ်,လျပ်,"the sign is ျ with a hair-thin break at the foot, no ု; ှ is not printed (လျှပ် is meant)",Claude
+148,L3,1,misread,၂င၀,၂၀၀,"worn ၀, open on the right like the one in scan page 105 R3 line 2; the passage stands on page 200 of the commentary",Claude
+148,R1,6,book,စဏ္ဍိဏ္ဟဘာဝံ,စဏ္ဍိက္ကဘာဝံ,"printed correction, scan page 849 F3 line 3",Claude
+148,R3,5,misread,ငိ၊,ဝိ၊,worn ဝ: only a very small break on the right,Claude
+148,R3,6,misread,ပိ၊၃။,ဝိ၊၃။,a ဝ with a tiny break at the top; ပ is much wider open,Claude
+149,R2,5,book,ဣဒမ္ပိ,ဣဒံ ပန,"printed correction, scan page 849 F3 line 4",Claude
+149,R3,5,book,ကင်္ခါ။,ဝိ၊၂။၄၄၅။,"printed correction, scan page 849 F3 line 5",Claude
+149,R3,6,book,၂၅၈။ ( –,( –,"printed correction, scan page 849 F3 line 5",Claude
+153,R2,2,misread,ကြမ်းဘမ်း,ကြမ်းတမ်း,"worn တ: thin print with breaks on both sides, the left break is small",Claude
+161,R1,12,book,ဝိသုဒ္ဓိ၊ဋီ၊၂။၁၅၀။,ဝိသုဒ္ဓိ၊ဋီ၊၂။၁၅၁။,"printed correction, scan page 849 F3 line 6",Claude
+164,R2,2,misread,ပြီးစေတတဲ,ပြီးစေတတ်,"the sign is the lower part of a broken ်, not ဲ",Claude
+165,L2,10,misread,သဘော၊,သဘော။,the foot of a first stroke is there: a broken ။,Claude
+166,R1,2,book,ခေါ်သည်။),ခေါ်သည်။,"printed correction, scan page 849 F3 line 7",Claude
+166,R1,3,book,ဝိသုဒ္ဓိ၊၂။၂၉၀။,ဝိသုဒ္ဓိ၊၂။၂၉၁။,"printed correction, scan page 849 F3 line 8",Claude
+166,R1,4,book,၂။၄၅၆။,၂။၄၅၆။),"printed correction, scan page 849 F3 line 9",Claude
+167,R2,16,book,ပမာဏာနိ,ပရိမာဏာနိ,"printed correction, scan page 849 F3 line 10",Claude
+167,R3,2,book,ဝိပရိယာယဝသေန,ဝိပရိယယဝသေန,"printed correction, scan page 849 F3 line 11",Claude
+170,L1,13,book,သမာဓိဘေဒနိဒ္ဒေသေ။ဝိသုဒ္ဓိ၊,သမာဓိပ္ပဘေဒနိဒ္ဒေသေ။ဝိသုဒ္ဓိ၊,"printed correction, scan page 849 F3 line 12",Claude
+173,L1,2,book,စတုဂ္ဂုနေဏပိ,စတုဂ္ဂုဏေနပိ,"printed correction, scan page 849 F3 line 13",Claude
+173,L1,6,book,ပုန တေ စတ္တာရော (၄),(၄) ပုန တေ စတ္တာရော,"printed correction, scan page 849 F3 line 14",Claude
+176,R3,4,book,စတုတ္တိံသဝါရေ,စတုတ္တိံသတိဝါရေ,"printed correction, scan page 849 F3 line 15",Claude
+181,L3,5,book,ဒီ၊ဋ္ဌ၊၂။၁၁၆။,ဒီ၊ဋ္ဌ၊၂။၁၆၆။,"printed correction, scan page 849 F3 line 16",Claude
+182,L3,6,misread,စတုတ္ထဇ္ဈာနု,စဘုတ္ထဇ္ဈာနု,printed with ဘ,Claude
+185,L2,13,misread,ဇာံ၊ဋ္ဌ,ဇာ၊ဋ္ဌ,"only a small speck above ဇ, half the size of a real ံ and not a ring",Claude
+185,R1,1,book,ဝါ ဂဟေတဗ္ဗံ။,ဝါ....ဂဟေတဗ္ဗံ။,"printed correction, scan page 849 F3 line 17",Claude
+185,R1,2,book,ဝဇိရ။၁၇၉။,ဝဇိရ။၂၇၉။,"printed correction, scan page 850 F1 line 3",Claude
+187,L1,12,misread,စတုတ္ထသတ္ထာရံ,စဘုတ္ထသတ္ထာရံ,the scan has ဘ,Claude
+188,L3,6,book,၁။၃၀၃),၁။၃၃၀။),"printed correction, scan page 850 F1 line 4",Claude
+190,L1,11,misread,အဟံ့,အဟံ,"only a small speck below, smaller than a real ့ and not a ring",Claude
+191,R2,6,misread,စဘုဓမ္မ,စတုဓမ္မ,"worn တ: the break is small, about half the opening of a ဘ",Claude
+195,R1,8,book,ဝိ၊ဋ္ဌ၊၂။၉၈။,ဝိ၊ဋ္ဌ၊၂။၆၈။,"printed correction, scan page 850 F1 line 5",Claude
+197,R3,1,misread,ဂါမိ,ဂါမီ,the bar in the ring is faint,Claude
+202,L3,9,book,စတုပလတိပလဧက,စတုပလတိပလဒွိပလဧက,"printed correction, scan page 850 F1 line 6",Claude
+203,L1,8,book,ဓပါရိသုဒ္ဓိဝန္တံ,ဓပရိသုဒ္ဓိဝန္တံ,"printed correction, scan page 850 F1 line 7",Claude
+203,R1,11,misread,ဏ္ဟ,ဏ္ဌ,"the lower letter is ဌ, the same as in သဏ္ဌာန",Claude
+204,L2,14,book,ကေ....နိပဇ္ဇာတိ,ကေ....နိပဇ္ဇတီတိ,"printed correction, scan page 850 F1 line 8",Claude
+205,R2,11,book,ဧကသ္မိံ,ဧတသ္မိံ,"printed correction, scan page 850 F1 line 9",Claude
+207,R2,6,misread,မ္မေသမ္မု,ဓမ္မသမ္မု,"the first letter is ဓ with a small gap at the right, with the flat bar of ဓ; it is not ေ",Claude
+218,L2,9,book,သံ၊ဋ္ဌ၊၄။၃၀။,သံ၊ဋ္ဌ၊၃။၃၀။,"printed correction, scan page 850 F1 line 10",Claude
+218,L3,5,misread,ပိသုဒ္ဓိ,ဝိသုဒ္ဓိ,"the first letter is a round ring with a very narrow break at the top; ပ has a much wider opening, so this is a broken ဝ",Claude
+219,R3,8,book,(မ၊၃။၁၃၈။,(မ၊၁။၁၇၅။ မ၊၃။၁၃၈။,"printed correction, scan page 850 F2 line 1",Claude
+220,L2,10,book,ဝိ၊၃။၃၄၀-၉,ဝိ၊၃။၃၄၈-၉။,"printed correction, scan page 850 F2 line 2",Claude
+222,L3,11,book,။)စတုမာရာဘိဘူ,။)မာရာဘိဘူ ,"printed correction, scan page 850 F2 line 3",Claude
+224,L2,2,book,ဓာန်၊ဋီ။၁။,ဓာန်၊ဋီ။၈၁။,"printed correction, scan page 850 F2 line 4",Claude
+224,R2,11,misread,တတ္ထော,တတ္ထေဝ,"the last sign is not ာ: a piece of the left side of the ring is still there, so it is a broken ဝ",Claude
+226,L2,5,misread,ကာဠပက္ခစာတုဒ္ဒသီအဎရတ္တဃနဝနသဏ္ဍမေ,ကာဠပက္ခစာတုဒ္ဒသီအဍ္ဎရတ္တဃနဝနသဏ္ဍမေ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+226,L3,4,misread,ကာဠပက္ခစာတုဒ္ဒသီအဎရတ္တိဃန,ကာဠပက္ခစာတုဒ္ဒသီအဍ္ဎရတ္တိဃန,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+228,L3,1,book,စတုရင်္ဂသမန္နာဂတံ,ဝုတ္တစတုရင်္ဂသမန္နာဂတံ,"printed correction, scan page 850 F2 line 5",Claude
+228,R1,8,misread,ဃပဋလစ္ဆာဒနအဎရတ္တီနံ,ဃပဋလစ္ဆာဒနအဍ္ဎရတ္တီနံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+229,L1,5,book,အမဇ္ဈပါယကော,အမဇ္ဇပါယကော,"printed correction, scan page 850 F2 line 6",Claude
+230,R1,2,book,ဒန္တကဋ္ဌမ္ပိ။,ဒန္တကဋ္ဌန္တိ။,"printed correction, scan page 850 F2 line 7",Claude
+232,L2,1,misread,စဘု,စတု,worn တ,Claude
+233,L3,9,book,ကောဏောတ္ထောတိ,ကောဏတ္ထောတိ,"printed correction, scan page 850 F2 line 8",Claude
+236,L1,5,book,[စတုရဿ+,[စတုရဿာ+,"printed correction, scan page 850 F2 line 9",Claude
+238,L2,9,misread,ဒိယဎုကိလေသ,ဒိယဍ္ဎကိလေသ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+238,R3,12,book,ယောတ္တေန ဌိတော,ယောတ္တေန....ဌိတော,"printed correction, scan page 850 F2 line 10",Claude
+239,R2,7,book,ပု,ပု၊န,"printed correction, scan page 850 F2 line 11",Claude
+243,R3,9,book,လတော ဒွါ,လတောပိ ဒွါ,"printed correction, scan page 850 F2 line 12",Claude
+244,L2,10,book,သမန္တာ ဆ ဟုတွာ,သမန္တာ ဆ ဆ ဟုတွာ,"printed correction, scan page 850 F3 line 1",Claude
+249,R3,4,book,၃၈၈။,၃၀၈။,"printed correction, scan page 850 F3 line 2",Claude
+255,R1,5,book,ဝိသုဒ္ဓိ၊ဋီ၊၂။၂၁၅။,ဝိသုဒ္ဓိ၊ဋီ၊၂။၂၁၅။),"printed correction, scan page 850 F3 line 3",Claude
+256,L1,4,book,(ပု),(ပု၊န),"printed correction, scan page 850 F3 line 4",Claude
+261,R1,8,book,[စတု + သာလာ + ဒွါရ],[စတုသာလာ+ဒွါရ],"printed correction, scan page 850 F3 line 5",Claude
+265,L3,3,misread,ာရိ ံ,ာရိံ,the ံ stands a little apart in the print but belongs to the letter before it,Claude
+265,L3,8,book,မ၊ဋ္ဌ၊၃။၉၅။,မ၊ဋ္ဌ၊၄။၉၅။,"printed correction, scan page 850 F3 line 6",Claude
+266,L1,8,misread,္တိ ံ,္တိံ,the ံ stands a little apart in the print but belongs to the letter before it,Claude
+267,L1,6,misread,ာဓိ ံ,ာဓိံ,the ံ stands a little apart in the print but belongs to the letter before it,Claude
+267,R1,10,misread,“ကိ ံ,“ကိံ,the ံ stands a little apart in the print but belongs to the letter before it,Claude
+267,R2,2,misread,“ကိ ံ,“ကိံ,the ံ stands a little apart in the print but belongs to the letter before it,Claude
+267,R3,2,misread,“ကိ ံ,“ကိံ,the ံ stands a little apart in the print but belongs to the letter before it,Claude
+268,L2,1,misread,ုစိ ံ,ုစိံ,the ံ stands a little apart in the print but belongs to the letter before it,Claude
+269,L1,6,book,ကပ္ပုရံ,ကပ္ပူရံ,"printed correction, scan page 850 F3 line 7",Claude
+278,L1,6,book,ထေရ၊ဋ္ဌ၊၁။၁၁၁၊၂၅၁။,ထေရ၊ဋ္ဌ၊၁။၁၀၁၊၂၅၁။,"printed correction, scan page 850 F3 line 8",Claude
+278,L3,2,misread,စန္ဒကူးနိအနှစ်,စန္ဒကူးနီအနှစ်,two short ends of the bar of ီ can be seen at the left and right inside the ring; the middle of the bar is worn away,Claude
+280,L1,2,book,ဝေဒိတဗ္ဗာနိ။,ဒဋ္ဌဗ္ဗာနိ ဟောန္တိ။,"printed correction, scan page 850 F3 line 9",Claude
+280,L1,4,book,ဝိသုဒ္ဓိ၊၁။၄၁၉။,ဝိသုဒ္ဓိ၊ဋီ၊၁။၄၁၉။,"printed correction, scan page 850 F3 line 10",Claude
+283,R3,5,misread,ဝဎုမာနဿ,ဝဍ္ဎမာနဿ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+286,L3,4,misread,မှုံ,မုံ့,"below မ stand the dot ့ and ု, not ှ; မုံ့ is cake, as in 07-222-03",Claude
+287,L3,4,book,“မယှံ ဥပရိ စန္ဒော”တိ,“မယှံ ဥပရိ စန္ဒော၊ မယှံ ဥပရိ စန္ဒော”တိ,"printed correction, scan page 850 F3 line 11",Claude
+287,R2,12,misread,သာရက္ထ,သာရတ္ထ,"a worn line runs down through both letters: the ring of တ is broken at the top and the bottom, and the ထ below it is broken in the same place",Claude
+293,R2,4,book,ပတိပါဒယတီတိ,ပဋိပါဒယတီတိ,"printed correction, scan page 850 F3 line 13",Claude
+299,R1,9,misread,ဇန္ဒိမာ,စန္ဒိမာ,the letter has the upright bar of စ and a gap at the right; ဇ on this page has a small hook at the top and no bar,Claude
+300,L2,4,misread,လလျင်,လလျှင်,the scan has the small sign ှ under the letter,Claude
+302,R2,1,book,"စပဂေါ,","စပလော,","printed correction, scan page 851 F1 line 3",Claude
+304,L3,7,book, ၁၂၂။, (-၁၂၂။,"printed correction, scan page 851 F1 line 4",Claude
+305,R1,7,book,ဆိုသည်။,ဆိုသည်။],"printed correction, scan page 851 F1 line 5",Claude
+305,R3,8,misread,ကိံရ,ကိရ,the dark spot is a blot inside the ring of ိ; the book prints ံ as a separate dot to the right of the ring,Claude
+308,R3,6,misread,သဒးရေ,သားရေ,ာ with a blot on its right side; ဒ on this page has a different shape,Claude
+317,R3,13,book,သီ၊ဋီ၊သစ်၊၁။၂၇၁။,သီ၊ဋီ၊သစ်၊၁။၂၇၀။,"printed correction, scan page 851 F1 line 6",Claude
+319,R3,8,book,သုတ္တနိ။၃၆၀။ စရဏဝ၊,သုတ္တနိ။၃၆၁။ စရဏဝါ,"printed correction, scan page 851 F1 line 8",Claude
+320,R1,7,book,စရဏ(၂)ကြည့်။,စရဏ⟨၂⟩(က) ကြည့်။,"printed correction, scan page 851 F1 line 9",Claude
+321,R1,6,book,နေတ္တိ။၁၁၈။,နေတ္တိ။၁၁၀။,"printed correction, scan page 851 F1 line 10",Claude
+322,R2,3,book,ဇာ၊၂။၄၅။,ဇာ၊၂။၄။,"printed correction, scan page 851 F1 line 11",Claude
+323,L2,7,book,၃၂၃။စူဠနိ။၂၁၀။ဇာ၊ဋ္ဌ၊၄။၂၃၂။,၃၂၃။စူဠနိ။၂၀၀။ဇာ၊ဋ္ဌ၊၄။၂၃၂။,"printed correction, scan page 851 F2 line 1",Claude
+323,R2,2,book,၄၀၃။,၄၀၁။,"printed correction, scan page 851 F2 line 2",Claude
+323,R2,4,book,စူဠနိ၊ဋ္ဌ။၉၄။,စူဠနိ၊ဋ္ဌ။၉၂။,"printed correction, scan page 851 F2 line 3",Claude
+325,L3,3,book,သကာယ,သက္ကာယ-,"printed correction, scan page 851 F2 line 4",Claude
+326,L2,7,book,အံ၊၂။၂၂၊၃၅၂။,အံ၊၂။၂၅၊၃၅၂။,"printed correction, scan page 851 F2 line 5",Claude
+326,R1,8,book,ကီဠာယံ,ကီဠာယန္တိ,"printed correction, scan page 851 F2 line 6",Claude
+327,R2,5,book,ယထာကမ္မံ,ယထာကာမံ,"printed correction, scan page 851 F2 line 7",Claude
+327,R2,6,book,ပေတိ။,ပေသိ။,"printed correction, scan page 851 F2 line 7",Claude
+328,L3,11,book,၁၊၂၊၆၊၁၁,၁၊၂၊၆၊၁၀,"printed correction, scan page 851 F2 line 8",Claude
+329,L2,11,book,မဟာဝိဘင်္ဂေ,ဝိဘင်္ဂေ,"printed correction, scan page 851 F2 line 9",Claude
+329,R1,7,book,စရိတံ,စရိတန္တိ,"printed correction, scan page 851 F2 line 10",Claude
+334,R3,3,misread,အဎုဘုတ္တဘတ္တမ္ပိ,အဍ္ဎဘုတ္တဘတ္တမ္ပိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+335,L1,9,book,ဒီ၊ဋီ၊၁။၃၆၄။,ဒီ၊ဋီ၊၁။၃၉၄။,"printed correction, scan page 851 F3 line 1",Claude
+337,L3,3,book,၂။၁၅၉,၁။၁၅၆,"printed correction, scan page 851 F3 line 2",Claude
+337,R2,2,book,ဝုတ္တိံ,ဝုတ္တိ,"printed correction, scan page 851 F3 line 3",Claude
+337,R2,3,book,ပဝတ္တိံ,ပဝတ္တိ,"printed correction, scan page 851 F3 line 3",Claude
+343,R3,5,misread,အသဏ္ဟဟနတော,အသဏ္ဌဟနတော,the lower letter is the same as in သဏ္ဌာန (95:L2:1); it is ဌ. The same misreading stands in 344:R3:2,Claude
+344,R1,9,book,၃၉၅,၃၅၉,"printed correction, scan page 851 F3 line 4",Claude
+344,R3,2,misread,ဏ္ဟ,ဏ္ဌ,"the lower letter is ဌ, the same as in သဏ္ဌာန",Claude
+345,L1,9,book,မ၊ဋီ၊၃။၂၂၉။,မ၊ဋီ၊၃။၂၉၉။,"printed correction, scan page 851 F3 line 5",Claude
+345,L3,12,misread,အဂွတ္ထ ဝ္ဗက္မေ,အၐွတ္ထ ဝၖက္ၑေ,"the scan has ဂ with a dot inside (ၐ), the sign ၖ under ဝ, and ပ with a dot inside (ၑ) under က",Claude
+346,L1,8,book,+ကရ],+ကရ+အ],"printed correction, scan page 851 F3 line 6",Claude
+349,R1,6,misread,+ဉံ],+ဥံ],"the letter has the same shape as ဥ in ဥတ္တရ and in +ဥံ] of 388:L2:1, not the longer ဉ of ဉာဏ",Claude
+350,R1,3,book,(ပု),(န),"printed correction, scan page 851 F3 line 7",Claude
+351,L1,7,misread,“စာနတာ”,“စဝနတာ”,"the second letter is a round ဝ with a hair-thin break on the left, not the open ာ",Claude
+351,R1,7,misread,စငမာန,စဝမာန,the letter is a round ဝ with a very small break on the right; a real င is much more open,Claude
+351,R1,11,misread,+ဉံ],+ဥံ],the letter has the same shape as ဥ in ဥတ္တရ and in +ဥံ] of 388:L2:1,Claude
+352,R2,9,book,ဝိမတိ၊၁။၁၂၀။,ဝိမတိ၊၁။၁၀။,"printed correction, scan page 851 F3 line 8",Claude
+353,L2,1,book,ဇာ၊ဋ္ဌ၊၅။၄၂၆။,ဇာ၊ဋ္ဌ၊၅။၄၂၉။,"printed correction, scan page 851 F3 line 9",Claude
+355,L1,8,book,အောက်ပုဒ် ကြည့်။,စာဂဝန္တု-ကြည့်။,"printed correction, scan page 851 F3 line 10",Claude
+356,R1,7,book,သစ္စု-,သစ္စူ-,"printed correction, scan page 851 F3 line 11",Claude
+357,L3,9,book,အံ၊ဋ္ဌ၊၁။၃၉၈။,အံ၊ဋ္ဌ၊၁။၃၆၈။,"printed correction, scan page 851 F3 line 12",Claude
+359,R1,4,misread,ဏ္ဟ,ဏ္ဌ,"the lower letter is ဌ, the same as in သဏ္ဌာန",Claude
+360,L2,6,misread,ဏ္ဟ,ဏ္ဌ,"the lower letter is ဌ, the same as in သဏ္ဌာန",Claude
+364,R2,13,book,အံ၊ဋ္ဌ၊၁။၉၉။,အံ၊ဋ္ဌ၊၁။၆၉။,"printed correction, scan page 851 F3 line 13",Claude
+365,R1,12,book,ကြံစီတိုင်း,ကြံစည်တိုင်း,"printed correction, scan page 851 F3 line 14",Claude
+365,R3,2,book,မျှော်လင့်ဝါဆို,မြှော်လင့်ဝါဆို,"printed correction, scan page 852 F1 line 3",Claude
+369,L3,10,book,စာတုမာသိနီ။,စာတုမာသိနီ။],"printed correction, scan page 852 F1 line 4",Claude
+370,R2,5,misread,ဏ္ဟ,ဏ္ဌ,"the lower letter is ဌ, the same as in သဏ္ဌာန",Claude
+371,L1,1,misread,နိဂဏ္ဟ,နိဂဏ္ဌ,the lower letter is the same as in သဏ္ဌာန (95:L2:1) and နိဂဏ္ဌ (page 821); it is ဌ. The same misreading stands in 371:L2:1 and 370:R2:5,Claude
+371,L2,1,misread,ဏ္ဟ,ဏ္ဌ,"the lower letter is ဌ, the same as in သဏ္ဌာန",Claude
+375,R2,5,misread,ဝိရောစတိ,ဝိရောစတီ,the long sign is clear in the scan,Claude
+376,L2,5,book,တုယှ,တုယှံ,"printed correction, scan page 852 F1 line 6",Claude
+377,L3,4,book,ယောဇနာ။၄၈။,သမ္မော၊ယောဇနာ။၄၈။,"printed correction, scan page 852 F1 line 7",Claude
+380,L1,11,misread,ကော်မူ,တော်မူ,the scan has တ,Claude
+380,R2,4,misread,အာပဇ္ဇတီတ်,အာပဇ္ဇတီတိ,"the sign over the last တ is a ring with a small break, as wide as ိ; a real ် is much more open below",Claude
+381,L1,6,book,တတ်သော - မိန်းမ,တတ်သောမိန်းမ,"printed correction, scan page 852 F1 line 8",Claude
+381,R1,9,misread,ဝိ၊ဋ္ဌ၊၄၊၆၃။,ဝိ၊ဋ္ဌ၊၄။၆၃။,two strokes stand after ၄ in the scan,Claude
+384,L3,3,book,သုခိ,သုစိ,"printed correction, scan page 852 F1 line 9",Claude
+385,L3,3,misread,သုသောဏီ,သုဿောဏီ,the scan has ဿ,Claude
+385,R2,7,misread,မျက်နှာကျက်၊,မျက်နှာကျက်။,"after the thin first stroke the foot of a second stroke is left, at the distance usual in ။",Claude
+386,L1,8,book,သုနိတဓောတသတ္တိံ,သုနိသိတဓောတသတ္တိံ,"printed correction, scan page 852 F1 line 10",Claude
+386,L1,11,book,အဇ္ဈဂါ မေ,အဇ္ဇ ဂါမေ,"printed correction, scan page 852 F1 line 11",Claude
+386,R3,5,book,ဘိန္ဒိ,ဆိန္ဒိ,"printed correction, scan page 852 F2 line 1",Claude
+387,R1,1,book,အပ္ပသဒ္ဒါ,အပ္ပသဒ္ဒေါ,"printed correction, scan page 852 F2 line 2",Claude
+387,R1,10,book,(က),(၁) (က),"printed correction, scan page 852 F2 line 3",Claude
+388,L3,9,book,ထေရ၊ဋ္ဌ၊၁။၁၃၇။,(-ထေရ၊ဋ္ဌ၊၁။၁၃၇။,"printed correction, scan page 852 F2 line 4",Claude
+389,L3,10,book,စာလိတေ သန္ဓာ,စာလိတေ သာ သန္ဓာ,"printed correction, scan page 852 F2 line 5",Claude
+389,R3,12,book,ကျဲဖြန့်၏။,ကြဲဖြန့်၏။,"printed correction, scan page 852 F2 line 6",Claude
+391,R1,3,book,ကျဲဖြန့်ပြီ။,ကြဲဖြန့်ပြီ။,"printed correction, scan page 852 F2 line 7",Claude
+392,R2,9,book,စာဝိတဒိဝသော “ခိရယာဂုံ,စာဝိတဒိဝသေ “ခီရယာဂုံ,"printed correction, scan page 852 F2 line 8",Claude
+393,L1,10,book,စာဝေတိ။,စာဝေတိ,"printed correction, scan page 852 F2 line 9",Claude
+393,L2,6,book,ဘိက္ခုပိ,ဘိက္ခူပိ,"printed correction, scan page 852 F2 line 10",Claude
+393,R3,6,book,ဗန္ဓမောစနေပိ,ဗန္ဓနမောစနေပိ,"printed correction, scan page 852 F3 line 1",Claude
+393,R3,10,misread,နိက္ကဎိဿန္တိ,နိက္ကဍ္ဎိဿန္တိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+395,L3,4,misread,အာကဎနဝိကဎနယောဂ္ဂံ,အာကဍ္ဎနဝိကဍ္ဎနယောဂ္ဂံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+396,R1,7,book,အာစယမာနောတိ။,အာစမယမာနောတိ။,"printed correction, scan page 852 F3 line 2",Claude
+396,R3,4,book,ပတတိ။,ပပတိ။,"printed correction, scan page 852 F3 line 3",Claude
+396,R3,11,book,ပတ္တာဠကံ။,ပတ္တာဠှကံ။,"printed correction, scan page 852 F3 line 4",Claude
+398,R1,6,book,ဇာ၊၁။ ၈။,-ဇာ၊၁။၂၈။,"printed correction, scan page 852 F3 line 5",Claude
+399,L2,1,book,ဗြဟ္မစရိယံ,ဗြဟ္မစရိယဿ,"printed correction, scan page 852 F3 line 6",Claude
+399,R3,10,book,မေဏ္ဍကပဉှေ,မဏ္ဍကေ ပဉှေ,"printed correction, scan page 852 F3 line 7",Claude
+401,L1,6,book,ဘိက္ခုနီသံဃော၊,ဘိက္ခုနိသံဃော၊,"printed correction, scan page 852 F3 line 8",Claude
+403,R2,7,book,စိတကာယ (ဒီ၊ဋ္ဌ၊၁။၇)-,စိတကာယာ(ဒီ၊ဋ္ဌ၊၁။၇)တိ,"printed correction, scan page 852 F3 line 9",Claude
+403,R2,8,book,န္တိ ဝီ,ဝီ,"printed correction, scan page 852 F3 line 9",Claude
+406,L3,5,misread,တမျို-တဖုံ,တမျိုးတဖုံ,"there is no hyphen; the small arc is the top of the lower dot of a broken း, in the same place as in တမျိုးတဖုံ (406:R3:3)",Claude
+410,R2,13,misread,လူရုပ်,လူရပ်,the scan has no ု under ရ (compare အာရုံ in 406:L3:5); there is also no dot under လူ,Claude
+412,R2,8,book,စိတ္တသံကိလေသာဟတော။,စိတ္တသံကိလေသာဝဟတော။,"printed correction, scan page 852 F3 line 10",Claude
+413,L3,11,book,ပတီယန္တိ၊,ပတိယန္တိ၊,"printed correction, scan page 852 F3 line 11",Claude
+415,R1,1,book,မနောရမ္မံ,မနောရမံ,"printed correction, scan page 852 F3 line 12",Claude
+422,L3,3,book,တထာ ဟိ န,တထာ ဟိ သတိ န,"printed correction, scan page 852 F3 line 13",Claude
+431,L3,6,misread,စက္ကာဘိဝုဎိကာမာနံ,စက္ကာဘိဝုဍ္ဎိကာမာနံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+431,R3,2,misread,ဝုဎပဗ္ဗဇိ,ဝုဍ္ဎပဗ္ဗဇိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+439,R1,3,misread,ငိသုဒ္ဓိ၊,ဝိသုဒ္ဓိ၊,the letter is a round ဝ with a very small break on the right; a real င is much more open,Claude
+446,R2,1,book,–တုတ်,–တုပ်,"printed correction, scan page 852 F3 line 14",Claude
+463,L2,7,misread,စိတ္တဝုဎိ(ဒ္ဓိ)က,စိတ္တဝုဍ္ဎိ(ဒ္ဓိ)က,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+463,L2,7,misread,[စိတ္တဝုဎိ(,[စိတ္တဝုဍ္ဎိ(,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+463,L2,10,misread,ဝုဎိကရာတိ,ဝုဍ္ဎိကရာတိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+470,L1,1,book,မတာတိ ဝုစ္စန္တိ,မတာတိ န ဝုစ္စန္တိ,"printed correction, scan page 853 F1 line 3",Claude
+472,L1,1,book,သဒ္ဓါသဒိမ္ပယုတ္တဓမ္မဝသေန,သဒ္ဓါဒိသမ္ပယုတ္တဓမ္မဝသေန,"printed correction, scan page 853 F1 line 4",Claude
+480,L3,12,misread,ပါယံ့,ပါယံ,"under the letter is only a small solid speck, not the ring of a dot below; the ring above (ံ) is clear",Claude
+487,R3,5,book,မတ္တောတိပိ,မတ္တောတိ,"printed correction, scan page 853 F1 line 5",Claude
+490,R3,11,book,၁၅၆။,၁၅၉။,"printed correction, scan page 853 F1 line 6",Claude
+503,L1,11,misread,စိနိံသု-,စိနိံသု—,the scan has a long dash,Claude
+503,R3,2,book,ဣဋ္ဌကာယော,(က)ဣဋ္ဌကာယော,"printed correction, scan page 853 F1 line 7",Claude
+509,L1,12,book,ဝိရဝီတိ,ဝိဝရီတိ,"printed correction, scan page 853 F1 line 8",Claude
+509,L1,13,book,ဝိရဝတူ”တိ စိန္တာမတ္တေန ဝိရဝိ၊,ဝိဝရတူ”တိ စိန္တာမတ္တေန ဝိဝရိ၊,"printed correction, scan page 853 F1 line 8",Claude
+510,L2,4,misread,ဧတေနာတဲ,ဧတေနာတိ,"the sign above is a ring open at the top, a damaged ိ; ဲ is a slanting stroke in this book",Claude
+511,L2,1,misread,စိန္တာမယဉာဏသံဝဎိုတ,စိန္တာမယဉာဏသံဝဍ္ဎိတ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+511,L2,2,misread,သံဝဎိုတ,သံဝဍ္ဎိတ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+511,L2,4,misread,စိန္တာမယဉာဏသံဝဎိုတတ္တာ,စိန္တာမယဉာဏသံဝဍ္ဎိတတ္တာ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+518,L1,6,book,စိပိဋနာသိကော,စိပိဋနာသိကောတိ,"printed correction, scan page 853 F2 line 2",Claude
+527,L3,4,misread,ဇာတသံဝဎောပိ,ဇာတသံဝဍ္ဎောပိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+529,L2,6,misread,ပတ္ထိတံ,ပတ္ထီတံ,the scan has ီ,Claude
+529,L2,6,book,ပတ္ထီတံ,ပတ္ထိတံ,"printed correction, scan page 853 F2 line 3",Claude
+530,R2,6,book,စိရပါရိဝုတ္ထတာယ,စိရပရိဝုတ္တတာယ,"printed correction, scan page 853 F2 line 4",Claude
+530,R2,13,book,စက္ကဝတ္တိ မဟပ္ဖလော။,စက္ကဝတ္တီ မဟဗ္ဗလော။,"printed correction, scan page 853 F2 line 5",Claude
+531,L2,6,book,သဝန-,ဝသန-,"printed correction, scan page 853 F2 line 6",Claude
+532,L1,6,book,ဒီဃမဒ္ဓါနံ,ဒုက္ခေဟေဝ ဒီဃမဒ္ဓါနံ,"printed correction, scan page 853 F2 line 7",Claude
+534,R3,3,book,ပုဗ္ဗသံနိဝါသေနာတိ,ပုဗ္ဗသန္နိဝါသေနာတိ,"printed correction, scan page 853 F2 line 8",Claude
+535,L3,7,book,ခင်-မင်-ရင်းနှီးအပ်သော။,ခင်မင်-ရင်းနှီး-အပ်သော။,"printed correction, scan page 853 F2 line 9",Claude
+536,L2,1,book,(ထီ),(တိ),"printed correction, scan page 853 F2 line 10",Claude
+537,L1,10,book,စိရာယတိ⟨၁⟩,စိရာယတိ⟨၂⟩,"printed correction, scan page 853 F2 line 11",Claude
+539,R3,5,misread,ဝဎုတိ,ဝဍ္ဎတိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+541,R3,1,book,စီရိ+အ+ဤ၊ဒီဃ,စိရိ+အ+ဤ၊ ဒီဃ,"printed correction, scan page 853 F2 line 12",Claude
+551,L3,13,book,နိဿဋ္ဌစီဝရဒါနေပိ,နိဿဋ္ဌစီဝရဿ ဒါနေပိ,"printed correction, scan page 853 F2 line 13",Claude
+559,R1,5,misread,စီဝရဝဎုက,စီဝရဝဍ္ဎက,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+559,R1,5,misread,+ဝဎုက],+ဝဍ္ဎက],the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+559,R1,7,misread,စီဝရဝဎုကံ,စီဝရဝဍ္ဎကံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+559,R3,7,misread,ညာတဗ္ဗန္တိ,ဉာတဗ္ဗန္တိ,the scan has ဉ,Claude
+564,L2,7,book,စစ္စု,စစ္စ,"printed correction, scan page 853 F2 line 14",Claude
+564,R1,4,misread,ဖွဲ့ဖွဲ့,ဖွဲဖွဲ,no ring of a dot below under either letter; only a tiny speck beside the second ွ. ဖွဲဖွဲ is printed at 565:L2:4,Claude
+565,R3,4,book,ထ,ထီ,"printed correction, scan page 853 F2 line 15",Claude
+565,R3,11,misread,ဒဏ္ဍံ,ဒဠှံ,the scan has ဠှ,Claude
+566,R1,1,book,ဝိ၊ဋ္ဌ၊၃။၂၄၃။,ဝိ၊ဋ္ဌ၊၃။၂၄၉။,"printed correction, scan page 853 F3 line 1",Claude
+568,L3,9,book,] စကားပြေ,] စကားပြေကျမ်း၊ စကားပြေ,"printed correction, scan page 853 F3 line 2; put before the word, which the next line needs",Claude
+568,R3,3,book,ပဝတ္တေတွာ,ပဝတ္တော,"printed correction, scan page 853 F3 line 3",Claude
+569,L2,5,book,နီတိ။ဓာ။၃၂၀။,နီတိ၊ဓာ။၃၀၂။,"printed correction, scan page 853 F3 line 4",Claude
+569,L3,4,book,ပိတွာ,တ္တာ,"printed correction, scan page 853 F3 line 5",Claude
+570,L2,2,book,သတ္တတ္တာ,သက္ကတ္တာ,"printed correction, scan page 853 F3 line 6",Claude
+570,L2,10,book,စုတိ,စုတီ,"printed correction, scan page 853 F3 line 7",Claude
+570,R1,13,book,ကင်္ခါ၊ဋီ၊သစ်။၂၂၇။,ကင်္ခါ၊ဋီ၊သစ်။၂၂၆။,"printed correction, scan page 853 F3 line 8",Claude
+572,L2,12,book,ဘာဝဿ,ဘဝဿ,"printed correction, scan page 853 F3 line 9",Claude
+572,R2,5,book,စုတိနိရောဓာ၊,စုတိနိရောဓော၊,"printed correction, scan page 853 F3 line 10",Claude
+574,R1,5,book,မ၊ဋ္ဌ၊၄။၂၃၃။,မ၊ဋ္ဌ၊၄။၂၃၂။,"printed correction, scan page 853 F3 line 11",Claude
+574,R1,8,book,ဥပပါတနဉ္စ။,ဥပပတနဉ္စ။,"printed correction, scan page 853 F3 line 12",Claude
+575,L1,1,book,ဘဂဝတော ပါဠိ,ဘဂဝတော ဝသေန ပါဠိ,"printed correction, scan page 854 F1 line 3",Claude
+575,L2,8,book,ဧဝရူပေတိ စုတူ,ဧဝရူပေတိ န စုတူ,"printed correction, scan page 854 F1 line 4",Claude
+576,L2,3,book,ပဋိဝေဓနဝသေန,ပဋိသေဓနဝသေန,"printed correction, scan page 854 F1 line 5",Claude
+578,L3,11,book,သာရတ္ထ၊၁။၃၁၁။,သာရတ္ထ၊၂။၃၁၁။,"printed correction, scan page 854 F2 line 1",Claude
+578,L3,14,book,အဘိ၊ဋ္ဌ၊၃။၃၉၇။,အဘိ၊ဋ္ဌ၊၃။၄၉၇။,"printed correction, scan page 854 F2 line 2",Claude
+579,R2,9,book,ဋ္ဌ၊၁။၅၀။,ဋ္ဌ၊၁။၅၈။,"printed correction, scan page 854 F2 line 3",Claude
+580,L1,6,book,နာယံ....,နာယ....,"printed correction, scan page 854 F2 line 4",Claude
+582,R2,6,book,ဝိ၊ဋ္ဌ၊,ဝိ၊၁။၂၀၃။ (-ဝိ၊ဋ္ဌ၊,"printed correction, scan page 854 F2 line 5",Claude
+582,R2,7,book,(–ဇာ၊,ဇာ၊,"printed correction, scan page 854 F2 line 5",Claude
+584,R3,5,book,ဇာလေ,ဗာလေ,"printed correction, scan page 854 F2 line 6",Claude
+587,L1,4,book,ကာကဂဠိယောပိ,ကာဠဝဠိယောပိ,"printed correction, scan page 854 F2 line 7",Claude
+587,L1,8,misread,ဥပဎုဘာဂတောပိ,ဥပဍ္ဎဘာဂတောပိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+587,L1,8,misread,ဥပဎုံ,ဥပဍ္ဎံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+587,L3,9,misread,ဏ္ဟ,ဏ္ဌ,"the lower letter is ဌ, the same as in သဏ္ဌာန",Claude
+588,L2,6,book,သီ၊ဋီ၊သစ်၊၁။၁၇၀။,သီ၊ဋီ၊သစ်၊၁။၇၀။,"printed correction, scan page 854 F2 line 8",Claude
+589,L2,7,book,ဘာတရာ,ဘာတရော,"printed correction, scan page 854 F2 line 9",Claude
+589,L2,14,book,စူဠကာဠပဗ္ဗတံ.... မဟာကာဠပဗ္ဗတံ,စူဠကာဠပဗ္ဗတံ မဟာကာဠပဗ္ဗတံ...,"printed correction, scan page 854 F2 line 10",Claude
+593,L1,2,book,ဒါရူ-,ဒါရု-,"printed correction, scan page 854 F2 line 11",Claude
+593,L1,3,book,ဒကာနိ,ဒကာဒီနိ,"printed correction, scan page 854 F2 line 11",Claude
+594,L3,10,book,ဓုရသရေ,ဓုရဃရေ,"printed correction, scan page 854 F2 line 12",Claude
+596,L1,9,book,ဇဇ္ဇရီပုပ္ဖံ,ဇဇ္ဈရီပုပ္ဖံ,"printed correction, scan page 854 F2 line 13",Claude
+601,L3,5,misread,လင်္ကျာ,လကျ်ာ,"the scan has the killed က with ျ, as in the other places of this word (right side)",Claude
+602,L3,3,book,ဥပဋ္ဌာတိ။,ဥပဋ္ဌာသိ။,"printed correction, scan page 854 F2 line 14",Claude
+602,L3,8,book,ပဿန္တော,ပဿန္တေ,"printed correction, scan page 854 F2 line 15",Claude
+604,R3,2,book,ဒေဝပုတ္တော,ဒေဝပုတ္တောတိ,"printed correction, scan page 854 F2 line 16",Claude
+605,L2,6,book,ပတိဋ္ဌာတိ။,ပတိဋ္ဌာသိ။,"printed correction, scan page 854 F2 line 16",Claude
+606,L1,13,book,အာဟရာပေတိ။,အာဟရာပေသိ။,"printed correction, scan page 854 F2 line 19",Claude
+606,L2,2,book,တမ္ဗဒီပေ,တမ္ဗပဏ္ဏိဒီပေ,"printed correction, scan page 854 F2 line 20",Claude
+606,L2,6,book,ပညပေတွာ,ပညာပေတွာ,"printed correction, scan page 854 F3 line 1",Claude
+606,L3,4,book,၅။၄၀၀။,၅။၄၈၀။,"printed correction, scan page 854 F3 line 2",Claude
+607,L1,5,book,အဋ္ဌုပ္ပတ္တိတော,အဋ္ဌုပ္ပတ္တိကော,"printed correction, scan page 854 F3 line 3",Claude
+608,R2,6,book,နိင်္ကပေါဏ္ဏကပဓာနဃရဝါသီ,နိင်္ကပေါဏ္ဏပဓာနဃရဝါသီ,"printed correction, scan page 854 F3 line 4",Claude
+609,L1,15,book,ဝိဟရန္တော,ဝိဟရန္တေ,"printed correction, scan page 854 F3 line 5",Claude
+613,R1,9,book,ထူပိကတံ,ထူပီကတံ,"printed correction, scan page 854 F3 line 6",Claude
+613,R2,1,book,ဧတေန ကရောန္တိ,ဧတေ န ကရောန္တိ,"printed correction, scan page 854 F3 line 7",Claude
+613,R2,2,book,မညတိ,မညတီ,"printed correction, scan page 854 F3 line 8",Claude
+613,R2,4,book,ပုစ္ဆေယျ,ပုစ္ဆတိ,"printed correction, scan page 854 F3 line 9",Claude
+613,R2,5,book,၂။၃၀၄။,၂။၂၃၀။,"printed correction, scan page 854 F3 line 10",Claude
+613,R2,6,book,၂။၂၃၀။,၂။၃၀၄။,"printed correction, scan page 855 F1 line 3",Claude
+613,R2,16,book,တေ နံ,ထေနံ,"printed correction, scan page 855 F1 line 4",Claude
+614,L1,4,book,တေန,ကေန,"printed correction, scan page 855 F1 line 5",Claude
+614,R1,6,book,အယ-,အယဉှေ-,"printed correction, scan page 855 F1 line 6",Claude
+614,R1,7,book,မေတ္ထ,တ္ထ,"printed correction, scan page 855 F1 line 6",Claude
+614,R2,10,book,ဣတိဝုတ်။၂၂,ဣတိဝုတ်။၂၂၀။,"printed correction, scan page 855 F1 line 7",Claude
+615,L3,7,book,ဝ၊,ဝါ၊,"printed correction, scan page 855 F1 line 8",Claude
+628,R3,7,misread,စိတ္တဇံ,စိတ္တဇ,over ဇ is only a small solid speck close to the letter; a real ံ is a ring and stands higher (compare ဧကဇံ 174:R2:9),Claude
+631,R1,9,book,စေတနာပက္ခေ-,စေတနာပက္ခောံယေဝ,"printed correction, scan page 855 F1 line 9",Claude
+636,L1,3,book,ပုတ္တဿ,မုတ္တဿ,"printed correction, scan page 855 F1 line 10",Claude
+636,L1,4,book,(ဇာ၊ဋ္ဌ၊၅။၃၆၃။),ဇာ၊ဋ္ဌ၊၅။၃၆၃။,"printed correction, scan page 855 F1 line 11",Claude
+636,R2,4,book,၁၃၀။,၃၃၀။,"printed correction, scan page 855 F2 line 1",Claude
+641,L2,5,book,ဝေဒယတိ။,ဝေဒိယတိ။,"printed correction, scan page 855 F2 line 2",Claude
+642,L1,8,book,အာရောဂါဒိ,အရောဂါဒိ,"printed correction, scan page 855 F2 line 3",Claude
+647,R2,9,book,သာရတ္ထ၊၁။၂၃၂။,သာရတ္ထ၊၁။၁၃၂။,"printed correction, scan page 855 F2 line 4",Claude
+648,L3,11,misread,သမုတ်ရူဍ္ဎီ,သမုတ်ရူဠှီ,the scan has ဠှ,Claude
+648,L3,11,book,ပွတ်နွယ်ညီသား၊,ပွတ်နှယ်ညီသား၊,"printed correction, scan page 855 F2 line 5",Claude
+651,L1,2,book,နိဝါသနဋ္ဌာနံ,နိဝသနဋ္ဌာနံ,"printed correction, scan page 855 F2 line 6",Claude
+660,R3,5,book,၁၁။,၁၁၂။,"printed correction, scan page 855 F2 line 7",Claude
+661,L1,6,book,(၁)ကြည့်။,-ကြည့်။,"printed correction, scan page 855 F2 line 8",Claude
+663,L2,9,book,ဟေတူ-,ဟေတု-,"printed correction, scan page 855 F2 line 9",Claude
+667,L1,4,book,ကံတော့,ကန်တော့,"printed correction, scan page 855 F2 line 10",Claude
+669,L1,9,misread,အံ့၊ဋီ,အံ၊ဋီ,the faint mark under အ is a speck: it is smaller and thinner than the low dot of this type,Claude
+669,R1,9,book,အရဟတ္တဖလံ,အရဟတ္တ-,"printed correction, scan page 855 F2 line 11",Claude
+669,R2,4,book,အဝိဇ္ဇာဝိရာဂ၊,အဝိဇ္ဇာဝိရာဂါ,"printed correction, scan page 855 F2 line 12",Claude
+672,L2,6,misread,ဝဎိတွာ,ဝဍ္ဎိတွာ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+673,L1,10,book,ဖလာ စ စေတော,ဖလာ စ ဟောန္တိ စေတော,"printed correction, scan page 855 F3 line 1",Claude
+673,R3,8,book,ပညာနံ နာမ။,ပညာနံ နာမံ။,"printed correction, scan page 855 F3 line 2",Claude
+673,R3,11,book,သံ၊ဋီ၊၂။၅၄။,သံ၊ဋီ၊၂။၅၄၃။,"printed correction, scan page 855 F3 line 3",Claude
+674,L1,3,book,စျာနဖလေန,ဈာနဗလေန,"printed correction, scan page 855 F3 line 4",Claude
+674,L1,11,book,နိ။၃၉၁)တိ ဧတ္ထ အရဟတ္တဖလသမာဓိ-,,"printed correction, scan page 855 F3 line 5",Claude
+674,L1,12,book,ရာဂဝိရာဂါ စေတောဝိမုတ္တိ၊.... တဏှာစရိတေ-,,"printed correction, scan page 855 F3 line 5",Claude
+674,L1,13,book,န ဝါ အပ္ပနာစျာနဗလေန ကိလေသေ ဝိက္ခ-,,"printed correction, scan page 855 F3 line 5",Claude
+674,L1,14,book,မ္ဘေတွာ အဓိဂတံ အရဟတ္တဖလံ ရာဂဝိရာဂါ,,"printed correction, scan page 855 F3 line 5",Claude
+674,L1,15,book,စေတောဝိမုတ္တိ၊....အနာဂါမိဖလံ ဝါ ကာမရာ-,,"printed correction, scan page 855 F3 line 5",Claude
+674,L1,16,book,ဂံ သန္ဓာယ ရာဂဝိရာဂါ စေတောဝိမုတ္တိ။ သုတ္တ-,,"printed correction, scan page 855 F3 line 5",Claude
+674,L3,7,book,ဝိဝဋ္ဋေတိ၊,ဝိဝဋ္ဋတိ၊,"printed correction, scan page 855 F3 line 6",Claude
+675,R2,12,book,သမာဓိံ,သမာဓနံ,"printed correction, scan page 855 F3 line 7",Claude
+676,L3,7,book,စေတောသမထသာမိစိ,စေတောသမထသာမီစိ,"printed correction, scan page 855 F3 line 8",Claude
+676,L3,8,book,သာမိစိ,သာမီစိ,"printed correction, scan page 855 F3 line 9",Claude
+676,L3,10,book,သာမိ-,သာမီ-,"printed correction, scan page 855 F3 line 10",Claude
+676,L3,12,book,စေတောသမထသာမိစိန္တိ,စေတောသမထသာမီစိန္တိ,"printed correction, scan page 855 F3 line 11",Claude
+676,R3,8,book,အာနန္တရိကာ,အာနန္တရိကော,"printed correction, scan page 856 F1 line 3",Claude
+677,L2,6,book,စေတောသမာဓိ (,စေတောသမာဓိံ ဥပသမ္ပဇ္ဇ ဝိဟာသိ (,"printed correction, scan page 856 F1 line 4",Claude
+677,L2,7,book,အနိစ္စသုခ,နိစ္စသုခ,"printed correction, scan page 856 F1 line 4",Claude
+678,L1,5,book,နိ။ မုစ္စန္တိ,နိ....မုဉ္စန္တိ,"printed correction, scan page 856 F1 line 7",Claude
+678,L1,7,book,စေလောတိ,စောလောတိ,"printed correction, scan page 856 F1 line 8",Claude
+680,L2,11,book,အပ၊၁။၄၂၉။,အပ၊၁။၄၂၆။,"printed correction, scan page 856 F1 line 9",Claude
+680,R2,10,book,ကိဉ္စိ,ကဉ္စိ,"printed correction, scan page 856 F2 line 1",Claude
+680,R3,3,book,အစေ့ရှိသော,(၂) အစေ့ရှိသော,"printed correction, scan page 856 F2 line 2",Claude
+680,R3,4,book,(၂),(၃),"printed correction, scan page 856 F2 line 3",Claude
+682,R2,3,book,သတ္ထကမေဝိဒံ,သာတ္ထကမေဝိဒံ,"printed correction, scan page 856 F2 line 4",Claude
+683,R2,14,book,မ၊ဋ္ဌ၊၂၈,မ၊ဋ္ဌ၊၄။၂၈။,"printed correction, scan page 856 F2 line 5",Claude
+684,L1,6,book,ဇာနာတိ။,ဇာနတိ။,"printed correction, scan page 856 F2 line 6",Claude
+685,L1,2,book,ဝိမတိ။၂၈၅။,ဝိမတိ၊၂။၂၈၅။,"printed correction, scan page 856 F2 line 7",Claude
+686,L3,5,book,စောဒနာဝသပဝတ္တဝစန,စောဒနာဝသပ္ပဝတ္တဝစန,"printed correction, scan page 856 F2 line 8",Claude
+686,L3,8,book,ဝသပဝတ္တဝစနံ,ဝသပ္ပဝတ္တဝစနံ,"printed correction, scan page 856 F2 line 9",Claude
+686,R1,3,book,စောဒနာဝသပဝတ္တနာမပဏ္ဏတ္တိ,စောဒနာဝသပ္ပဝတ္တနာမပဏ္ဏတ္တိ,"printed correction, scan page 856 F2 line 10",Claude
+686,R1,4,book,ဝသပဝတ္တ+,ဝသပ္ပဝတ္တ+,"printed correction, scan page 856 F3 line 1",Claude
+687,L3,4,misread,နိူးဆော်,နှိုးဆော်,"the left stroke below is broken, but the end of the hook of ှ remains as a dot; ူ elsewhere has a straight unbroken stroke",Claude
+687,R1,2,book,စောဒယိ,စောဒယီ,"printed correction, scan page 856 F3 line 2",Claude
+687,R1,3,misread,စောဒယိဿန္တိ-,စောဒယိဿန္တိ—,the scan has a long dash,Claude
+690,L2,2,book,အနာဠိကော,အနာဠှိကော,"printed correction, scan page 856 F3 line 3",Claude
+692,L2,5,book,ဇာ၊၇။၁၀၉။,ဇာ၊ဋ္ဌ၊၇။၁၀၉။,"printed correction, scan page 856 F3 line 4",Claude
+693,R2,2,book,ထေရ၊၁။၃၉၉။,ထေရ၊ဋ္ဌ၊၁။၃၉၉။,"printed correction, scan page 856 F3 line 5",Claude
+694,L2,4,book,စေခိုင်း - ပြောဆို,စေခိုင်း-ပြောဆို,"printed correction, scan page 856 F3 line 6",Claude
+695,L2,6,misread,နေတ္တ်ဝိ,နေတ္တိဝိ,"the sign above is a ring of ိ with a small gap at the right, not the open hook of ်. The missing ၊ before ဝိ and the space before ။ are the print's own; နေတ္တိ၊ဝိ။၂၄၈။ is meant",Claude
+695,L3,5,misread,ဝိညတ္တ်,ဝိညတ္တိ,"the sign above is a ring of ိ with a small gap at the right, not the open hook of ်",Claude
+696,R1,1,book,စောပနာနိဗ္ဗတ္တိယေဝ,စေတနာနိဗ္ဗတ္တိယေဝ,"printed correction, scan page 856 F3 line 7",Claude
+700,L1,4,book,ဋ္ဌ၊၁။၁၆၀။,ဋ္ဌ၊၁။၁၆၄။,"printed correction, scan page 856 F3 line 9",Claude
+700,L1,6,book,မဟာနိ၊ဋ္ဌ။၅၀။,မဟာနိ၊ဋ္ဌ။၅၁။,"printed correction, scan page 856 F3 line 10",Claude
+701,R1,11,book,နုပဂစ္ဆတိ,မုပဂစ္ဆတိ,"printed correction, scan page 856 F3 line 11",Claude
+701,R3,8,book,ရမဏိယံ,ရမဏီယံ,"printed correction, scan page 856 F3 line 13",Claude
+702,R1,3,book,သံ၊၁။၄၁၅။,သံ၊၁။၄၅၁။,"printed correction, scan page 856 F3 line 14",Claude
+702,R3,2,book,ခိုးသူသတ်တို့၏,ခိုးသူသတ်ယောကျ်ား၏,"printed correction, scan page 856 F3 line 15",Claude
+703,R3,13,book,သင်္ဂဟ။၂၈၆။,သင်္ဂဟ။၂၀၆။,"printed correction, scan page 856 F3 line 16",Claude
+704,R2,6,book,ခိုးသူယောကျ်ား၊,ခိုးသူ့ယောကျ်ား၊,"printed correction, scan page 857 F1 line 3",Claude
+705,L2,13,book,ပါပ-,ပါပု,"printed correction, scan page 857 F1 line 4",Claude
+705,L2,14,book,ကာတိ။,ဏာတိ။,"printed correction, scan page 857 F1 line 4",Claude
+706,R1,1,book,စောရသတ္တ,စောရသုတ္တ,"printed correction, scan page 857 F1 line 5",Claude
+707,R1,9,book,တေဟိပိ,တေပိ ဟိ,"printed correction, scan page 857 F1 line 6",Claude
+710,L2,4,book,ဓာန်၊ဋီ၊၂။၂၉၀။,ဓာန်၊ဋီ။၂၉၁။,"printed correction, scan page 857 F1 line 7",Claude
+713,L1,9,misread,တ္ထိ ,တ္ထီ ,the bar in the ring is faint,Claude
+713,R3,6,book,ဇာ၊၂။၃၁၅။,ဇာ၊၂။၃၁၂။,"printed correction, scan page 857 F1 line 8",Claude
+714,L2,11,book,ဝိ။ဋ္ဌ၊၁။၁၅။,ဝိ၊၁။၁၅။,"printed correction, scan page 857 F1 line 9",Claude
+716,L1,1,misread,ဆဦနဒိယဎသတ,ဆဦနဒိယဍ္ဎသတ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+716,L1,1,misread,+ဒိယဎ+,+ဒိယဍ္ဎ+,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+716,L2,8,misread,ဆဦနဒိယဎသတာ,ဆဦနဒိယဍ္ဎသတာ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+716,L2,10,misread,နဒိယဎသတာတိ,နဒိယဍ္ဎသတာတိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+716,L2,11,misread,ဒိယဎသတံ,ဒိယဍ္ဎသတံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+716,L3,1,misread,ဆဦနဒိယဎသ,ဆဦနဒိယဍ္ဎသ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+716,L3,1,misread,[ဆဦနဒိယဎ-,[ဆဦနဒိယဍ္ဎ-,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+716,L3,4,misread,ဆဦနဒိယဎသတဝိဿဇ္ဇနေ,ဆဦနဒိယဍ္ဎသတဝိဿဇ္ဇနေ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+717,R1,1,book,ဆကာမသဂ္ဂိဿရိယ,ဆကာမဿဂ္ဂိဿရိယ,"printed correction, scan page 857 F1 line 10",Claude
+717,R1,3,book,ဆကာမသဂ္ဂိဿရိယံ,ဆကာမဿဂ္ဂိဿရိယံ,"printed correction, scan page 857 F2 line 1",Claude
+718,L2,1,book,ဆ+ကာရ,ဆကာရ,"printed correction, scan page 857 F2 line 2",Claude
+719,R1,4,book,၃။၂၂၁-၆-,၃။၂၁၆၊၂၂၁-,"printed correction, scan page 857 F2 line 3",Claude
+720,L3,7,book,"သုည,အတ္တ,","သုည(အတ္တ,","printed correction, scan page 857 F2 line 4",Claude
+721,L2,3,book,၁၄၄။,၁၁၄။,"printed correction, scan page 857 F2 line 5",Claude
+725,L2,11,book,(ဗျ),(တိ),"printed correction, scan page 857 F2 line 6",Claude
+727,L3,11,book,ဆဋ္ဌောယေဝ,ဆဋ္ဌောဧဝ,"printed correction, scan page 857 F2 line 7",Claude
+728,L1,9,book,ပဌမသံဃိကစေတာပန သိက္ခာပုဒ်),ပဌမသံဃိကစေတာပန)သိက္ခာပုဒ်,"printed correction, scan page 857 F2 line 8; the bracket moves, so it no longer stands after သိက္ခာပုဒ်",Claude
+728,R1,3,book,"အလို, ",အလို ,"printed correction, scan page 857 F2 line 9",Claude
+728,R1,5,book,စွန့်လွှတ်နိုင်ခဲခြင်း,စွန့်လွှတ်နိုင်ခဲခြင်း။,"printed correction, scan page 857 F2 line 11",Claude
+728,R1,10,book,ဝိဋ္ဌ၊၃။၁၆၅။,ဝိ၊ဋ္ဌ၊၃။၃၆၅။,"printed correction, scan page 857 F2 line 13",Claude
+728,R3,2,book,၂၀။,၂၈။,"printed correction, scan page 857 F3 line 1",Claude
+728,R3,3,book,သုတ္တနိ၊ဋ္ဌ၊၂။၂၈၇။,သုတ္တနိ၊ဋ္ဌ၊၁။၂၈၇။,"printed correction, scan page 857 F3 line 2",Claude
+728,R3,5,book,ဆစ္စာဘိဋ္ဌာနာနိ,ဆစ္စာဘိဌာနာနိ,"printed correction, scan page 857 F3 line 3",Claude
+729,L2,3,book,မနာယတန။ မူလဋီ၊၂။၁၁၇။,မနာယတန။,"printed correction, scan page 857 F3 line 4",Claude
+729,L2,4,book,အနုဋီ၊၂။၁၃၀။ ဝိသုဒ္ဓိ၊ဋီ၊၂။၃၂၁။ ,,"printed correction, scan page 857 F3 line 4",Claude
+729,L3,13,book,မူလဋီ၊၃။,မူလဋီ၊၂။,"printed correction, scan page 857 F3 line 5",Claude
+730,L2,4,book,ဆဋ္ဌီ-,ဆဋ္ဌိ-,"printed correction, scan page 857 F3 line 6",Claude
+730,R1,4,book,ဝိမတိ၊၁။၁၈၇။,ဝိမတိ၊၁။၁၇၈။,"printed correction, scan page 857 F3 line 7",Claude
+730,R2,3,book,ကင်္ခါ။၃၃၆။,ကင်္ခါ။၃၁၆။,"printed correction, scan page 857 F3 line 8",Claude
+731,L2,3,book,ဆဍ္ဍယေ,ဆဍ္ဍယိ,"printed correction, scan page 857 F3 line 9",Claude
+735,L3,4,book,မနုဿကာလ,မနုဿာ ကာလ,"printed correction, scan page 857 F3 line 10",Claude
+736,R2,7,misread,ဆဍ္ဍီယိတ္ထ-,ဆဍ္ဍီယိတ္ထ—,the scan has a long dash,Claude
+737,L1,7,book,တဗ္ဗာနိ ဟောတိ,တဗ္ဗာနိ ဟောန္တိ,"printed correction, scan page 857 F3 line 11",Claude
+739,L2,4,book,ဇာ၊ဋ္ဌ၊၃။၁၀၁။ စရိယာ၊ဋ္ဌ။၂၅၂။,ဇာ၊ဋ္ဌ၊၃။၁၀၁။(စရိယာ၊ဋ္ဌ။၂၅၂။,"printed correction, scan page 857 F3 line 12",Claude
+739,L2,5,book,ဇာ၊ဋ္ဌ၊၆။၉၄။,ဇာ၊ဋ္ဌ၊၆။၉၄။),"printed correction, scan page 857 F3 line 12",Claude
+739,R2,1,book,[ဆဍ္ဍေ+,[ဆဍ္ဍ+,"printed correction, scan page 858 F1 line 4",Claude
+739,R3,11,book,၂၊၄,၄၊၂,"printed correction, scan page 858 F1 line 5",Claude
+740,R1,12,book,သံ၊ဋ္ဌ၊၂။၈၆။,သံ၊ဋ္ဌ၊၂။၁၈၆။,"printed correction, scan page 858 F1 line 6",Claude
+741,L1,6,book,မဏ္ဍိတပသာဒိတေ,မဏ္ဍိတပသာဓိတေ,"printed correction, scan page 858 F1 line 7",Claude
+743,L2,4,book,၁၁၃၁။,၁၁၃၀။,"printed correction, scan page 858 F1 line 8",Claude
+743,R1,4,book,ဓမ္မ-,ဓမ-,"printed correction, scan page 858 F2 line 1",Claude
+745,L1,1,book,ရဏမဇ္ဈာပိ၊,ရဏမဇ္ဇာပိ၊,"printed correction, scan page 858 F2 line 2",Claude
+745,R1,14,misread,အဎစန္ဒ,အဍ္ဎစန္ဒ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+745,R2,2,misread,အဎစန္ဒကံ,အဍ္ဎစန္ဒကံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+747,L1,13,book,ခုဒ္ဒမဏ္ဍလံ။,ခုဒ္ဒကမဏ္ဍလံ။,"printed correction, scan page 858 F2 line 3",Claude
+747,R3,1,book,ဓမ္မကရဏဿ,ဓမကရဏဿ,"printed correction, scan page 858 F2 line 4",Claude
+749,R1,3,misread,ကဓမ္မံ-,ကဓမ္မ-,"The mark above is a solid square block, higher than the place of ံ; it is a spot of ink from the printing, not a letter",Claude
+752,L3,10,book,ဝိ၊၅။၁၂၁၊၁၃၅။,ဝိ၊၅။၁၂၁၊၁၃၉။,"printed correction, scan page 858 F2 line 5",Claude
+756,L1,6,book,(တိ),(န),"printed correction, scan page 858 F2 line 6",Claude
+756,L1,6,book,] ၆-ရက်,] (၁) ၆-ရက်မျှ။ (တိ) (၂) ၆-ရက်,"printed correction, scan page 858 F2 line 7",Claude
+756,L1,8,book,သာဟဿဇီဝိတန္တိ,(၁) သာဟဿဇီဝိတန္တိ,"printed correction, scan page 858 F2 line 8",Claude
+756,L1,9,book,၆။၉၉။,၆။၉၉။ (၂) အောက်ပုဒ် ကြည့်။,"printed correction, scan page 858 F2 line 9",Claude
+757,R2,4,book,အထက်ပုဒ်ကြည့်။,ဆဒ္ဒန္တဘဝန-ကြည့်။,"printed correction, scan page 858 F2 line 10",Claude
+758,R1,8,misread,လျာ,လျှာ,the scan has the small sign ှ under the letter,Claude
+758,R1,11,misread,ဝဎေန္တဿ,ဝဍ္ဎေန္တဿ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+761,L1,12,book,တိ ဓမ္မစ္ဆန္ဒဿ,တိ .... ဓမ္မစ္ဆန္ဒဿ,"printed correction, scan page 858 F2 line 11",Claude
+761,R3,4,book,၃။၁၃၃၊၁၈၈။,၂။၁၃၃၊၁၈၈။,"printed correction, scan page 858 F3 line 1",Claude
+763,L2,1,misread,ဆန္ဒဂါမိ ,ဆန္ဒဂါမီ ,the bar in the ring is faint,Claude
+766,R1,5,book,ဘိက္ခူ,ဘိက္ခု,"printed correction, scan page 858 F3 line 2",Claude
+767,L1,9,misread,ဆန္ဒရာဂအပကဎန,ဆန္ဒရာဂအပကဍ္ဎန,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,L1,9,misread,+အပကဎန],+အပကဍ္ဎန],the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,L1,11,misread,ဆန္ဒရာဂအပကဎ,ဆန္ဒရာဂအပကဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,L1,13,misread,ဆန္ဒရာဂအပကဎနာယာတိ,ဆန္ဒရာဂအပကဍ္ဎနာယာတိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,L2,1,misread,ဆန္ဒရာဂအပကဎနဉာဏ,ဆန္ဒရာဂအပကဍ္ဎနဉာဏ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,L2,2,misread,ဎန,ဍ္ဎန,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,L2,6,misread,ရာဂအပကဎနဉာဏံ,ရာဂအပကဍ္ဎနဉာဏံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,R1,1,misread,ဆန္ဒရာဂနိက္ကဎန,ဆန္ဒရာဂနိက္ကဍ္ဎန,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,R1,1,misread,+နိက္ကဎန],+နိက္ကဍ္ဎန],the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,R1,4,misread,ဆန္ဒရာဂနိက္ကဎနော,ဆန္ဒရာဂနိက္ကဍ္ဎနော,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+767,R2,2,book,ပဋိသံ။၁၁။,ပဋိသံ။၁၀။,"printed correction, scan page 858 F3 line 3",Claude
+767,R3,5,book,(န),(ပု၊န),"printed correction, scan page 858 F3 line 4",Claude
+768,R2,7,book,သံ၊၂။၂၁။ ယာ,သံ၊၂။၂၃။ ယော,"printed correction, scan page 858 F3 line 5",Claude
+769,L3,6,book,(န),(ပု),"printed correction, scan page 858 F3 line 6",Claude
+769,R1,4,book,မ၊ဋ္ဌ၊၁။၁၆၅။,မ၊ဋ္ဌ၊၁။၃၆၅။,"printed correction, scan page 858 F3 line 7",Claude
+769,R3,4,book,ဗဒ္ဓါ,ဗဒ္ဓေါ,"printed correction, scan page 858 F3 line 8",Claude
+770,R3,11,book,ပေတော၊,ပေတာ၊,"printed correction, scan page 858 F3 line 9",Claude
+771,L2,8,book,အံ၊ဋ္ဌ၊၂။၁၃၅။,သံ၊ဋ္ဌ၊၂။၁၃၅။,"printed correction, scan page 858 F3 line 10",Claude
+771,L3,1,book,(ပု),(တိ),"printed correction, scan page 858 F3 line 11",Claude
+771,L3,6,book,သံ၊၁။၂၀,သံ၊၁။၂၁,"printed correction, scan page 858 F3 line 12",Claude
+772,L1,10,book,ပဝတ္တိတော,ပဝတ္တော,"printed correction, scan page 858 F3 line 13",Claude
+772,L2,3,book,သံ၊ဋီ၊၂။၅၀။,သံ၊ဋီ၊၂။၅၀၃။,"printed correction, scan page 858 F3 line 14",Claude
+772,R1,5,book,ယုတ္တော,သမ္ပယုတ္တော,"printed correction, scan page 859 F1 line 5",Claude
+772,R2,2,book,[ဆန္ဒသမာမိ +,[ဆန္ဒသမာဓိ+,"printed correction, scan page 859 F1 line 6",Claude
+773,R2,12,book,ဥဒ္ဓမုဒ္ဓ-,ဥဒ္ဓမုဒ္ဓံ,"printed correction, scan page 859 F2 line 2",Claude
+773,R3,4,book,သံ၊ဋ္ဌ၊၃။၄၆၉။,သံ၊ဋ္ဌ၊၃။၁၆၉။,"printed correction, scan page 859 F2 line 3",Claude
+774,L3,7,book,(န),(ပု),"printed correction, scan page 859 F2 line 4",Claude
+775,L1,10,book,ဘိက္ခု ,ဘိက္ခူ ,"printed correction, scan page 859 F2 line 5",Claude
+776,L1,14,book,၂။၂၆၃။,၂။၂၃၆။,"printed correction, scan page 859 F2 line 6",Claude
+776,L2,5,book,နေတ္တိ၊ဝိ။၃၀၅။,နေတ္တိ၊ဝိ။၃၀၇။,"printed correction, scan page 859 F2 line 7",Claude
+776,R2,9,book,(၂),(တိ) (၂),"printed correction, scan page 859 F2 line 8",Claude
+777,L2,3,book,အောက်ပုဒ်,အထက်ပုဒ်,"printed correction, scan page 859 F2 line 9",Claude
+779,L2,4,book,ခေါဟံ,ဝေါဟံ,"printed correction, scan page 859 F2 line 10",Claude
+780,L2,9,book,ဝိ၊၁။၂၃၆။,ဝိ၊၁။၂၃၇။,"printed correction, scan page 859 F2 line 11",Claude
+780,R1,4,book,မ၊ဋ္ဌ၊၄။၂၁၂။,မ၊ဋ္ဌ၊၄။၂၃၂။,"printed correction, scan page 859 F2 line 12",Claude
+781,R3,4,misread,ဏ္ဟ,ဏ္ဌ,"the lower letter is ဌ, the same as in သဏ္ဌာန",Claude
+791,L1,5,book,သံ၊ဋ္ဌ၊၅။၇၉။,သံ၊ဋ္ဌ၊၂။၇၉။,"printed correction, scan page 859 F2 line 13",Claude
+792,L2,1,book,(န),(တိ),"printed correction, scan page 859 F2 line 14",Claude
+792,L2,5,book,သုဝဏ္ဏရသကေသပိဉ္ဇရံ,သုဝဏ္ဏရသသေကပိဉ္ဇရံ,"printed correction, scan page 859 F2 line 15",Claude
+793,L1,1,misread,ဖဍ်ဝိဓ,ၑဍ်ဝိဓ,"The letter is an open ပ with a free dot inside, the same as in ၑဍ် at 789 R1 line 1; it is not ဖ",Claude
+797,R3,5,book,[ဆဗ္ဗီသ+,[ဆဗ္ဗီသာ+,"printed correction, scan page 859 F2 line 16",Claude
+798,R2,1,book,ဝီသ,ဝီသာ,"printed correction, scan page 859 F2 line 17",Claude
+800,R3,7,book,၃၃၆။,၄၃၆။,"printed correction, scan page 859 F3 line 1",Claude
+802,R3,3,misread,ဆလံ့,ဆလံ,"the mark is a small speck, not a dot below",Claude
+804,R1,10,misread,အဖြေ့,အဖြေ,"the mark is a small filled speck, smaller than the ring-shaped low dot of သည့် in this line; it is larger than the specks of 37, 40, 41 and 45, so less sure",Claude
+804,R3,7,misread,ဝန်ခံ့ဖြေ,ဝန်ခံဖြေ,"the mark is a small filled speck, half the size of a true low dot, which is a ring in this type",Claude
+805,L1,9,book,စိတ်အစဉ်,စိတ်အစဉ်အ,"printed correction, scan page 859 F3 line 2",Claude
+805,L3,5,book, တူညီမှု, ချင်းတူညီမှု,"printed correction, scan page 859 F3 line 3",Claude
+806,L2,3,misread,ကျွန်ခံ့,ကျွန်ခံ,"the mark is a tiny speck, much smaller than a true low dot",Claude
+807,R1,6,book,ဆံတုံးများကို,ဆံထုံးများကို,"printed correction, scan page 859 F3 line 4",Claude
+807,R2,14,book,မ၊ဋ္ဌ၊၃။၃၈,မ၊ဋ္ဌ၊၃။၇၈,"printed correction, scan page 859 F3 line 5",Claude
+809,L2,10,misread,သာလာယံ့,သာလာယံ,"the mark is a tiny speck, much smaller than a true low dot",Claude
+810,L3,5,misread,ဥပဃုဒဃုာနိ,ဥပဍ္ဎဒဍ္ဎာနိ,"The sign is the joined letter ဍ္ဎ, the same as in ဆန္ဒရာဂနိက္ကဍ္ဎန at 767 R1 line 1; ဃ looks different",Claude
+812,R2,1,misread,ၐုဏ်,ဂုဏ်,an ordinary ဂ with a small speck inside and another above it,Claude
+813,R3,9,book,(၁) ,,"printed correction, scan page 859 F3 line 6",Claude
+813,R3,12,misread,စသည့်,စသည်,there is no low dot; only the foot of ည is broken,Claude
+814,L1,9,book,(၁) ,,"printed correction, scan page 859 F3 line 7",Claude
+815,L1,3,book,နံ့သာ နံ့သာမှုန့်၊,-နံ့သာ-နံ့သာမှုန့်၊,"printed correction, scan page 859 F3 line 8",Claude
+816,L1,14,book,ဋ္ဌ။၁။၁၂၆။,ဋ္ဌ၊၁။၁၆၂။,"printed correction, scan page 859 F3 line 9",Claude
+817,R3,9,misread,အယံ့,အယံ,"the mark is a small filled speck, half the size of a true low dot",Claude
+818,L1,4,book,။ အရေ,။ (၂) အရေ,"printed correction, scan page 859 F3 line 10",Claude
+820,L1,13,book,အထက်ပုဒ်ကြည့်။,အောက်ပုဒ်ကြည့်။,"printed correction, scan page 859 F3 line 11",Claude
+821,L1,9,book,ကတံ,ကံ,"printed correction, scan page 859 F3 line 12",Claude
+821,L3,2,book,ရူပါဝစရ (သမာပတ်,(ရူပါဝစရ သမာပတ်,"printed correction, scan page 860 F1 line 4 (it names line 2 of the entry; first put into line 3 by mistake)",Claude
+822,L1,12,book,၁၅၅,၂၅၅,"printed correction, scan page 860 F1 line 5",Claude
+822,R1,5,book,"သရဗူ,","သရဘူ,","printed correction, scan page 860 F2 line 1",Claude
+823,R2,4,book,ပိ ဆဠင်္ဂ,ပိ တံ ဆဠင်္ဂ,"printed correction, scan page 860 F2 line 2",Claude
+824,L3,11,book,အသမ္ဖုဋ္ဌာ။,အသမ္မုဋ္ဌာ။,"printed correction, scan page 860 F2 line 3",Claude
+824,R3,4,book,ပေက္ခာတိ။,ပေက္ခောတိ။,"printed correction, scan page 860 F2 line 4",Claude
+825,R2,3,book,ဌပေတွာတိ,ဌပေတွာ ဟိ,"printed correction, scan page 860 F2 line 5",Claude
+826,L1,7,misread,ဏ္ဟ,ဏ္ဌ,"the lower letter is ဌ, the same as in သဏ္ဌာန",Claude
+827,L2,4,book,ဆအဘိညာ,ဆဠဘိညာ,"printed correction, scan page 860 F2 line 6",Claude
+827,L3,10,book,[ဆဠဘိညာ+,[ဆဠဘိည+,"printed correction, scan page 860 F2 line 7",Claude
+829,L2,7,book,၁,ခ,"printed correction, scan page 860 F2 line 8",Claude
+830,L2,6,book,စရိယာ။၃၃၈,စရိယာ။၃၈၈။,"printed correction, scan page 860 F2 line 9",Claude
+831,R1,11,book,သာခမိဂါ။,သာခါမိဂါ။,"printed correction, scan page 860 F2 line 10",Claude
+832,L3,1,book,[ဆာတ+,[ဆာတာ+,"printed correction, scan page 860 F2 line 11",Claude
+833,L3,2,book,ရာ တန်း,ရာ-တန်း,"printed correction, scan page 860 F3 line 1",Claude
+836,R1,9,misread,အဎုဋ္ဌမရတနံ,အဍ္ဎဋ္ဌမရတနံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+838,L3,12,book,ဝိ၊၂။၉၆။,ဝိ၊၂။၆၉။,"printed correction, scan page 860 F3 line 2",Claude
+840,L1,3,book,ယန္တိ,ယန္တီ,"printed correction, scan page 860 F3 line 3",Claude
+840,L1,4,book,) န္တိ,)တိ,"printed correction, scan page 860 F3 line 4",Claude
+841,R3,4,book,မဟာရာဇာ,မဟာရာဇ,"printed correction, scan page 860 F3 line 5",Claude
+843,R3,3,misread,ဝိတစ္စိတ,ဝိတစ္ဇိတ,the scan has ဇ under စ,Claude
+844,L1,3,book,ကရာသိ ဝိယ,ကရာသိံ ဝိယ,"printed correction, scan page 860 F3 line 6",Claude
+848,R1,2,misread,ကဎုန္တဿ,ကဍ္ဎန္တဿ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
