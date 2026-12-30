@@ -1,0 +1,880 @@
+scan_page,printed_page,layout,lines,latin,problem,place,detail
+1,,blank,,,,,
+2,,full,F1=14 F2=0 F3=0,,,,
+3,,full,F1=1 F2=1 F3=1,,,,
+4,,full,F1=2 F2=2 F3=2,,,,
+5,,full,F1=1 F2=2 F3=2,,,,
+6,,full,F1=7 F2=11 F3=10,,"front page, letters unreadable","full width, middle part",F2 line 6: ိဓာန်ရေးနေပါက ▢နှစ်ပေါင်း ရာခ
+7,,full,F1=15 F2=7 F3=12,,"front page, letters unreadable","full width, bottom part",F3 line 8: ၁၁။ ဆရာတော် ဦး▢န္ဒိယ၊ အစိုးရဓ
+8,,full,F1=9 F2=9 F3=15,,,,
+9,,full,F1=9 F2=14 F3=11,,"front page, letters unreadable","full width, middle part",F2 line 4: အ▢န် ပြီးမြောက်ရ
+10,,full,F1=10 F2=9 F3=11,,,,
+11,,full,F1=9 F2=9 F3=12,,,,
+12,,full,F1=10 F2=12 F3=11,,"front page, letters unreadable","full width, middle part; full width, bottom part",F2 line 5: ိတ။ ဒဟ+တ=ဒဟ+ဌ=▢+ဒဎ။ ဒုဟ်+တ=ဒု; F3 line 11: န)ယာန(ပု၊န)။ ယ▢ဓရ; after this page front pages ဇ and ဈ missing from the scan
+13,,full,F1=14 F2=12 F3=8,,,,
+14,,full,F1=7 F2=17 F3=9,,,,
+15,,full,F1=10 F2=7 F3=15,,,,
+16,,full,F1=10 F2=7 F3=12,,,,
+17,,full,F1=10 F2=12 F3=9,,,,
+18,,full,F1=6 F2=7 F3=10,,,,
+19,,full,F1=13 F2=10 F3=13,,,,
+20,,full,F1=11 F2=11 F3=13,,,,
+21,,full,F1=13 F2=10 F3=13,,,,
+22,,full,F1=1 F2=2 F3=4,,,,
+23,1,banner,F1=0 L1=6 L2=8 L3=6 R1=8 R2=4 R3=7,,,,
+24,2,columns,L1=10 L2=15 L3=9 R1=14 R2=10 R3=12,,,,
+25,3,columns,L1=10 L2=10 L3=16 R1=13 R2=10 R3=12,,,,
+26,4,columns,L1=13 L2=10 L3=13 R1=7 R2=18 R3=9,,,,
+27,5,columns,L1=11 L2=14 L3=9 R1=10 R2=17 R3=8,,one or two letters unreadable,"right column, top part",R1 line 6: ကိံ+စိ။ နိပါတ်▢တု။ နီတိ၊
+28,6,columns,L1=15 L2=10 L3=10 R1=12 R2=11 R3=13,,,,
+29,7,columns,L1=14 L2=8 L3=13 R1=13 R2=10 R3=13,,one or two letters unreadable,"right column, bottom part",R3 line 13: ္ဒါများမှာ ယက္▢တ်
+30,8,columns,L1=12 L2=12 L3=9 R1=14 R2=10 R3=10,,,,
+31,9,columns,L1=12 L2=12 L3=12 R1=12 R2=12 R3=11,,,,
+32,10,columns,L1=13 L2=7 L3=15 R1=13 R2=11 R3=10,,,,
+33,11,columns,L1=15 L2=8 L3=12 R1=13 R2=8 R3=12,,,,
+34,12,columns,L1=12 L2=12 L3=8 R1=9 R2=13 R3=12,,,,
+35,13,columns,L1=14 L2=9 L3=12 R1=10 R2=10 R3=13,,,,
+36,14,columns,L1=14 L2=10 L3=10 R1=10 R2=12 R3=12,,,,
+37,15,columns,L1=14 L2=11 L3=11 R1=12 R2=8 R3=15,,,,
+38,16,columns,L1=13 L2=10 L3=11 R1=13 R2=12 R3=11,,,,
+39,17,columns,L1=10 L2=11 L3=14 R1=12 R2=10 R3=11,,,,
+40,18,columns,L1=12 L2=13 L3=9 R1=9 R2=12 R3=14,,,,
+41,19,columns,L1=13 L2=4 L3=15 R1=10 R2=13 R3=8,,,,
+42,20,columns,L1=10 L2=13 L3=12 R1=13 R2=11 R3=9,,,,
+43,21,columns,L1=10 L2=16 L3=9 R1=13 R2=10 R3=12,,one or two letters unreadable,"right column, top part",R1 line 10: ၆၆။ (-ထေရ၊ဋ္ဌ၊▢။
+44,22,columns,L1=10 L2=15 L3=9 R1=9 R2=16 R3=9,,one or two letters unreadable,"left column, middle part",L2 line 15: သစ်၊၂။၃၁▢။
+45,23,columns,L1=10 L2=10 L3=13 R1=11 R2=14 R3=10,,,,
+46,24,columns,L1=16 L2=5 L3=14 R1=10 R2=14 R3=10,,,,
+47,25,columns,L1=12 L2=16 L3=7 R1=15 R2=9 R3=11,,one or two letters unreadable,"right column, top part",R1 line 8: ဇုဗ္ဗေဒိနီ။ ယဇ▢ရ်္ဝေဒိန်-သံ။]
+48,26,columns,L1=14 L2=11 L3=9 R1=10 R2=16 R3=9,,,,
+49,27,columns,L1=14 L2=9 L3=12 R1=9 R2=18 R3=8,,,,
+50,28,columns,L1=10 L2=14 L3=11 R1=11 R2=13 R3=10,,,,
+51,29,columns,L1=11 L2=17 L3=7 R1=17 R2=4 R3=14,,,,
+52,30,columns,L1=15 L2=9 L3=12 R1=14 R2=9 R3=11,,,,
+53,31,columns,L1=12 L2=10 L3=11 R1=11 R2=12 R3=12,,,,
+54,32,columns,L1=12 L2=13 L3=9 R1=12 R2=13 R3=9,,,,
+55,33,columns,L1=13 L2=8 L3=13 R1=12 R2=13 R3=9,,,,
+56,34,columns,L1=9 L2=12 L3=11 R1=15 R2=11 R3=9,,,,
+57,35,columns,L1=11 L2=12 L3=12 R1=11 R2=10 R3=9,,,,
+58,36,columns,L1=13 L2=8 L3=14 R1=9 R2=12 R3=13,,,,
+59,37,columns,L1=10 L2=10 L3=14 R1=14 R2=7 R3=15,,,,
+60,38,columns,L1=10 L2=9 L3=12 R1=11 R2=9 R3=14,,,,
+61,39,columns,L1=13 L2=10 L3=11 R1=8 R2=16 R3=11,,one or two letters unreadable,"left column, top part",L1 line 2: တောင်) ▢ တိုင်းအရှည်ရှ
+62,40,columns,L1=13 L2=11 L3=11 R1=11 R2=11 R3=14,,,,
+63,41,columns,L1=12 L2=13 L3=10 R1=11 R2=11 R3=11,,,,
+64,42,columns,L1=14 L2=10 L3=12 R1=11 R2=12 R3=12,,letters lost or broken,"left column, top part; left column, bottom part",L1 line 12: သင်္ခါ၊ဋီ၊သစ်။▢၈၁။) (၃); L1 line 13: ုတ္တနိ၊ဋ္ဌ၊၂။၂▢၉။ မဟာနိ၊ဋ္ဌ။; L3 line 10: ဋိကာ။ ၁▢-ဂါထာ။ ဝုတ္တေသ
+65,43,columns,L1=9 L2=15 L3=11 R1=13 R2=12 R3=11,,,,
+66,44,columns,L1=13 L2=8 L3=15 R1=15 R2=10 R3=8,,,,
+67,45,columns,L1=12 L2=8 L3=15 R1=9 R2=17 R3=9,,,,
+68,46,columns,L1=7 L2=13 L3=15 R1=10 R2=11 R3=11,,,,
+69,47,columns,L1=12 L2=14 L3=10 R1=14 R2=13 R3=9,,,,
+70,48,columns,L1=14 L2=8 L3=13 R1=13 R2=8 R3=14,,,,
+71,49,columns,L1=16 L2=7 L3=12 R1=12 R2=16 R3=7,,,,
+72,50,columns,L1=9 L2=13 L3=13 R1=14 R2=10 R3=10,,,,
+73,51,columns,L1=9 L2=12 L3=12 R1=13 R2=9 R3=11,,,,
+74,52,columns,L1=12 L2=11 L3=10 R1=13 R2=6 R3=16,,,,
+75,53,columns,L1=12 L2=14 L3=8 R1=10 R2=11 R3=12,,one or two letters unreadable,"left column, middle part; right column, middle part",L2 line 13: ်။ ယထာ ကထံ ဝိ ▢ (သာရတ္ထ၊၂။; R2 line 10: ၁၆၅။ ဓမ္မ၊ဋ္ဌ၊▢။၄၃။
+76,54,columns,L1=10 L2=12 L3=11 R1=9 R2=13 R3=12,,,,
+77,55,columns,L1=10 L2=13 L3=11 R1=8 R2=13 R3=12,,,,
+78,56,columns,L1=12 L2=12 L3=12 R1=11 R2=16 R3=8,,one or two letters unreadable,"right column, middle part",R2 line 10: ပဋိသံ၊ဋ္ဌ၊၂။၁▢၄။ (၂) ယထာ-
+79,57,columns,L1=10 L2=11 L3=13 R1=12 R2=12 R3=12,,,,
+80,58,columns,L1=14 L2=13 L3=8 R1=12 R2=7 R3=15,,,,
+81,59,columns,L1=8 L2=12 L3=15 R1=15 R2=7 R3=12,,,,
+82,60,columns,L1=10 L2=13 L3=11 R1=11 R2=14 R3=9,,,,
+83,61,columns,L1=12 L2=13 L3=10 R1=8 R2=16 R3=11,,,,
+84,62,columns,L1=11 L2=15 L3=8 R1=11 R2=12 R3=13,,one or two letters unreadable,"left column, bottom part",L3 line 6: တွာ။ မ၊ဋီ၊၂။၁၀▢။
+85,63,columns,L1=12 L2=11 L3=11 R1=11 R2=10 R3=12,,,,
+86,64,columns,L1=9 L2=14 L3=10 R1=12 R2=9 R3=13,,,,
+87,65,columns,L1=15 L2=7 L3=12 R1=9 R2=12 R3=11,,,,
+88,66,columns,L1=10 L2=15 L3=11 R1=12 R2=12 R3=11,,one or two letters unreadable,"right column, middle part",R2 line 7: ၁။၄၂▢။
+89,67,columns,L1=10 L2=10 L3=14 R1=12 R2=16 R3=7,,,,
+90,68,columns,L1=10 L2=12 L3=11 R1=10 R2=9 R3=16,,,,
+91,69,columns,L1=12 L2=12 L3=12 R1=13 R2=10 R3=13,,one or two letters unreadable,"right column, bottom part",R3 line 2: (အံ၊၁၊၉၄။ အဘိ၊▢။၁၆)န္တိ ဟေဋ္ဌ
+92,70,columns,L1=13 L2=6 L3=15 R1=14 R2=9 R3=13,,letters lost or broken,"right column, bottom part",R3 line 5: ဓမ္မော ဌိ▢တာ၊ တထေဝ ကရောသ; R3 line 6: ၂၁၁။ မ▢၃။၁၀၆။ အံ၊ဋ္ဌ၊; R3 line 8: ဣ▢ိနာပိ ယထာသဒ္ဒဿ
+93,71,columns,L1=14 L2=11 L3=11 R1=9 R2=16 R3=9,,one or two letters unreadable,"right column, middle part",R2 line 15: ိကာရပ္ပတ္တိယာ ▢
+94,72,columns,L1=12 L2=13 L3=10 R1=14 R2=10 R3=11,,one or two letters unreadable,"right column, bottom part",R3 line 3: သိအပ်-ပြီ▢▢သာအပြားရှိသော
+95,73,columns,L1=12 L2=11 L3=11 R1=10 R2=10 R3=15,,letters lost or broken,"right column, top part",R1 line 10: ယထာဇ္ဈ▢သ▢ာ ▢ ဟောတိ။ အ
+96,74,columns,L1=10 L2=12 L3=13 R1=9 R2=12 R3=12,,,,
+97,75,columns,L1=10 L2=13 L3=9 R1=9 R2=11 R3=14,,,,
+98,76,columns,L1=11 L2=9 L3=14 R1=13 R2=11 R3=10,,,,
+99,77,columns,L1=9 L2=13 L3=11 R1=10 R2=10 R3=14,,one or two letters unreadable,"right column, bottom part",R3 line 5: ဧတ္ထေတံ ▢ရုဇ္ဈတီ”တိ ဂါထ
+100,78,columns,L1=13 L2=11 L3=10 R1=11 R2=11 R3=12,,,,
+101,79,columns,L1=12 L2=8 L3=14 R1=8 R2=16 R3=11,,,,
+102,80,columns,L1=8 L2=18 L3=9 R1=10 R2=14 R3=12,,,,
+103,81,columns,L1=15 L2=7 L3=13 R1=9 R2=14 R3=11,,,,
+104,82,columns,L1=13 L2=11 L3=11 R1=8 R2=11 R3=15,,,,
+105,83,columns,L1=9 L2=15 L3=11 R1=11 R2=11 R3=12,,,,
+106,84,columns,L1=7 L2=15 L3=12 R1=14 R2=13 R3=7,,,,
+107,85,columns,L1=10 L2=11 L3=13 R1=12 R2=13 R3=10,,,,
+108,86,columns,L1=15 L2=6 L3=14 R1=11 R2=13 R3=9,,,,
+109,87,columns,L1=9 L2=12 L3=13 R1=11 R2=14 R3=10,,one or two letters unreadable,"left column, bottom part",L3 line 10: ၀၅။ အပ၊ဋ္ဌ၊၂။၂▢၂။ (–ထေရီ၊
+110,88,columns,L1=8 L2=15 L3=12 R1=14 R2=6 R3=14,,,,
+111,89,columns,L1=10 L2=10 L3=13 R1=12 R2=11 R3=12,,,,
+112,90,columns,L1=12 L2=10 L3=11 R1=12 R2=10 R3=12,,one or two letters unreadable,"left column, bottom part",L3 line 7: ၃၀၁။ (-ဇာ၊ဋ္ဌ၊▢။
+113,91,columns,L1=12 L2=12 L3=11 R1=12 R2=9 R3=14,,,,
+114,92,columns,L1=7 L2=17 L3=10 R1=10 R2=14 R3=9,,one or two letters unreadable,"right column, bottom part",R3 line 4: ဆတိ၊ မ၊ဋီ၊၃။၂၂▢။
+115,93,columns,L1=15 L2=5 L3=13 R1=12 R2=8 R3=13,,,,
+116,94,columns,L1=11 L2=13 L3=11 R1=11 R2=10 R3=14,,,,
+117,95,columns,L1=10 L2=11 L3=11 R1=11 R2=10 R3=9,,,,
+118,96,columns,L1=11 L2=14 L3=7 R1=11 R2=13 R3=12,,,,
+119,97,columns,L1=12 L2=13 L3=11 R1=12 R2=11 R3=13,,,,
+120,98,columns,L1=10 L2=13 L3=13 R1=12 R2=17 R3=7,,one or two letters unreadable,"right column, middle part",R2 line 6: ဉာဏ် = ရှေး၌နေ▢ူးသော ခန္ဓာအစဉ
+121,99,columns,L1=13 L2=11 L3=12 R1=12 R2=17 R3=7,,,,
+122,100,columns,L1=12 L2=14 L3=10 R1=12 R2=11 R3=10,,,,
+123,101,columns,L1=14 L2=11 L3=9 R1=11 R2=10 R3=13,,letters lost or broken,"left column, bottom part; right column, middle part",L3 line 6: ဒီ၊ဋ္ဌ၊၂။▢။ (-ဒီ၊ဋီ၊၂။၉။; R2 line 2: မန္တြဝ▢မ်-သံ။]လက္ခဏမန; R2 line 10: သီ၊ဋီ၊သစ်၊၁။၃▢၆။
+124,102,columns,L1=12 L2=11 L3=11 R1=10 R2=13 R3=12,,one or two letters unreadable,"left column, top part; right column, bottom part",L1 line 4: ကတာ။ ဝိ၊၂။၂▢၂၊၂၃၀။ ယထာမိတ္; R3 line 12: သဘာဝံ ▢ ဓာရေန္တီတိ ဝါ
+125,103,columns,L1=11 L2=17 L3=7 R1=12 R2=11 R3=12,,one or two letters unreadable,"left column, top part",L1 line 9: ▢၁၅၊၁၂၆။ ဝဇိရ။၃
+126,104,columns,L1=8 L2=14 L3=13 R1=12 R2=12 R3=11,,,,
+127,105,columns,L1=8 L2=16 L3=11 R1=12 R2=12 R3=9,,,,
+128,106,columns,L1=9 L2=11 L3=15 R1=13 R2=10 R3=11,,,,
+129,107,columns,L1=11 L2=16 L3=8 R1=13 R2=12 R3=10,,,,
+130,108,columns,L1=12 L2=10 L3=12 R1=12 R2=10 R3=13,,,,
+131,109,columns,L1=12 L2=10 L3=12 R1=13 R2=11 R3=9,,,,
+132,110,columns,L1=11 L2=10 L3=14 R1=12 R2=13 R3=8,,one or two letters unreadable,"left column, bottom part; right column, bottom part",L3 line 7: (ထီ၊ပု) ▢ဟဝိဟိ-ပြာ။](က); R3 line 7: ဝိ▢ယမ်-သံ။] အာရုံ
+133,111,columns,L1=12 L2=13 L3=9 R1=11 R2=10 R3=14,,,,
+134,112,columns,L1=14 L2=14 L3=8 R1=12 R2=11 R3=12,,,,
+135,113,columns,L1=12 L2=13 L3=10 R1=9 R2=16 R3=8,,letters lost or broken,"left column, top part",L1 line 12: ▢▢ာ ▢။ ဝဇိရ။၄၁၇
+136,114,columns,L1=12 L2=10 L3=11 R1=12 R2=14 R3=8,,,,
+137,115,columns,L1=13 L2=6 L3=16 R1=9 R2=15 R3=11,,one or two letters unreadable,"left column, top part",L1 line 1: ၃၈။ မူလဋီ၊၃။၁၇▢။ အနုဋီ၊၁။၃၃။
+138,116,columns,L1=7 L2=17 L3=10 R1=13 R2=14 R3=8,,,,
+139,117,columns,L1=14 L2=9 L3=12 R1=14 R2=9 R3=12,,,,
+140,118,columns,L1=12 L2=14 L3=9 R1=16 R2=9 R3=10,,,,
+141,119,columns,L1=10 L2=15 L3=10 R1=16 R2=3 R3=16,,,,
+142,120,columns,L1=13 L2=9 L3=13 R1=10 R2=15 R3=10,,,,
+143,121,columns,L1=12 L2=10 L3=13 R1=15 R2=5 R3=15,,,,
+144,122,columns,L1=13 L2=10 L3=11 R1=10 R2=17 R3=7,,,,
+145,123,columns,L1=14 L2=9 L3=11 R1=10 R2=10 R3=14,,,,
+146,124,columns,L1=7 L2=16 L3=11 R1=9 R2=14 R3=12,,,,
+147,125,columns,L1=15 L2=7 L3=13 R1=10 R2=14 R3=10,,,,
+148,126,columns,L1=12 L2=13 L3=10 R1=7 R2=12 R3=16,,,,
+149,127,columns,L1=12 L2=10 L3=13 R1=14 R2=13 R3=8,,,,
+150,128,columns,L1=8 L2=13 L3=14 R1=11 R2=12 R3=13,,,,
+151,129,columns,L1=12 L2=12 L3=10 R1=14 R2=10 R3=12,,,,
+152,130,columns,L1=12 L2=13 L3=11 R1=11 R2=12 R3=13,,,,
+153,131,columns,L1=16 L2=7 L3=12 R1=10 R2=16 R3=8,,,,
+154,132,columns,L1=12 L2=10 L3=12 R1=12 R2=9 R3=12,,,,
+155,133,columns,L1=10 L2=11 L3=12 R1=9 R2=13 R3=12,,,,
+156,134,columns,L1=11 L2=8 L3=14 R1=12 R2=7 R3=14,,,,
+157,135,columns,L1=12 L2=10 L3=12 R1=9 R2=14 R3=11,,,,
+158,136,columns,L1=9 L2=14 L3=12 R1=12 R2=14 R3=10,,,,
+159,137,columns,L1=13 L2=9 L3=12 R1=13 R2=10 R3=12,,,,
+160,138,columns,L1=12 L2=9 L3=14 R1=13 R2=12 R3=11,,,,
+161,139,columns,L1=12 L2=9 L3=15 R1=13 R2=10 R3=12,,,,
+162,140,columns,L1=12 L2=10 L3=12 R1=12 R2=11 R3=11,,,,
+163,141,columns,L1=8 L2=13 L3=12 R1=11 R2=7 R3=15,,,,
+164,142,columns,L1=12 L2=8 L3=16 R1=13 R2=11 R3=11,,,,
+165,143,columns,L1=12 L2=14 L3=8 R1=11 R2=15 R3=9,,,,
+166,144,columns,L1=11 L2=10 L3=11 R1=10 R2=12 R3=12,,,,
+167,145,columns,L1=11 L2=17 L3=7 R1=12 R2=12 R3=10,,,,
+168,146,columns,L1=14 L2=6 L3=15 R1=7 R2=15 R3=13,,,,
+169,147,columns,L1=10 L2=12 L3=12 R1=12 R2=11 R3=12,,one or two letters unreadable,"left column, bottom part",L3 line 6: ေတိ ဥပရမာမ၊ နသ▢ာမ၊
+170,148,columns,L1=10 L2=10 L3=14 R1=12 R2=11 R3=11,,,,
+171,149,columns,L1=11 L2=16 L3=7 R1=14 R2=6 R3=15,,one or two letters unreadable,"left column, bottom part",L3 line 2: [ယမ+သာဒန။ ယမသ▢န=
+172,150,columns,L1=14 L2=13 L3=8 R1=12 R2=10 R3=12,,,,
+173,151,columns,L1=11 L2=12 L3=9 R1=13 R2=9 R3=11,,,,
+174,152,columns,L1=12 L2=13 L3=10 R1=16 R2=7 R3=13,,one or two letters unreadable,"right column, top part",R1 line 13: ု မိစ္ဆသိ။ ဇာ၊▢။၁၃၄။
+175,153,columns,L1=13 L2=12 L3=10 R1=10 R2=13 R3=11,,,,
+176,154,columns,L1=13 L2=10 L3=11 R1=13 R2=8 R3=12,,one or two letters unreadable,"right column, middle part",R2 line 1: ▢ဝတ္ထရ (ပု) [ယဝ
+177,155,columns,L1=14 L2=5 L3=14 R1=13 R2=11 R3=9,,,,
+178,156,columns,L1=9 L2=13 L3=11 R1=11 R2=14 R3=9,,,,
+179,157,columns,L1=11 L2=11 L3=13 R1=13 R2=13 R3=10,,,,
+180,158,columns,L1=14 L2=7 L3=14 R1=10 R2=13 R3=11,,,,
+181,159,columns,L1=12 L2=12 L3=10 R1=15 R2=6 R3=14,,,,
+182,160,columns,L1=15 L2=13 L3=7 R1=13 R2=11 R3=11,,,,
+183,161,columns,L1=10 L2=17 L3=8 R1=11 R2=12 R3=11,,,,
+184,162,columns,L1=12 L2=9 L3=14 R1=15 R2=11 R3=8,,,,
+185,163,columns,L1=11 L2=11 L3=11 R1=10 R2=14 R3=9,,,,
+186,164,columns,L1=11 L2=9 L3=13 R1=11 R2=9 R3=14,,,,
+187,165,columns,L1=13 L2=12 L3=9 R1=12 R2=13 R3=8,,,,
+188,166,columns,L1=11 L2=11 L3=11 R1=8 R2=16 R3=11,,,,
+189,167,columns,L1=9 L2=15 L3=10 R1=10 R2=16 R3=8,,,,
+190,168,columns,L1=12 L2=10 L3=13 R1=13 R2=11 R3=11,,,,
+191,169,columns,L1=8 L2=15 L3=9 R1=13 R2=10 R3=11,,,,
+192,170,columns,L1=13 L2=14 L3=8 R1=13 R2=8 R3=14,,,,
+193,171,columns,L1=11 L2=9 L3=13 R1=12 R2=13 R3=9,,,,
+194,172,columns,L1=11 L2=13 L3=9 R1=8 R2=15 R3=10,,,,
+195,173,columns,L1=14 L2=6 L3=14 R1=12 R2=14 R3=9,,one or two letters unreadable,"right column, middle part",R2 line 14: အံ၊ဋီ၊၃။၂▢၅။ (-သံ၊ဋီ၊၁။၂
+196,174,columns,L1=10 L2=13 L3=11 R1=9 R2=14 R3=13,,,,
+197,175,columns,L1=10 L2=13 L3=12 R1=10 R2=13 R3=10,,,,
+198,176,columns,L1=11 L2=12 L3=10 R1=12 R2=14 R3=8,,,,
+199,177,columns,L1=8 L2=14 L3=12 R1=12 R2=10 R3=11,,,,
+200,178,columns,L1=12 L2=12 L3=9 R1=11 R2=14 R3=8,,,,
+201,179,columns,L1=10 L2=10 L3=15 R1=15 R2=5 R3=15,,,,
+202,180,columns,L1=12 L2=14 L3=9 R1=14 R2=4 R3=17,,,,
+203,181,columns,L1=12 L2=13 L3=10 R1=12 R2=13 R3=11,,,,
+204,182,columns,L1=11 L2=12 L3=13 R1=9 R2=20 R3=6,,,,
+205,183,columns,L1=7 L2=21 L3=7 R1=11 R2=11 R3=14,,,,
+206,184,columns,L1=11 L2=13 L3=11 R1=9 R2=13 R3=13,,,,
+207,185,columns,L1=9 L2=15 L3=9 R1=13 R2=9 R3=11,,one or two letters unreadable,"left column, middle part",L2 line 4: ဟုလာ....။ ဝိ၊၁▢၂၁၈၊၃၃၃။
+208,186,columns,L1=9 L2=13 L3=13 R1=15 R2=7 R3=13,,,,
+209,187,columns,L1=9 L2=14 L3=13 R1=9 R2=10 R3=15,,,,
+210,188,columns,L1=14 L2=7 L3=13 R1=11 R2=11 R3=13,,,,
+211,189,columns,L1=11 L2=9 L3=14 R1=13 R2=5 R3=16,,,,
+212,190,columns,L1=11 L2=10 L3=14 R1=13 R2=11 R3=12,,,,
+213,191,columns,L1=13 L2=13 L3=9 R1=12 R2=12 R3=12,,,,
+214,192,columns,L1=9 L2=14 L3=12 R1=15 R2=9 R3=11,,,,
+215,193,columns,L1=11 L2=12 L3=12 R1=10 R2=12 R3=10,,,,
+216,194,columns,L1=12 L2=5 L3=16 R1=12 R2=10 R3=12,,,,
+217,195,columns,L1=13 L2=9 L3=13 R1=16 R2=8 R3=11,,,,
+218,196,columns,L1=9 L2=14 L3=12 R1=15 R2=11 R3=9,,,,
+219,197,columns,L1=11 L2=13 L3=10 R1=8 R2=14 R3=11,,,,
+220,198,columns,L1=9 L2=18 L3=7 R1=6 R2=15 R3=13,,,,
+221,199,columns,L1=13 L2=11 L3=10 R1=11 R2=9 R3=14,,,,
+222,200,columns,L1=12 L2=11 L3=12 R1=14 R2=12 R3=10,,,,
+223,201,columns,L1=12 L2=10 L3=13 R1=8 R2=18 R3=10,,one or two letters unreadable,"left column, middle part",L2 line 5: ဓိ။ သုတ္တနိ။ ၃▢၀။
+224,202,columns,L1=15 L2=6 L3=14 R1=10 R2=14 R3=12,,,,
+225,203,columns,L1=8 L2=15 L3=12 R1=13 R2=12 R3=9,,,,
+226,204,columns,L1=11 L2=15 L3=10 R1=14 R2=8 R3=12,,,,
+227,205,columns,L1=13 L2=10 L3=11 R1=11 R2=11 R3=12,,,,
+228,206,columns,L1=9 L2=14 L3=12 R1=9 R2=12 R3=12,,,,
+229,207,columns,L1=11 L2=12 L3=11 R1=15 R2=8 R3=13,,,,
+230,208,columns,L1=15 L2=11 L3=10 R1=15 R2=8 R3=13,,,,
+231,209,columns,L1=12 L2=11 L3=12 R1=12 R2=12 R3=11,,,,
+232,210,columns,L1=13 L2=12 L3=10 R1=7 R2=17 R3=11,,one or two letters unreadable,"left column, top part",L1 line 9: ၂၅။ ဇာ၊ဋ္ဌ၊၁။ ▢၄၄။ (ဂ) ယေ ကေစ
+233,211,columns,L1=10 L2=14 L3=12 R1=15 R2=8 R3=12,,one or two letters unreadable,"left column, bottom part",L3 line 2: ၆၈။ ဝိ၊ဋ္ဌ၊၁။၂▢၀။ ဝိ၊ဋ္ဌ၊၃။၁၁
+234,212,columns,L1=10 L2=13 L3=12 R1=16 R2=9 R3=9,,one or two letters unreadable,"left column, middle part",L2 line 11: ၁။၃၁။ အနုဋီ၊▢။၆၇။ သမဿ ယာနံ။
+235,213,columns,L1=13 L2=12 L3=9 R1=13 R2=5 R3=16,,one or two letters unreadable,"right column, top part",R1 line 5: ာလော မဟာရာဇ ဝိ▢တဗလကာယဿ; R1 line 6: ုတ္တနိ၊ဋ္ဌ၊၁။၅▢၊
+236,214,columns,L1=10 L2=12 L3=12 R1=13 R2=12 R3=9,,,,
+237,215,columns,L1=12 L2=12 L3=10 R1=11 R2=11 R3=12,,,,
+238,216,columns,L1=10 L2=11 L3=13 R1=14 R2=11 R3=9,,,,
+239,217,columns,L1=14 L2=9 L3=11 R1=9 R2=15 R3=9,,one or two letters unreadable,"right column, middle part; right column, bottom part",R2 line 10: ▢၈၃။; R3 line 8: ဝံ နိဿာယ။ အဘိ၊▢။၃။၁၀၀။
+240,218,columns,L1=14 L2=6 L3=13 R1=11 R2=13 R3=9,,,,
+241,219,columns,L1=12 L2=11 L3=10 R1=11 R2=12 R3=12,,one or two letters unreadable,"right column, bottom part",R3 line 9: ဂေဟဿိတပေမေန ပ▢ေ▢ာတိ။ မ၊ဋ္ဌ၊၃
+242,220,columns,L1=12 L2=14 L3=9 R1=13 R2=8 R3=10,,one or two letters unreadable,"left column, top part",L1 line 12: ဇာ၊၂။▢၇။ ယာပေတု- သံ၊
+243,221,columns,L1=10 L2=13 L3=9 R1=12 R2=14 R3=8,,,,
+244,222,columns,L1=15 L2=7 L3=13 R1=9 R2=14 R3=11,,,,
+245,223,columns,L1=12 L2=12 L3=11 R1=12 R2=12 R3=10,,,,
+246,224,columns,L1=11 L2=13 L3=12 R1=14 R2=10 R3=12,,,,
+247,225,columns,L1=16 L2=10 L3=9 R1=12 R2=14 R3=9,,,,
+248,226,columns,L1=13 L2=11 L3=12 R1=12 R2=12 R3=9,,,,
+249,227,columns,L1=9 L2=14 L3=11 R1=12 R2=10 R3=11,,,,
+250,228,columns,L1=8 L2=15 L3=11 R1=11 R2=15 R3=8,,,,
+251,229,columns,L1=12 L2=9 L3=12 R1=12 R2=16 R3=8,,,,
+252,230,columns,L1=12 L2=9 L3=15 R1=12 R2=14 R3=10,,,,
+253,231,columns,L1=13 L2=7 L3=16 R1=11 R2=14 R3=9,,one or two letters unreadable,"left column, bottom part",L3 line 4: ၁၇၅။ (ဓာန်။ ၁၁▢၃-၌
+254,232,columns,L1=11 L2=7 L3=16 R1=12 R2=13 R3=10,,one or two letters unreadable,"left column, bottom part",L3 line 14: ုး။(ဝိ၊ဋ္ဌ၊၃။၁▢၅။) တစ်နည်း-(၁
+255,233,columns,L1=13 L2=10 L3=11 R1=12 R2=12 R3=9,,one or two letters unreadable,"left column, bottom part",L3 line 9: တံ။ ဝိမတိ၊၂။၁၉▢။
+256,234,columns,L1=10 L2=16 L3=9 R1=11 R2=14 R3=10,,one or two letters unreadable,"left column, middle part",L2 line 8: ဒီ၊ဋ္ဌ၊၂။▢၀၇။ အံ၊ဋ္ဌ၊၃။၁
+257,235,columns,L1=13 L2=6 L3=16 R1=10 R2=12 R3=11,,,,
+258,236,columns,L1=7 L2=16 L3=12 R1=7 R2=16 R3=11,,,,
+259,237,columns,L1=12 L2=14 L3=9 R1=13 R2=8 R3=12,,,,
+260,238,columns,L1=10 L2=13 L3=12 R1=12 R2=16 R3=8,,,,
+261,239,columns,L1=14 L2=9 L3=13 R1=9 R2=16 R3=9,,letters lost or broken,"left column, middle part; left column, bottom part",L2 line 8: ပမာ▢ဝသေန ဝိနီတာ။ အ; L2 line 9: (၈) ▢ကြင်အတိုင်းအရှ; L3 line 1: ဝတ▢ ▢စ္စိ၊ တာဝတာ
+262,240,columns,L1=13 L2=9 L3=13 R1=8 R2=16 R3=11,,,,
+263,241,columns,L1=10 L2=12 L3=13 R1=11 R2=14 R3=11,,,,
+264,242,columns,L1=15 L2=5 L3=15 R1=12 R2=9 R3=14,,,,
+265,243,columns,L1=13 L2=12 L3=10 R1=14 R2=11 R3=11,,one or two letters unreadable,"left column, bottom part",L3 line 2: မ၊ဋီ၊၁။၂၆၄။) ▢ာဝဘိစ္ဆက (၂)လည
+266,244,columns,L1=12 L2=12 L3=12 R1=12 R2=14 R3=10,,,,
+267,245,columns,L1=13 L2=12 L3=10 R1=11 R2=15 R3=9,,,,
+268,246,columns,L1=10 L2=16 L3=9 R1=11 R2=11 R3=12,,,,
+269,247,columns,L1=11 L2=8 L3=15 R1=10 R2=17 R3=8,,,,
+270,248,columns,L1=8 L2=18 L3=10 R1=12 R2=12 R3=12,,,,
+271,249,columns,L1=11 L2=7 L3=16 R1=10 R2=12 R3=11,,,,
+272,250,columns,L1=9 L2=15 L3=10 R1=13 R2=11 R3=9,,,,
+273,251,columns,L1=11 L2=12 L3=9 R1=12 R2=11 R3=9,,,,
+274,252,columns,L1=12 L2=11 L3=12 R1=14 R2=13 R3=9,,,,
+275,253,columns,L1=11 L2=9 L3=15 R1=12 R2=12 R3=11,,,,
+276,254,columns,L1=14 L2=9 L3=11 R1=12 R2=10 R3=12,,,,
+277,255,columns,L1=11 L2=14 L3=10 R1=12 R2=11 R3=12,,,,
+278,256,columns,L1=12 L2=10 L3=11 R1=11 R2=13 R3=10,,,,
+279,257,columns,L1=12 L2=12 L3=9 R1=10 R2=16 R3=9,,,,
+280,258,columns,L1=10 L2=13 L3=11 R1=10 R2=9 R3=14,,,,
+281,259,columns,L1=14 L2=10 L3=10 R1=12 R2=9 R3=12,,,,
+282,260,columns,L1=11 L2=14 L3=10 R1=16 R2=9 R3=10,,,,
+283,261,columns,L1=14 L2=9 L3=10 R1=11 R2=15 R3=8,,,,
+284,262,columns,L1=13 L2=9 L3=13 R1=9 R2=14 R3=12,,,,
+285,263,columns,L1=13 L2=8 L3=13 R1=13 R2=5 R3=16,,,,
+286,264,columns,L1=10 L2=12 L3=12 R1=11 R2=11 R3=10,,,,
+287,265,columns,L1=11 L2=8 L3=13 R1=11 R2=13 R3=11,,,,
+288,266,columns,L1=12 L2=15 L3=9 R1=15 R2=7 R3=12,,,,
+289,267,columns,L1=10 L2=13 L3=8 R1=10 R2=15 R3=9,,,,
+290,268,columns,L1=10 L2=14 L3=12 R1=13 R2=13 R3=10,,,,
+291,269,columns,L1=13 L2=10 L3=13 R1=10 R2=11 R3=14,,,,
+292,270,columns,L1=14 L2=7 L3=14 R1=10 R2=9 R3=15,,,,
+293,271,columns,L1=8 L2=11 L3=14 R1=13 R2=10 R3=11,,,,
+294,272,columns,L1=16 L2=10 L3=9 R1=12 R2=15 R3=9,,one or two letters unreadable,"right column, middle part",R2 line 5: (အံ၊▢၊၃။၂၁)တိ ဒါတုံ
+295,273,columns,L1=10 L2=9 L3=16 R1=14 R2=5 R3=15,,one or two letters unreadable,"left column, bottom part",L3 line 8: ပြည်၊ သျွ။၅။၁၇▢။) (၃)အလွန်-အက
+296,274,columns,L1=11 L2=13 L3=9 R1=10 R2=14 R3=11,,one or two letters unreadable,"right column, middle part",R2 line 14: မဟာ▢ဝိနာ။ ဝိ၊ဋ္ဌ၊၄
+297,275,columns,L1=10 L2=14 L3=11 R1=11 R2=9 R3=12,,one or two letters unreadable,"right column, top part",R1 line 3: ။ ပဋိသံ၊ဋ္ဌ၊၂။▢▢။ ဝိသုဒ္ဓိ၊၁။
+298,276,columns,L1=9 L2=14 L3=11 R1=14 R2=11 R3=9,,,,
+299,277,columns,L1=13 L2=8 L3=13 R1=7 R2=15 R3=12,,,,
+300,278,columns,L1=12 L2=16 L3=7 R1=13 R2=10 R3=11,,,,
+301,279,columns,L1=12 L2=8 L3=12 R1=13 R2=7 R3=13,,,,
+302,280,columns,L1=13 L2=8 L3=12 R1=10 R2=12 R3=11,,letters lost or broken,"left column, top part",print broken or faint
+303,281,columns,L1=9 L2=13 L3=12 R1=13 R2=14 R3=8,,,,
+304,282,columns,L1=12 L2=12 L3=10 R1=9 R2=13 R3=12,,,,
+305,283,columns,L1=12 L2=9 L3=13 R1=10 R2=12 R3=10,,,,
+306,284,columns,L1=12 L2=12 L3=9 R1=12 R2=10 R3=12,,,,
+307,285,columns,L1=12 L2=11 L3=11 R1=12 R2=13 R3=10,,,,
+308,286,columns,L1=11 L2=11 L3=11 R1=12 R2=8 R3=13,,,,
+309,287,columns,L1=11 L2=15 L3=8 R1=11 R2=10 R3=12,,one or two letters unreadable,"right column, bottom part",R3 line 9: ၃။၃၆▢။
+310,288,columns,L1=13 L2=5 L3=16 R1=15 R2=8 R3=11,,,,
+311,289,columns,L1=10 L2=15 L3=10 R1=6 R2=13 R3=14,,one or two letters unreadable,"left column, top part",L1 line 7: ၃၀၄။ ဝိမတိ၊၂။၁▢၆) လည်းကြည့်။
+312,290,columns,L1=12 L2=11 L3=12 R1=12 R2=6 R3=15,,,,
+313,291,columns,L1=10 L2=10 L3=13 R1=11 R2=9 R3=15,,,,
+314,292,columns,L1=13 L2=12 L3=11 R1=16 R2=4 R3=15,,,,
+315,293,columns,L1=10 L2=11 L3=11 R1=11 R2=11 R3=12,,one or two letters unreadable,"left column, top part",L1 line 2: ။၁၀၂။ အနုဋီ၊၁။▢၊ ဝိသုဒ္ဓိ၊
+316,294,columns,L1=11 L2=9 L3=14 R1=12 R2=13 R3=11,,one or two letters unreadable,"left column, top part",L1 line 4: ယေဝါပနက၌လာ▢ော(အဓိမောက္ခဟူ
+317,295,columns,L1=9 L2=16 L3=11 R1=12 R2=9 R3=15,,,,
+318,296,columns,L1=10 L2=13 L3=13 R1=12 R2=13 R3=11,,,,
+319,297,columns,L1=11 L2=12 L3=11 R1=15 R2=6 R3=14,,,,
+320,298,columns,L1=13 L2=13 L3=10 R1=14 R2=11 R3=9,,one or two letters unreadable,"left column, middle part",L2 line 1: ၉။ အံ၊ဋ္ဌ၊၂။၃၀▢။ ဇာ၊ဋ္ဌ၊၄။
+321,299,columns,L1=12 L2=6 L3=16 R1=16 R2=7 R3=11,,one or two letters unreadable,"right column, bottom part",R3 line 1: ယောဂ▢ဏ္ဏ (န) [ ယောဂ; R3 line 6: ယောဂဇာ▢နသတ္ထ (န) [ ယေ
+322,300,columns,L1=12 L2=11 L3=12 R1=12 R2=10 R3=10,,one or two letters unreadable,"right column, bottom part",R3 line 4: ဒိ ▢ကော သမ္ပယုတ္တဓ
+323,301,columns,L1=12 L2=9 L3=14 R1=9 R2=10 R3=15,,,,
+324,302,columns,L1=11 L2=11 L3=11 R1=12 R2=11 R3=10,,,,
+325,303,columns,L1=12 L2=9 L3=13 R1=8 R2=16 R3=9,,,,
+326,304,columns,L1=12 L2=11 L3=12 R1=12 R2=11 R3=10,,,,
+327,305,columns,L1=10 L2=9 L3=14 R1=15 R2=7 R3=14,,,,
+328,306,columns,L1=12 L2=15 L3=8 R1=13 R2=12 R3=9,,,,
+329,307,columns,L1=11 L2=8 L3=15 R1=8 R2=14 R3=12,,one or two letters unreadable,"left column, bottom part",L3 line 10: ျ။ ယောဂျ-သံ။ပေ▢၊
+330,308,columns,L1=8 L2=14 L3=11 R1=11 R2=11 R3=12,,,,
+331,309,columns,L1=10 L2=13 L3=10 R1=13 R2=6 R3=14,,letters lost or broken,"left column, bottom part; right column, bottom part",L3 line 4: နုဋီ၊၁။၅၂။ (-၇▢၊၁၃၂၊၁၆၇။); R3 line 6: ိသုဒ္ဓိ၊ဋီ၊၁။၃▢။); R3 line 14: ဣဒံ ပန နေသံ ဝိ▢ေ-
+332,310,columns,L1=8 L2=11 L3=16 R1=11 R2=11 R3=12,,,,
+333,311,columns,L1=14 L2=10 L3=10 R1=12 R2=13 R3=10,,,,
+334,312,columns,L1=14 L2=10 L3=10 R1=10 R2=12 R3=11,,one or two letters unreadable,"left column, middle part",L2 line 9: ဂါဝုတအ▢ုယောဇနာနိပိ သင
+335,313,columns,L1=12 L2=12 L3=10 R1=11 R2=12 R3=10,,,,
+336,314,columns,L1=12 L2=16 L3=7 R1=12 R2=9 R3=12,,,,
+337,315,columns,L1=13 L2=9 L3=11 R1=12 R2=11 R3=12,,,,
+338,316,columns,L1=11 L2=10 L3=12 R1=10 R2=13 R3=11,,,,
+339,317,columns,L1=10 L2=12 L3=9 R1=11 R2=10 R3=12,,one or two letters unreadable,"left column, top part",L1 line 9: နာမ ▢ောတိ။ အံ၊ဋ္ဌ၊၃
+340,318,columns,L1=6 L2=14 L3=14 R1=12 R2=12 R3=12,,,,
+341,319,columns,L1=10 L2=11 L3=12 R1=12 R2=8 R3=14,,,,
+342,320,columns,L1=11 L2=11 L3=13 R1=12 R2=14 R3=10,,,,
+343,321,columns,L1=12 L2=13 L3=10 R1=11 R2=11 R3=14,,,,
+344,322,columns,L1=13 L2=11 L3=12 R1=13 R2=15 R3=8,,,,
+345,323,columns,L1=14 L2=11 L3=11 R1=12 R2=10 R3=12,,letters lost or broken,"left column, middle part; left column, bottom part; right column, top part; right column, bottom part",L2 line 8: ၉။ သံ၊ဋ္ဌ၊၃။၁၅▢။ ယောဇေန္တိ-ဇာ; L3 line 3: ဒီ ၂။၁▢၊၂၄။ မ၊၂။၃၂၀-၁; R1 line 1: ုတ္တနိ၊ဋ္ဌ၊၁။၆▢။အပ၊ဋ္ဌ၊၁၊၁၇၈။; R3 line 4: ော။ သံ၊ဋီ၊၁။၂၆▢။ (၄)
+346,324,columns,L1=9 L2=14 L3=12 R1=12 R2=13 R3=11,,,,
+347,325,columns,L1=12 L2=12 L3=11 R1=11 R2=13 R3=12,,one or two letters unreadable,"right column, top part; right column, middle part",R1 line 8: ယထာဝုတ္တ▢ ယေနေဝ ယောဇေတဗ; R2 line 5: ိ ယောဇေန္တော။ ▢၊ဋီ၊၁။၁၈၈။
+348,326,columns,L1=12 L2=10 L3=10 R1=10 R2=14 R3=11,,,,
+349,327,columns,L1=12 L2=13 L3=11 R1=13 R2=11 R3=11,,,,
+350,328,columns,L1=12 L2=7 L3=15 R1=10 R2=10 R3=13,,,,
+351,329,columns,L1=12 L2=9 L3=11 R1=10 R2=11 R3=13,,,,
+352,330,columns,L1=14 L2=6 L3=15 R1=11 R2=13 R3=12,,letters lost or broken,"left column, top part; right column, top part; right column, bottom part",L1 line 7: သံ၊ဋီ၊၂။၃၈▢။ ယောဓာဇီဝေါ ရ; R1 line 8: ၁-သုတ်။ အံ၊၁။၄▢၀-၁။ ပဉ္စကနိပါ; R1 line 10: ၂။ ပဉ္စကနိပါတပ▢ဠိ၊ ၂-ပဏ္ဏာသက၊; R3 line 6: စ▢ လမ်း၌ ကျဆုံးသ
+353,331,columns,L1=10 L2=14 L3=10 R1=11 R2=8 R3=15,,one or two letters unreadable,"left column, bottom part",L3 line 5: ဒီ၊ဋ္ဌ၊၁။▢၄▢။ အံ၊ဋ္ဌ၊၃။၁
+354,332,columns,L1=16 L2=8 L3=11 R1=13 R2=9 R3=11,,letters lost or broken,"left column, middle part; right column, top part; right column, bottom part",L2 line 6: ၄၅▢။(ပန်းသေးခြေတု; R1 line 4: ၀။ ( - သံ၊ဋ္ဌ၊▢။၁၈၀။ အဘိ၊ဋ္ဌ၊; R3 line 9: ်ဋီကာ။ (ပါရာ၊ဂ▢ိ၊
+355,333,columns,L1=10 L2=12 L3=13 R1=11 R2=10 R3=14,,one or two letters unreadable,"left column, bottom part",L3 line 4: ဓာတု။၁၃▢။ ဓာန်၊ဋီ။၁၅၂-
+356,334,columns,L1=15 L2=9 L3=12 R1=11 R2=12 R3=13,,,,
+357,335,columns,L1=12 L2=10 L3=12 R1=10 R2=14 R3=12,,letters lost or broken,"right column, bottom part",R3 line 11: သမ္ဘဝ-ကို အာသ▢▢သန(ဝါ); R3 line 12: သာ▢ပစ္စယလောပ-ကြံသ
+358,336,columns,L1=15 L2=9 L3=11 R1=10 R2=10 R3=14,,,,
+359,337,columns,L1=14 L2=9 L3=12 R1=14 R2=6 R3=13,,,,
+360,338,columns,L1=11 L2=11 L3=13 R1=11 R2=15 R3=10,,one or two letters unreadable,"left column, middle part",L2 line 9: ၆။ အဘိ၊ဋ္ဌ၊၁။၉▢။ ယောနိသော-
+361,339,columns,L1=12 L2=17 L3=6 R1=10 R2=12 R3=13,,,,
+362,340,columns,L1=12 L2=12 L3=12 R1=12 R2=14 R3=10,,,,
+363,341,columns,L1=13 L2=12 L3=11 R1=10 R2=11 R3=15,,,,
+364,342,columns,L1=7 L2=17 L3=12 R1=13 R2=6 R3=15,,,,
+365,343,columns,L1=11 L2=12 L3=11 R1=11 R2=10 R3=14,,one or two letters unreadable,"right column, bottom part",R3 line 12: ပဋိသံ၊ဋ္ဌ၊၁။၂▢၅။ သဗ္ဗေ ဧတေ
+366,344,columns,L1=9 L2=16 L3=10 R1=9 R2=13 R3=11,,,,
+367,345,columns,L1=7 L2=15 L3=13 R1=12 R2=12 R3=11,,,,
+368,346,columns,L1=10 L2=16 L3=8 R1=7 R2=21 R3=7,,,,
+369,347,columns,L1=11 L2=8 L3=16 R1=13 R2=9 R3=11,,letters lost or broken,"left column, middle part; left column, bottom part; right column, top part",L2 line 7: ဒ္ဓိ။ဓာန်၊ဋီ၊ ▢၅၀။; L3 line 15: ဒီ၊၁။၁၀▢။ မ၊၁။၁၁၆။ သံ၊; R1 line 5: ွာ။ ဓမ္မ၊ဋ္ဌ၊ ▢။၈၃။ (ဃ) အာ-
+370,348,columns,L1=8 L2=17 L3=9 R1=14 R2=9 R3=12,,,,
+371,349,columns,L1=13 L2=10 L3=11 R1=10 R2=15 R3=11,,,,
+372,350,columns,L1=12 L2=9 L3=15 R1=12 R2=8 R3=15,,,,
+373,351,columns,L1=14 L2=9 L3=13 R1=12 R2=9 R3=14,,,,
+374,352,columns,L1=9 L2=18 L3=8 R1=10 R2=15 R3=10,,,,
+375,353,columns,L1=11 L2=11 L3=13 R1=13 R2=9 R3=12,,,,
+376,354,columns,L1=12 L2=12 L3=10 R1=11 R2=13 R3=9,,,,
+377,355,columns,L1=8 L2=16 L3=11 R1=9 R2=15 R3=9,,,,
+378,356,columns,L1=14 L2=8 L3=12 R1=8 R2=15 R3=10,,,,
+379,357,columns,L1=12 L2=10 L3=11 R1=13 R2=9 R3=12,,,,
+380,358,columns,L1=11 L2=11 L3=12 R1=12 R2=11 R3=11,,,,
+381,359,columns,L1=13 L2=8 L3=15 R1=9 R2=15 R3=12,,one or two letters unreadable,"right column, bottom part",R3 line 6: ဝိ၊ဋ္ဌ၊၂။၂၁၆။ ▢၊ဋ္ဌ၊၃။၃၀၇။
+382,360,columns,L1=12 L2=11 L3=9 R1=10 R2=12 R3=12,,,,
+383,361,columns,L1=12 L2=12 L3=10 R1=13 R2=7 R3=15,,,,
+384,362,columns,L1=12 L2=11 L3=11 R1=8 R2=18 R3=8,,,,
+385,363,columns,L1=12 L2=12 L3=10 R1=10 R2=14 R3=9,,one or two letters unreadable,"left column, middle part",L2 line 2: ဌ၊၂။၃၁။ အံ၊ဋီ၊▢။၇၀။
+386,364,columns,L1=8 L2=14 L3=10 R1=13 R2=9 R3=13,,,,
+387,365,columns,L1=11 L2=12 L3=11 R1=11 R2=10 R3=12,,,,
+388,366,columns,L1=11 L2=13 L3=10 R1=10 R2=13 R3=10,,,,
+389,367,columns,L1=11 L2=13 L3=10 R1=12 R2=11 R3=11,,,,
+390,368,columns,L1=11 L2=15 L3=9 R1=8 R2=17 R3=10,,,,
+391,369,columns,L1=16 L2=8 L3=10 R1=10 R2=11 R3=10,,,,
+392,370,columns,L1=14 L2=12 L3=7 R1=12 R2=12 R3=10,,,,
+393,371,columns,L1=11 L2=12 L3=11 R1=12 R2=14 R3=8,,one or two letters unreadable,"left column, top part",L1 line 4: ာတ်ရုံ- ရုပ်ရှ▢ ရုံ ၌-တည်-သီဆ; L1 line 5: ပြ-သော။မနောဝိည▢ဏဓာတု လောဘ
+394,372,columns,L1=11 L2=10 L3=12 R1=8 R2=13 R3=12,,letters lost or broken,"left column, top part; left column, bottom part; right column, bottom part",L1 line 9: ိ ရဂု ရာဇာ။ ဏွ▢ဒိ၊၆။ (၂) ရဃိ; L3 line 5: စီကုံး နှုံ -▢ ခြင်း။ (၁)နိမ; R3 line 2: စိပ (မ၊ဋ္ဌ၊၃။၂▢၉။) နှင့် ကေသ
+395,373,columns,L1=8 L2=14 L3=12 R1=14 R2=10 R3=9,,,,
+396,374,columns,L1=11 L2=15 L3=8 R1=11 R2=12 R3=11,,,,
+397,375,columns,L1=13 L2=13 L3=9 R1=11 R2=13 R3=11,,one or two letters unreadable,"left column, top part; left column, bottom part",L1 line 12: သုတ်▢ရာ ပုဆိုးကြမ်း; L3 line 5: ▢၆၂။ ဣတိဝုတ်။၂၅
+398,376,columns,L1=12 L2=11 L3=11 R1=9 R2=12 R3=14,,,,
+399,377,columns,L1=12 L2=11 L3=10 R1=10 R2=13 R3=12,,,,
+400,378,columns,L1=7 L2=18 L3=11 R1=14 R2=8 R3=11,,letters lost or broken,"left column, top part; left column, middle part; left column, bottom part; right column, bottom part",L1 line 6: ော်မူသည်၊ မ၊၁။▢၇-၈-(မ၊ဋ္ဌ၊; L1 line 7: ၂။▢၅။); L2 line 9: မ၊ဋ္ဌ၊▢။၂၇။ သာရတ္ထ၊၂။; L3 line 1: ဋ္ဌ၊၃။▢၉။ သာရတ္ထ၊၂။၃၂; L3 line 4: မ၊ဋီ၊၂။၁▢၇။) (၃) ကမ္မရေ; R3 line 11: ၅၉။ အပ၊ဋ္ဌ၊၁။၁▢၀။
+401,379,columns,L1=12 L2=9 L3=13 R1=12 R2=11 R3=9,,letters lost or broken,"left column, middle part; left column, bottom part; right column, top part; right column, middle part",L2 line 9: ရဇတမယေ။ မ၊ဋီ၊▢။၂၂၁။; L3 line 3: ္ကုထိတအပ္ပေါဒက▢ ဓုဂါယာသ; R1 line 11: ၁။၆၁။ ဇာ၊ဋ္ဌ၊၆▢။ သိင်္ဂါနိ ရဇ; R2 line 2: သောဏ္ဍာ] ငွေ▢န်းဆိုင်း- ငွေ; R2 line 6: ..။ ဇာ၊ဋ္ဌ၊၅။၅▢။
+402,380,columns,L1=9 L2=14 L3=11 R1=13 R2=10 R3=12,,letters lost or broken,"left column, bottom part; right column, middle part; right column, bottom part",L3 line 11: ိ။ သံ၊ဋ္ဌ၊၃။၂၅▢။; R2 line 6: သံ၊ဋ္ဌ၊ ▢။၄၂။; R3 line 10: ၂။▢၈၉။ သံ ဋ္ဌ၊၂။၁; R3 line 12: ာ။ ဒီ၊ ဋီ၊၂၊၃၄▢။ ရဇတ
+403,381,columns,L1=9 L2=16 L3=9 R1=11 R2=13 R3=10,,,,
+404,382,columns,L1=11 L2=13 L3=10 R1=14 R2=6 R3=13,,,,
+405,383,columns,L1=10 L2=12 L3=11 R1=13 R2=7 R3=15,,,,
+406,384,columns,L1=10 L2=10 L3=14 R1=11 R2=13 R3=12,,,,
+407,385,columns,L1=10 L2=17 L3=7 R1=10 R2=15 R3=10,,,,
+408,386,columns,L1=11 L2=10 L3=13 R1=13 R2=8 R3=12,,one or two letters unreadable,"right column, top part",R1 line 1: ▢ီဇနေတိ ဧတေသု သ
+409,387,columns,L1=10 L2=17 L3=7 R1=13 R2=10 R3=11,,,,
+410,388,columns,L1=14 L2=12 L3=10 R1=12 R2=10 R3=10,,one or two letters unreadable,"left column, middle part",L2 line 1: ။ ထေရ၊ဋ္ဌ၊၂။၅၂▢။
+411,389,columns,L1=12 L2=9 L3=12 R1=9 R2=15 R3=9,,,,
+412,390,columns,L1=12 L2=10 L3=11 R1=13 R2=8 R3=13,,,,
+413,391,columns,L1=12 L2=13 L3=9 R1=11 R2=10 R3=12,,,,
+414,392,columns,L1=13 L2=10 L3=10 R1=9 R2=12 R3=12,,,,
+415,393,columns,L1=10 L2=11 L3=13 R1=12 R2=11 R3=12,,,,
+416,394,columns,L1=9 L2=13 L3=11 R1=9 R2=13 R3=11,,,,
+417,395,columns,L1=10 L2=18 L3=7 R1=11 R2=15 R3=10,,one or two letters unreadable,"left column, bottom part",L3 line 4: နသမေန။ ဝိ၊ဋ္ဌ၊▢။၂၀၅။
+418,396,columns,L1=12 L2=12 L3=9 R1=11 R2=11 R3=11,,one or two letters unreadable,"right column, bottom part",R3 line 3: ဝိဓံ ရဇ္ဇဂတံ။ ▢ံ၊ဋ္ဌ၊၂။၂၃၇။
+419,397,columns,L1=14 L2=9 L3=12 R1=12 R2=11 R3=9,,,,
+420,398,columns,L1=8 L2=15 L3=10 R1=10 R2=13 R3=10,,,,
+421,399,columns,L1=11 L2=10 L3=13 R1=12 R2=9 R3=11,,,,
+422,400,columns,L1=10 L2=14 L3=9 R1=9 R2=12 R3=12,,,,
+423,401,columns,L1=10 L2=14 L3=10 R1=16 R2=6 R3=12,,letters lost or broken,"right column, top part; right column, middle part",R1 line 4: ပိုင်းအခြား၊ န▢ခြား၊ နယ်စပ်၊; R1 line 6: ိ၊ သင်္ဂဟ။ ၂၄၉▢ ရဇ္ဇသီမာ; R1 line 13: တာဝဂန္တွာ က▢ရဒဏ္ဍေန လေခံ က; R1 line 14: ၈၆၊(-အပ၊ဋ္ဌ၊၁။▢၉၅)၊ ကောသ-; R1 line 15: အတိက္ကမိတွာ ဇန▢ မဇ္ဈံ; R2 line 2: းသာ။ အာယသ္မာ ဘ▢ိယော အနဘိရ-
+424,402,columns,L1=11 L2=9 L3=14 R1=11 R2=12 R3=11,,one or two letters unreadable,"right column, bottom part",R3 line 11: ဿု အတ္တံ ရုန္ဓ▢် ဧတေနာတိ
+425,403,columns,L1=13 L2=14 L3=7 R1=12 R2=8 R3=13,,,,
+426,404,columns,L1=9 L2=15 L3=10 R1=12 R2=13 R3=8,,,,
+427,405,columns,L1=11 L2=10 L3=12 R1=12 R2=15 R3=9,,,,
+428,406,columns,L1=15 L2=8 L3=11 R1=13 R2=9 R3=12,,one or two letters unreadable,"right column, bottom part",R3 line 1: န္တ (တိ) [ ရန္▢+အ+အန္တ။ ထီ-၌
+429,407,columns,L1=8 L2=15 L3=11 R1=9 R2=12 R3=12,,one or two letters unreadable,"left column, top part; right column, bottom part",L1 line 6: သန္တ▢ီ သာဝကံ သကံ။ အ; R3 line 12: ရ▢ဉ္ဇတီ (ဒီ၊ဋ္ဌ၊
+430,408,columns,L1=7 L2=15 L3=11 R1=12 R2=11 R3=12,,one or two letters unreadable,"left column, top part; right column, bottom part",L1 line 6: ေတု (ဒီ၊ဋ္ဌ၊၂။▢၀၈။ အံ၊ဋ္ဌ၊၃။၂; R3 line 10: ဘိက္ခဝေ ဣတ္ထီ ▢ာ
+431,409,columns,L1=10 L2=13 L3=12 R1=13 R2=9 R3=14,,one or two letters unreadable,"left column, middle part",L2 line 9: ္ဌ⟨၁⟩ (န) [ရန္▢+ဌ။ ရဌန္တိ ဧတ္
+432,410,columns,L1=11 L2=14 L3=11 R1=12 R2=10 R3=13,,,,
+433,411,columns,L1=11 L2=12 L3=11 R1=14 R2=11 R3=11,,,,
+434,412,columns,L1=13 L2=11 L3=10 R1=9 R2=15 R3=10,,,,
+435,413,columns,L1=13 L2=9 L3=11 R1=12 R2=11 R3=11,,,,
+436,414,columns,L1=13 L2=10 L3=11 R1=9 R2=11 R3=13,,,,
+437,415,columns,L1=12 L2=11 L3=11 R1=12 R2=12 R3=10,,,,
+438,416,columns,L1=11 L2=12 L3=12 R1=12 R2=11 R3=11,,,,
+439,417,columns,L1=12 L2=12 L3=12 R1=11 R2=11 R3=14,,,,
+440,418,columns,L1=9 L2=14 L3=12 R1=10 R2=14 R3=10,,,,
+441,419,columns,L1=11 L2=11 L3=14 R1=12 R2=11 R3=13,,one or two letters unreadable,"left column, bottom part",L3 line 5: ထော။ ဓမ္မ၊ဋ္ဌ၊▢။
+442,420,columns,L1=11 L2=9 L3=15 R1=10 R2=10 R3=16,,one or two letters unreadable,"right column, top part",R1 line 5: ၅၅။)ရမု + (တန)▢တနက်။ရမေတိ
+443,421,columns,L1=13 L2=7 L3=16 R1=13 R2=11 R3=12,,,,
+444,422,columns,L1=12 L2=14 L3=10 R1=13 R2=10 R3=13,,,,
+445,423,columns,L1=15 L2=6 L3=14 R1=13 R2=15 R3=7,,,,
+446,424,columns,L1=9 L2=15 L3=11 R1=10 R2=9 R3=14,,,,
+447,425,columns,L1=12 L2=16 L3=8 R1=10 R2=12 R3=10,,,,
+448,426,columns,L1=8 L2=16 L3=11 R1=14 R2=7 R3=14,,,,
+449,427,columns,L1=12 L2=8 L3=14 R1=11 R2=12 R3=12,,,,
+450,428,columns,L1=13 L2=11 L3=11 R1=13 R2=10 R3=13,,,,
+451,429,columns,L1=14 L2=11 L3=11 R1=11 R2=6 R3=15,,,,
+452,430,columns,L1=8 L2=16 L3=10 R1=9 R2=19 R3=7,,,,
+453,431,columns,L1=13 L2=9 L3=12 R1=10 R2=12 R3=13,,one or two letters unreadable,"left column, middle part",L2 line 2: တိယ] ရတန▢စ▢မစေတီ။(အပရာဇ
+454,432,columns,L1=12 L2=7 L3=13 R1=7 R2=16 R3=12,,,,
+455,433,columns,L1=7 L2=14 L3=12 R1=12 R2=15 R3=7,,one or two letters unreadable,"left column, bottom part","L3 line 5: လေးပါး, ▢နိဗ္ဗာန်အားဖြင"
+456,434,columns,L1=13 L2=9 L3=11 R1=13 R2=7 R3=14,,,,
+457,435,columns,L1=13 L2=13 L3=8 R1=12 R2=11 R3=11,,one or two letters unreadable,"left column, top part",L1 line 8: မ▢၏။ သေက္ခ- အသေက
+458,436,columns,L1=11 L2=14 L3=9 R1=7 R2=18 R3=10,,,,
+459,437,columns,L1=9 L2=12 L3=13 R1=11 R2=13 R3=11,,,,
+460,438,columns,L1=14 L2=8 L3=13 R1=8 R2=13 R3=14,,,,
+461,439,columns,L1=13 L2=6 L3=15 R1=12 R2=9 R3=12,,,,
+462,440,columns,L1=12 L2=8 L3=12 R1=14 R2=9 R3=11,,,,
+463,441,columns,L1=13 L2=10 L3=11 R1=10 R2=9 R3=15,,,,
+464,442,columns,L1=11 L2=14 L3=9 R1=10 R2=12 R3=10,,,,
+465,443,columns,L1=12 L2=8 L3=14 R1=11 R2=9 R3=14,,one or two letters unreadable,"right column, top part",R1 line 8: သာရဘူတေ ဝိမာနဿ▢အဗ္ဘန္တရေ၊
+466,444,columns,L1=16 L2=7 L3=12 R1=11 R2=13 R3=11,,one or two letters unreadable,"right column, bottom part",R3 line 2: ဋ္ဌ၊၂။၃▢။ ဇာ၊ဋ္ဌ၊၃။၃၈၉
+467,445,columns,L1=12 L2=11 L3=11 R1=7 R2=17 R3=10,,,,
+468,446,columns,L1=10 L2=10 L3=14 R1=11 R2=9 R3=14,,,,
+469,447,columns,L1=11 L2=12 L3=12 R1=16 R2=12 R3=7,,,,
+470,448,columns,L1=14 L2=9 L3=12 R1=11 R2=8 R3=14,,,,
+471,449,columns,L1=10 L2=13 L3=10 R1=11 R2=11 R3=10,,,,
+472,450,columns,L1=9 L2=13 L3=12 R1=11 R2=11 R3=11,,one or two letters unreadable,"left column, middle part",L2 line 5: ၂၆၅။ ▢၇၁။ ဝ▢ိရ။၃၃၉။
+473,451,columns,L1=11 L2=13 L3=10 R1=12 R2=11 R3=11,,,,
+474,452,columns,L1=13 L2=8 L3=13 R1=11 R2=10 R3=13,,,,
+475,453,columns,L1=12 L2=11 L3=10 R1=15 R2=6 R3=12,,one or two letters unreadable,"left column, middle part; right column, top part","L2 line 6: ဋီ၊ ▢။၃၇၁။ဝိ၊ဝိနိစ္; R1 line 9: ပေး၍အရွတ်ဆ▢ခိုင်း,မိမိကို"
+476,454,columns,L1=13 L2=10 L3=11 R1=10 R2=13 R3=11,,,,
+477,455,columns,L1=12 L2=12 L3=10 R1=11 R2=13 R3=9,,,,
+478,456,columns,L1=12 L2=9 L3=13 R1=12 R2=10 R3=10,,,,
+479,457,columns,L1=11 L2=12 L3=10 R1=11 R2=13 R3=10,,,,
+480,458,columns,L1=13 L2=9 L3=12 R1=12 R2=7 R3=12,,,,
+481,459,columns,L1=15 L2=7 L3=12 R1=12 R2=9 R3=14,,,,
+482,460,columns,L1=7 L2=14 L3=13 R1=16 R2=5 R3=14,,one or two letters unreadable,"right column, top part",R1 line 12: ၁၉▢။ အံ၊ဋ္ဌ၊၂။၂၇၇
+483,461,columns,L1=13 L2=10 L3=10 R1=9 R2=14 R3=9,,,,
+484,462,columns,L1=9 L2=14 L3=10 R1=11 R2=9 R3=13,,,,
+485,463,columns,L1=12 L2=9 L3=13 R1=11 R2=7 R3=13,,,,
+486,464,columns,L1=11 L2=11 L3=9 R1=12 R2=13 R3=9,,,,
+487,465,columns,L1=12 L2=12 L3=8 R1=11 R2=11 R3=10,,,,
+488,466,columns,L1=11 L2=13 L3=9 R1=10 R2=15 R3=9,,,,
+489,467,columns,L1=12 L2=13 L3=11 R1=13 R2=11 R3=12,,,,
+490,468,columns,L1=11 L2=14 L3=11 R1=12 R2=11 R3=12,,,,
+491,469,columns,L1=7 L2=15 L3=13 R1=12 R2=10 R3=14,,,,
+492,470,columns,L1=7 L2=16 L3=12 R1=14 R2=7 R3=12,,one or two letters unreadable,"right column, middle part",R2 line 7: (-အံ၊ဋ္ဌ၊၂။▢၁)။
+493,471,columns,L1=11 L2=12 L3=11 R1=15 R2=10 R3=9,,one or two letters unreadable,"left column, top part; right column, top part",L1 line 6: ိ ကာမရတိဟေ့သု ▢ေ ဝ ခိဍ္ဍား; R1 line 2: ဘူတာ ဒေဝတာ က▢ဠန္တာ ကောဉ္စာတ
+494,472,columns,L1=12 L2=11 L3=11 R1=11 R2=11 R3=12,,,,
+495,473,columns,L1=11 L2=8 L3=15 R1=14 R2=6 R3=14,,,,
+496,474,columns,L1=13 L2=12 L3=11 R1=12 R2=10 R3=12,,,,
+497,475,columns,L1=12 L2=9 L3=11 R1=15 R2=7 R3=13,,,,
+498,476,columns,L1=13 L2=10 L3=11 R1=12 R2=10 R3=10,,,,
+499,477,columns,L1=14 L2=11 L3=9 R1=12 R2=10 R3=13,,,,
+500,478,columns,L1=11 L2=10 L3=13 R1=9 R2=11 R3=13,,,,
+501,479,columns,L1=9 L2=13 L3=11 R1=8 R2=14 R3=11,,,,
+502,480,columns,L1=11 L2=10 L3=12 R1=11 R2=8 R3=12,,,,
+503,481,columns,L1=11 L2=12 L3=10 R1=12 R2=8 R3=16,,letters lost or broken,"left column, bottom part; right column, bottom part",L3 line 10: သန္ဒနော။ ဏွဒိ▢၈၇။; R3 line 10: နိ၊ဋ္ဌ၊၇၉။ (-ဇ▢၊ဋ္ဌ၊၇။; R3 line 11: ၄၇)။ (၅) ရထားတ▢။ သေနာ နာမ
+504,482,columns,L1=7 L2=16 L3=10 R1=12 R2=11 R3=11,,letters lost or broken,"left column, top part; left column, middle part; right column, bottom part",L1 line 3: ခန္တိ၊ ဝိ၊၁။၂၇▢။ ဝိ၊ဋ္ဌ၊၂၊၂၀▢; L2 line 10: ၁▢၆။ ဝေဇယန္တော န; L2 line 12: ဩ▢ရိတွာ ဒေဝသဘံ ပ; R3 line 6: သံ၊▢။၇၂-၃၊၈၅-၆။ အံ
+505,483,columns,L1=12 L2=8 L3=12 R1=8 R2=17 R3=6,,,,
+506,484,columns,L1=13 L2=8 L3=12 R1=10 R2=13 R3=10,,,,
+507,485,columns,L1=11 L2=8 L3=14 R1=11 R2=10 R3=11,,one or two letters unreadable,"right column, top part",R1 line 10: ဝိမာန။၁▢၃။ ရထပဉ္ဇရောတိ
+508,486,columns,L1=11 L2=8 L3=11 R1=10 R2=12 R3=11,,,,
+509,487,columns,L1=11 L2=9 L3=14 R1=11 R2=11 R3=12,,one or two letters unreadable,"left column, top part; right column, bottom part",L1 line 6: ဗံ။ ဥဒါန၊ဋ္ဌ။၁▢၄။; R3 line 9: ၇၁။ ဇာ၊ဋ္ဌ၊၃။၄▢)။
+510,488,columns,L1=10 L2=11 L3=12 R1=12 R2=11 R3=12,,,,
+511,489,columns,L1=9 L2=12 L3=12 R1=10 R2=11 R3=12,,,,
+512,490,columns,L1=14 L2=8 L3=9 R1=11 R2=13 R3=9,,,,
+513,491,columns,L1=12 L2=10 L3=12 R1=10 R2=9 R3=11,,letters lost or broken,"left column, middle part; right column, top part; right column, bottom part",L2 line 10: ဇာ၊ဋ္ဌ၊▢။၁၉၆။; R1 line 3: တည်သော။ ရ▢ာ နိဿိတန္တိ ရထ; R3 line 9: ( –ဥဒါန၊▢၊၂၃၅။ ထေရ၊ဋ္ဌ၊
+514,492,columns,L1=14 L2=11 L3=9 R1=12 R2=10 R3=11,,one or two letters unreadable,"left column, middle part",L2 line 4: ရထူပတ္ထ (▢) [ရထ+ဥပတ္ထ။ (
+515,493,columns,L1=12 L2=13 L3=9 R1=12 R2=7 R3=11,,,,
+516,494,columns,L1=11 L2=10 L3=13 R1=14 R2=11 R3=8,,,,
+517,495,columns,L1=8 L2=16 L3=11 R1=11 R2=12 R3=12,,one or two letters unreadable,"right column, top part",R1 line 6: အံ၊ဋီ၊၃။၂၆၇။ ရ▢ယော
+518,496,columns,L1=14 L2=6 L3=15 R1=11 R2=15 R3=7,,,,
+519,497,columns,L1=10 L2=11 L3=10 R1=10 R2=10 R3=13,,,,
+520,498,columns,L1=10 L2=10 L3=10 R1=7 R2=17 R3=11,,,,
+521,499,columns,L1=12 L2=9 L3=12 R1=10 R2=11 R3=10,,one or two letters unreadable,"right column, top part",R1 line 5: ိ အဝိရဒ္ဓပဋိဝေ▢ဝသေန
+522,500,columns,L1=15 L2=8 L3=12 R1=9 R2=17 R3=9,,,,
+523,501,columns,L1=15 L2=6 L3=14 R1=12 R2=7 R3=15,,one or two letters unreadable,"left column, top part",L1 line 2: ၆၃။ အပ၊ဋ္ဌ၊၂။၁▢၇။ မ၊ဋီ၊; L1 line 5: မံ။ ထေရီ၊ဋ္ဌ။၂▢၈။ ( ၂ ) တဒါ
+524,502,columns,L1=11 L2=10 L3=10 R1=13 R2=14 R3=8,,,,
+525,503,columns,L1=12 L2=11 L3=10 R1=11 R2=12 R3=13,,one or two letters unreadable,"right column, bottom part",R3 line 8: ဝိစရတိ။ ဝိမာန၊▢။၃၀။ (၇) မိုး-
+526,504,columns,L1=9 L2=12 L3=12 R1=15 R2=5 R3=11,,,,
+527,505,columns,L1=8 L2=14 L3=12 R1=9 R2=16 R3=10,,one or two letters unreadable,"left column, middle part; right column, middle part",L2 line 12: ရဝါ။ ဒီ၊ဋီ၊▢။၅၄။ (-ဝိ၊၂။၆။; R2 line 5: ခေါ တ▢။ ဇာ၊၁။၂၄၈။ ကိ
+528,506,columns,L1=11 L2=15 L3=8 R1=11 R2=12 R3=13,,one or two letters unreadable,"right column, top part",R1 line 11: ။ နီတိ၊ဓာတု။၃၇▢။ ( – သူစိ။
+529,507,columns,L1=12 L2=9 L3=15 R1=11 R2=9 R3=15,,letters lost or broken,"right column, bottom part",R3 line 7: ထရသော (သံ၊ဋ္ဌ၊▢။၃▢▢)တိ အတ္ထဿ
+530,508,columns,L1=10 L2=13 L3=11 R1=13 R2=13 R3=9,,one or two letters unreadable,"left column, top part",L1 line 5: ပါစိတ်၊ ယော။၇▢။ ယာဝဒတ္ထံ ရသံ
+531,509,columns,L1=8 L2=17 L3=10 R1=13 R2=9 R3=13,,,,
+532,510,columns,L1=13 L2=6 L3=16 R1=15 R2=10 R3=10,,,,
+533,511,columns,L1=10 L2=11 L3=13 R1=6 R2=19 R3=7,,,,
+534,512,columns,L1=10 L2=14 L3=11 R1=13 R2=12 R3=10,,letters lost or broken,"right column, top part",print broken or faint
+535,513,columns,L1=13 L2=9 L3=11 R1=10 R2=11 R3=10,,,,
+536,514,columns,L1=9 L2=17 L3=7 R1=15 R2=7 R3=12,,,,
+537,515,columns,L1=9 L2=14 L3=10 R1=8 R2=12 R3=13,,,,
+538,516,columns,L1=11 L2=12 L3=12 R1=11 R2=14 R3=11,,,,
+539,517,columns,L1=13 L2=10 L3=11 R1=12 R2=9 R3=12,,,,
+540,518,columns,L1=10 L2=17 L3=8 R1=9 R2=12 R3=11,,,,
+541,519,columns,L1=10 L2=13 L3=11 R1=12 R2=8 R3=13,,one or two letters unreadable,"right column, bottom part",R3 line 3: မ္ပန္နံ။ ဝိ၊၃။▢၉။; R3 line 5: ပက္ခိတ္တ▢ိဗ္ဗောဇာ ဝိယ ဟ
+542,520,columns,L1=13 L2=11 L3=10 R1=10 R2=12 R3=12,,one or two letters unreadable,"left column, bottom part",L3 line 3: ္ထော အတ္ထီတိ တ▢ ဝသေန-
+543,521,columns,L1=12 L2=12 L3=9 R1=10 R2=13 R3=9,,one or two letters unreadable,"left column, bottom part",L3 line 4: သာဓိဘူ။သံ၊၂။၃၉▢။စူဠနိ။၂၉၀။
+544,522,columns,L1=7 L2=16 L3=13 R1=12 R2=12 R3=11,,,,
+545,523,columns,L1=14 L2=8 L3=12 R1=12 R2=12 R3=7,,,,
+546,524,columns,L1=11 L2=12 L3=11 R1=13 R2=5 R3=15,,,,
+547,525,columns,L1=7 L2=13 L3=13 R1=10 R2=13 R3=12,,one or two letters unreadable,"right column, bottom part",R3 line 8: -ဗုဒ္ဓဝံ။၃၇၀။ ▢၊ဋ္ဌ၊၁။၅၇။ဒီ၊ဋ
+548,526,columns,L1=11 L2=12 L3=9 R1=11 R2=11 R3=11,,,,
+549,527,columns,L1=12 L2=12 L3=11 R1=13 R2=10 R3=12,,,,
+550,528,columns,L1=11 L2=9 L3=16 R1=12 R2=10 R3=12,,,,
+551,529,columns,L1=10 L2=8 L3=15 R1=9 R2=13 R3=10,,one or two letters unreadable,"left column, bottom part",L3 line 11: -သီ၊ဋီ၊သစ်၊၁။၃▢၆၊ ၇။ မ၊ ဋီ၊
+552,530,columns,L1=14 L2=8 L3=11 R1=9 R2=13 R3=12,,,,
+553,531,columns,L1=13 L2=10 L3=12 R1=10 R2=13 R3=12,,one or two letters unreadable,"left column, middle part",L2 line 4: ဝိ၊ဋ္ဌ၊၃။၄၃၃။ ▢၊ဋ္ဌ၊၄။၁၄၆။ ဇာ
+554,532,columns,L1=12 L2=12 L3=12 R1=16 R2=6 R3=13,,,,
+555,533,columns,L1=12 L2=12 L3=11 R1=16 R2=5 R3=14,,letters lost or broken,"left column, top part",L1 line 3: ီတိ ရဟဒေါ ဩကာရ▢ ▢▢▢ရံ ကတွာ။; L1 line 5: ▢ရယ-ပြာ၊ အဒ္ဓမာ
+556,534,columns,L1=10 L2=14 L3=11 R1=10 R2=12 R3=13,,,,
+557,535,columns,L1=17 L2=7 L3=12 R1=11 R2=7 R3=12,,letters lost or broken,"left column, top part",L1 line 3: စကား။ ဝိဝိစ္စ ▢ာသေယျ; L1 line 15: ိကသာရံ ကတွာ အာ▢တာ။ မ၊ဋ္ဌ၊၂။
+558,536,columns,L1=8 L2=17 L3=9 R1=10 R2=14 R3=11,,,,
+559,537,columns,L1=13 L2=11 L3=11 R1=13 R2=10 R3=11,,one or two letters unreadable,"left column, top part; right column, middle part",L1 line 3: (▢ဝတို့၌)–သွား–တ; R2 line 1: ၄▢၁)တိ ဇနရဟိတံ ဝ
+560,538,columns,L1=12 L2=6 L3=14 R1=12 R2=10 R3=13,,,,
+561,539,columns,L1=11 L2=12 L3=12 R1=13 R2=8 R3=14,,one or two letters unreadable,"left column, middle part",L2 line 6: တဿ။ ဝိ၊ဋ္ဌ၊၁။၁▢၂။ ဝိ၊ဋ္ဌ၊၂။
+562,540,columns,L1=9 L2=11 L3=14 R1=11 R2=14 R3=9,,,,
+563,541,columns,L1=14 L2=12 L3=9 R1=10 R2=14 R3=10,,,,
+564,542,columns,L1=9 L2=14 L3=9 R1=11 R2=15 R3=9,,,,
+565,543,columns,L1=16 L2=8 L3=12 R1=13 R2=10 R3=11,,letters lost or broken,"left column, middle part; right column, top part; right column, bottom part",L2 line 1: ရဟောသညီ (▢) [ ရဟ (ရဟော)+; R1 line 9: ရဟော▢လ (တိ) [ရဟ (ရဟ; R3 line 2: ဝါစာ ဂေါစရ▢ာဏိနောတိ ရာကာရ
+566,544,columns,L1=16 L2=7 L3=12 R1=12 R2=16 R3=8,,,,
+567,545,columns,L1=14 L2=11 L3=10 R1=12 R2=12 R3=12,,letters lost or broken,"left column, top part; left column, middle part; left column, bottom part",L1 line 14: ီနံ။ မ၊ဋီ၊၂။၃၁▢။ (၂) ရာဂ⟨၁⟩ ၃; L2 line 11: ြောင့် ကန္တာရ=▢ရီးခဲ- အဘိ၊ဝိ။; L3 line 2: ၁။၂▢၄။ စူဠနိ၊ဋ္ဌ။၁
+568,546,columns,L1=14 L2=10 L3=12 R1=7 R2=17 R3=12,,letters lost or broken,"left column, middle part; left column, bottom part",L2 line 4: ၃။ ▢၅၂-)၌ သတ္တဝါတိ; L3 line 4: ၄၀▢-)၌ သတ္တဝါတို့; L3 line 10: ကို ▢စ်စေတတ်သည်၏အဖြ
+569,547,columns,L1=11 L2=16 L3=9 R1=12 R2=11 R3=12,,letters lost or broken,"left column, middle part",L2 line 4: )၌ မှည့်မည်း ဝ▢်▢အစရှိသောကိုယ; L2 line 8: တူသောကြောင့် ဝ▢ = မိုးရေ -; L2 line 16: တော်မူပေသ▢။
+570,548,columns,L1=8 L2=15 L3=10 R1=10 R2=14 R3=10,,,,
+571,549,columns,L1=12 L2=14 L3=9 R1=13 R2=9 R3=13,,one or two letters unreadable,"right column, top part",R1 line 5: နတ္ထိ န သ▢။ မဟာနိ။၄၈။ (-
+572,550,columns,L1=16 L2=11 L3=8 R1=13 R2=15 R3=8,,,,
+573,551,columns,L1=12 L2=11 L3=12 R1=7 R2=16 R3=12,,,,
+574,552,columns,L1=13 L2=6 L3=13 R1=12 R2=9 R3=12,,,,
+575,553,columns,L1=11 L2=12 L3=12 R1=12 R2=10 R3=11,,,,
+576,554,columns,L1=12 L2=10 L3=12 R1=12 R2=11 R3=10,,,,
+577,555,columns,L1=13 L2=9 L3=11 R1=13 R2=10 R3=12,,one or two letters unreadable,"right column, bottom part",R3 line 10: ပဋိသံ၊ဋ္ဌ၊၂။၁၄▢။ဝိသုဒ္ဓိ၊၂။
+578,556,columns,L1=11 L2=9 L3=10 R1=12 R2=7 R3=16,,,,
+579,557,columns,L1=11 L2=10 L3=13 R1=9 R2=12 R3=13,,letters lost or broken,"left column, top part; left column, middle part; left column, bottom part; right column, middle part",L1 line 8: တောတိ အာဟ “▢ဂပရိယုဋ္ဌိတော”; L1 line 9: ရာဂေန ပရိ▢ဝိတွာ ဥဋ္ဌိတော; L2 line 3: ဘူတဒဿနန္တိ ရူ▢ဝိမိတ္တိ ရာဂေါ; L2 line 5: ရာဂ +ပရိဠာဟ ] ▢ဂ; L3 line 4: နိရောဂေါ ဘဝိဿ▢မိ။; L3 line 10: ရာဂပရေတော (▢ံ၊၂။၈၄)တိ အဟံ; R2 line 5: ၂။၁၃၁။ အနု▢၊၂။၁၃၉)။
+580,558,columns,L1=12 L2=11 L3=10 R1=11 R2=13 R3=8,,,,
+581,559,columns,L1=11 L2=10 L3=12 R1=11 R2=10 R3=10,,one or two letters unreadable,"left column, top part; left column, bottom part",L1 line 2: ရာဂဆိုးကျ▢့ကြောင်း။ ရာဂမ; L3 line 3: ၇၇။ အနုဋီ၊၁။၁၈▢)၊
+582,560,columns,L1=9 L2=13 L3=11 R1=10 R2=13 R3=12,,one or two letters unreadable,"left column, middle part",L2 line 4: ။ မိလိန္ဒ။၉၉၊၁▢၁။ အဘိ၊ဋ္ဌ၊၁။၁
+583,561,columns,L1=13 L2=9 L3=13 R1=15 R2=7 R3=13,,,,
+584,562,columns,L1=11 L2=13 L3=12 R1=12 R2=8 R3=15,,,,
+585,563,columns,L1=12 L2=11 L3=9 R1=11 R2=14 R3=10,,,,
+586,564,columns,L1=9 L2=17 L3=8 R1=7 R2=12 R3=10,,one or two letters unreadable,"right column, middle part",R2 line 7: ၇၀၊ ၇၅။၉၅။၁▢၅။သုတ္တနိ၊ ဋ္ဌ
+587,565,columns,L1=10 L2=12 L3=9 R1=12 R2=9 R3=10,,one or two letters unreadable,"right column, bottom part",R3 line 9: ဓေ▢ာတိ ရာဂါဒိအသုစ
+588,566,columns,L1=11 L2=13 L3=10 R1=10 R2=14 R3=10,,,,
+589,567,columns,L1=9 L2=13 L3=9 R1=15 R2=8 R3=9,,one or two letters unreadable,"right column, bottom part",R3 line 1: ယော။ ပေဋကော။၃▢၁။
+590,568,columns,L1=9 L2=10 L3=11 R1=15 R2=8 R3=9,,one or two letters unreadable,"right column, top part",R1 line 14: ုဒ္ဓိ၊ဋီ၊၁။ ၂၁▢။သဏ္ဌာနသမ္ပတ္တ
+591,569,columns,L1=10 L2=9 L3=12 R1=14 R2=8 R3=9,,,,
+592,570,columns,L1=10 L2=12 L3=10 R1=11 R2=11 R3=13,,,,
+593,571,columns,L1=11 L2=12 L3=13 R1=10 R2=13 R3=12,,,,
+594,572,columns,L1=12 L2=9 L3=14 R1=12 R2=14 R3=10,,letters lost or broken,"right column, top part",print broken or faint
+595,573,columns,L1=9 L2=16 L3=11 R1=14 R2=8 R3=11,,one or two letters unreadable,"left column, middle part",L2 line 6: အဓမ္မ ဆွဲ▢င်၍ အနိုင်ထက်
+596,574,columns,L1=9 L2=14 L3=10 R1=11 R2=14 R3=9,,one or two letters unreadable,"left column, top part; right column, top part",L1 line 1: [ရာဇ+ ကဏ်] မင်▢တို့၏အပေါင်း၊; R1 line 4: ။၈၅၊ မ၊ဋ္ဌ ၃။၁▢၅။
+597,575,columns,L1=14 L2=9 L3=10 R1=8 R2=11 R3=12,,one or two letters unreadable,"left column, top part; right column, bottom part",L1 line 2: ရာဇ▢တ္တံ ရဇ္ဇေ ပတိ; R3 line 3: သက္ကာရံ ကတွာ ပ▢နံ ပတ္ထေတွာ ဧဝ
+598,576,columns,L1=12 L2=10 L3=11 R1=7 R2=13 R3=11,,letters lost or broken,"left column, top part; left column, bottom part; right column, middle part",L1 line 6: ။၂၅၇။ ဝိ၊ဋ္ဌ၊ ▢။၄၃။ ဒီ၊ဋ္ဌ၊၂။; L1 line 11: ၃။(–ဝိ၊ဋ္ဌ၊၁။၄▢။ဝိ၊ဋ္ဌ၊၂။၁၂။ဇ; L3 line 8: ဓမ္မ၊ဋ္ဌ၊၂။၃▢။; R2 line 6: ုတ္တနိ၊ဋ္ဌ၊၂။၂▢၆။ မဟာနိ။ဋ္ဌ၊၂
+599,577,columns,L1=11 L2=13 L3=11 R1=13 R2=8 R3=13,,one or two letters unreadable,"left column, middle part",L2 line 12: ဒိနာ သတ္တေဟိ မ▢တ္တဝသေန ဂယှတိ
+600,578,columns,L1=13 L2=11 L3=10 R1=12 R2=9 R3=12,,letters lost or broken,"left column, middle part; right column, top part",L2 line 3: ဋ္ဌ၊၂။၁၇၆။ ဓ▢၊ဋ္ဌ၊၁။၂၄၃။ ဓမ; L2 line 4: ဗုဒ္ဓဝံ၊ဋ္ဌ။၃၃▢။ မဟာဗုဒ္ဓဝင်၊; L2 line 5: ၂။၂▢၉။ မဟာဗုဒ္ဓဝင်; R1 line 12: ိ။ အံ၊ဋ္ဌ၊၁။၂၇▢။
+601,579,columns,L1=10 L2=12 L3=9 R1=9 R2=12 R3=10,,,,
+602,580,columns,L1=11 L2=9 L3=14 R1=9 R2=13 R3=12,,one or two letters unreadable,"left column, bottom part",L3 line 2: ဟိ။ မိလိန္ဒ။ ၁▢၉။ (၂) ရာဇဂုဏေ
+603,581,columns,L1=8 L2=17 L3=8 R1=11 R2=13 R3=10,,letters lost or broken,"right column, middle part",R2 line 6: ဇာ။ဒီ၊ဋ္ဌ၊၂။၃၉▢။ရာဇညော (ဝိမာန; R2 line 9: န ဧဝံ ဟေတု။ဒီ၊▢၊၁၊၃၇။ ရာဇညောတ; R2 line 11: ၊၁၈၄။(ကောတ္ထုဘ▢ (၁)မင်းမျို
+604,582,columns,L1=12 L2=11 L3=9 R1=10 R2=13 R3=11,,one or two letters unreadable,"left column, top part; left column, middle part",L1 line 8: တိ (သံ၊ဋ္ဌ၊၃။၁▢၀) ဒိဗ္ဗတိ; L2 line 6: ။ (–ဇာ၊ဋ္ဌ၊၆။၂▢)။
+605,583,columns,L1=12 L2=10 L3=11 R1=13 R2=8 R3=12,,one or two letters unreadable,"right column, top part; right column, bottom part",R1 line 10: တိ။ သုတ္တနိ။၃၄▢။ ရာဇဒူတာ; R3 line 7: ။ (–သံ ဋ္ဌ၊၃။၃▢၄။ အံ၊ဋ္ဌ၊ ၁။
+606,584,columns,L1=10 L2=16 L3=8 R1=13 R2=9 R3=10,,,,
+607,585,columns,L1=7 L2=16 L3=9 R1=12 R2=13 R3=8,,,,
+608,586,columns,L1=12 L2=7 L3=13 R1=13 R2=5 R3=16,,,,
+609,587,columns,L1=10 L2=12 L3=10 R1=9 R2=15 R3=8,,one or two letters unreadable,"left column, middle part; right column, top part",L2 line 8: ဏာ။ ဒီ၊ဋီ၊၂။၂၂▢။; R1 line 8: ဥဒပါဒိ။ဝိ၊၁။၄၉▢။ သံ၊၂။၅၀၉။
+610,588,columns,L1=11 L2=12 L3=9 R1=15 R2=7 R3=10,,letters lost or broken,"left column, top part; left column, middle part; right column, top part",L1 line 2: မုဿဟေ။ ဇာ၊၁။၁၄▢။ တံ ရာဇပိဏ္ဍန; L2 line 8: ။၃၄။ဝိ၊ဋ္ဌ၊၁။၃▢။; R1 line 13: ဋ္ဌ၊၁။ ▢၆၅။အဘိ၊ဋ္ဌ၊၂။၁
+611,589,columns,L1=14 L2=7 L3=14 R1=9 R2=15 R3=10,,,,
+612,590,columns,L1=12 L2=12 L3=9 R1=9 R2=14 R3=10,,,,
+613,591,columns,L1=8 L2=14 L3=12 R1=10 R2=14 R3=11,,,,
+614,592,columns,L1=13 L2=9 L3=11 R1=13 R2=13 R3=8,,,,
+615,593,columns,L1=10 L2=10 L3=12 R1=12 R2=12 R3=9,,,,
+616,594,columns,L1=12 L2=10 L3=10 R1=9 R2=13 R3=11,,,,
+617,595,columns,L1=12 L2=8 L3=13 R1=12 R2=10 R3=11,,one or two letters unreadable,"left column, middle part",L2 line 8: ရောတိ။ ဇာ၊ဋ္ဌ၊▢။၁၉၂။
+618,596,columns,L1=15 L2=6 L3=13 R1=11 R2=12 R3=10,,letters lost or broken,"left column, top part; right column, top part",L1 line 3: သာရတ္ထ၊၁။၁၈▢။ ဝိမတိ၊၁။၃၆။; L1 line 11: ဝတာ သူရဝတာ စ▢အတ္ထော (ဇာ၊၁။၂; R1 line 8: ၅၇။ သာရတ္ထ၊၂။၁▢၂။ ဝိမတိ၊၁။၁၆၉
+619,597,columns,L1=10 L2=13 L3=8 R1=11 R2=13 R3=10,,,,
+620,598,columns,L1=7 L2=16 L3=10 R1=12 R2=10 R3=9,,,,
+621,599,columns,L1=11 L2=11 L3=9 R1=8 R2=15 R3=9,,one or two letters unreadable,"left column, bottom part",L3 line 7: ္တာ။ အံ၊ဋ္ဌ၊၁။▢၅။ ရာဇသေနာယ
+622,600,columns,L1=12 L2=12 L3=11 R1=10 R2=13 R3=8,,,,
+623,601,columns,L1=8 L2=15 L3=8 R1=9 R2=9 R3=12,,,,
+624,602,columns,L1=11 L2=13 L3=10 R1=12 R2=11 R3=12,,letters lost or broken,"left column, top part; right column, top part",L1 line 10: ။၁၂၆။ (-သံ၊၂။၇▢။ ဣတိဝုတ်။ ၂၅၅; R1 line 2: ၁၊၉▢)။(၂)ရာဇာဘိရာဇ; R1 line 3: ာဇာ။ဇာ၊ဋ္ဌ၊၄။၃▢၀။
+625,603,columns,L1=12 L2=14 L3=10 R1=12 R2=12 R3=12,,,,
+626,604,columns,L1=16 L2=6 L3=14 R1=11 R2=11 R3=12,,one or two letters unreadable,"right column, bottom part",R3 line 6: ရာဇာယတနေ (အပ၊▢။၁၆၅)တိ ဒေဝရာဇ
+627,605,columns,L1=10 L2=10 L3=12 R1=11 R2=13 R3=11,,one or two letters unreadable,"left column, top part",L1 line 9: လ္လင်္ကေန နိသီ▢ ဝိမုတ္တိသုခ-
+628,606,columns,L1=12 L2=16 L3=7 R1=10 R2=9 R3=15,,,,
+629,607,columns,L1=10 L2=11 L3=12 R1=9 R2=12 R3=12,,,,
+630,608,columns,L1=12 L2=7 L3=12 R1=11 R2=10 R3=11,,one or two letters unreadable,"right column, top part",R1 line 3: ေ။ စရိယာ၊ဋ္ဌ၊၂▢၆။
+631,609,columns,L1=10 L2=13 L3=11 R1=12 R2=13 R3=11,,,,
+632,610,columns,L1=14 L2=8 L3=11 R1=14 R2=9 R3=11,,one or two letters unreadable,"right column, bottom part",R3 line 11: ဇာ၊▢။၃၅။ရာဓဇာတကလည်
+633,611,columns,L1=8 L2=13 L3=12 R1=12 R2=11 R3=11,,letters lost or broken,"left column, middle part",L2 line 10: (ဇာ၊▢။၃၄။ ဇာ၊ဋ္ဌ၊၁။; L2 line 12: ။၅၂။ ဇာ၊ဋ္ဌ၊၂။▢၂၁-၂-
+634,612,columns,L1=13 L2=8 L3=12 R1=11 R2=11 R3=13,,,,
+635,613,columns,L1=13 L2=13 L3=9 R1=12 R2=14 R3=8,,one or two letters unreadable,"left column, top part; right column, middle part",L1 line 7: ဂသံယုတ္တပါဠိ၊ ▢-သံယုတ်၊; R2 line 4: )[ရမု+ဏ။ ရာမ- ▢၊ပြာ။ အဒ္ဓမာဂဓ
+636,614,columns,L1=16 L2=10 L3=9 R1=12 R2=12 R3=11,,,,
+637,615,columns,L1=13 L2=10 L3=11 R1=10 R2=12 R3=13,,,,
+638,616,columns,L1=9 L2=12 L3=15 R1=14 R2=10 R3=9,,,,
+639,617,columns,L1=12 L2=6 L3=16 R1=11 R2=12 R3=11,,one or two letters unreadable,"right column, middle part",R2 line 9: ာမပုတ္တော တေနု▢င်္ကမိ။ မ၊၂။၂၈
+640,618,columns,L1=13 L2=10 L3=11 R1=14 R2=9 R3=12,,letters lost or broken,"right column, top part; right column, bottom part",R1 line 2: ဝတိ။ မိလိန္ဒ။ ▢▢၆။ နိဂ္ဃေါသနာ; R3 line 5: ပဋိသံ၊ ဋ္ဌ၊▢။၈၄။ ဝိသုဒ္ဓိ၊
+641,619,columns,L1=8 L2=13 L3=12 R1=12 R2=14 R3=10,,one or two letters unreadable,"left column, top part",L1 line 8: ၃။၁▢၆။(–အနုဋီ၊၃။၂၉
+642,620,columns,L1=9 L2=11 L3=13 R1=11 R2=13 R3=11,,one or two letters unreadable,"right column, middle part",R2 line 5: ။ အဘိ၊ဋ္ဌ၊၂။၂၅▢။ တဉ္စ မဟာရာသိ
+643,621,columns,L1=9 L2=13 L3=11 R1=10 R2=12 R3=11,,one or two letters unreadable,"right column, middle part",R2 line 8: ▢တာ။ အနုဋီ၊၂။ ၁
+644,622,columns,L1=10 L2=14 L3=11 R1=10 R2=15 R3=9,,,,
+645,623,columns,L1=10 L2=11 L3=13 R1=10 R2=12 R3=12,,,,
+646,624,columns,L1=12 L2=12 L3=12 R1=10 R2=11 R3=14,,,,
+647,625,columns,L1=13 L2=12 L3=9 R1=7 R2=12 R3=14,,,,
+648,626,columns,L1=11 L2=15 L3=8 R1=13 R2=11 R3=10,,,,
+649,627,columns,L1=11 L2=11 L3=12 R1=15 R2=14 R3=6,,,,
+650,628,columns,L1=10 L2=13 L3=12 R1=11 R2=13 R3=10,,,,
+651,629,columns,L1=12 L2=12 L3=11 R1=12 R2=15 R3=6,,,,
+652,630,columns,L1=13 L2=13 L3=9 R1=15 R2=9 R3=11,,,,
+653,631,columns,L1=13 L2=13 L3=9 R1=13 R2=10 R3=11,,,,
+654,632,columns,L1=13 L2=9 L3=11 R1=10 R2=10 R3=9,,,,
+655,633,columns,L1=16 L2=9 L3=10 R1=11 R2=13 R3=12,,,,
+656,634,columns,L1=6 L2=16 L3=12 R1=16 R2=7 R3=11,,,,
+657,635,columns,L1=12 L2=11 L3=12 R1=11 R2=13 R3=10,,,,
+658,636,columns,L1=12 L2=11 L3=11 R1=9 R2=11 R3=10,,,,
+659,637,columns,L1=13 L2=12 L3=11 R1=11 R2=15 R3=9,,,,
+660,638,columns,L1=12 L2=12 L3=9 R1=12 R2=11 R3=10,,,,
+661,639,columns,L1=11 L2=11 L3=12 R1=11 R2=8 R3=13,,,,
+662,640,columns,L1=8 L2=15 L3=12 R1=12 R2=10 R3=12,,letters lost or broken,"left column, middle part; right column, top part; right column, middle part",L2 line 2: ါစိတ်၊ယော။၂၈၂။▢ိက္▢ - သံ။ရုက္; R1 line 9: ဗလိ▢ဒ္ဓါ ရုက္ခာ၊ အ; R2 line 4: (ပု) [ရုက္ခ+က။▢ိက္▢-သံ။]ပု-တိ
+663,641,columns,L1=10 L2=7 L3=14 R1=11 R2=9 R3=11,,,,
+664,642,columns,L1=12 L2=12 L3=7 R1=13 R2=9 R3=11,,,,
+665,643,columns,L1=12 L2=12 L3=9 R1=12 R2=10 R3=10,,,,
+666,644,columns,L1=10 L2=11 L3=13 R1=13 R2=12 R3=8,,,,
+667,645,columns,L1=14 L2=10 L3=12 R1=10 R2=8 R3=15,,,,
+668,646,columns,L1=12 L2=11 L3=10 R1=10 R2=9 R3=13,,,,
+669,647,columns,L1=13 L2=8 L3=12 R1=11 R2=11 R3=12,,,,
+670,648,columns,L1=13 L2=5 L3=14 R1=7 R2=16 R3=10,,,,
+671,649,columns,L1=13 L2=12 L3=11 R1=12 R2=10 R3=12,,,,
+672,650,columns,L1=9 L2=15 L3=10 R1=10 R2=13 R3=11,,,,
+673,651,columns,L1=10 L2=13 L3=11 R1=12 R2=10 R3=10,,,,
+674,652,columns,L1=13 L2=8 L3=12 R1=9 R2=12 R3=10,,,,
+675,653,columns,L1=11 L2=6 L3=15 R1=9 R2=13 R3=11,,one or two letters unreadable,"right column, middle part",R2 line 1: (ထီ) [ရုက္ခ+အဒ▢+ယု=ရုက္ခာဒန+
+676,654,columns,L1=13 L2=8 L3=12 R1=11 R2=11 R3=9,,,,
+677,655,columns,L1=9 L2=13 L3=13 R1=12 R2=12 R3=11,,,,
+678,656,columns,L1=13 L2=9 L3=11 R1=15 R2=9 R3=12,,,,
+679,657,columns,L1=11 L2=13 L3=10 R1=10 R2=10 R3=12,,,,
+680,658,columns,L1=8 L2=13 L3=11 R1=8 R2=15 R3=9,,,,
+681,659,columns,L1=12 L2=12 L3=11 R1=12 R2=10 R3=10,,,,
+682,660,columns,L1=12 L2=8 L3=11 R1=9 R2=14 R3=10,,,,
+683,661,columns,L1=10 L2=12 L3=13 R1=12 R2=13 R3=10,,letters lost or broken,"right column, middle part",R2 line 8: ေယျ-သံ၊ဋ္ဌ၊၁။၁▢၀။ အံ၊ဋ္ဌ၊၂။; R2 line 9: ၁▢၆၊၁၅၀။ ရုစ္စေယ; R2 line 10: စိံ သု-ဇာ၊၁။၃၈▢။; R2 line 11: ရုစ္စိတ္ထ- ဝိ၊▢။၂၆၈-၉။ ရုစ္စိ; R2 line 12: ဿတိ-သ▢၊ဋ္ဌ၊၂။၁၁၁။မ၊ဋ
+684,662,columns,L1=7 L2=13 L3=15 R1=11 R2=8 R3=11,,,,
+685,663,columns,L1=13 L2=10 L3=11 R1=11 R2=12 R3=11,,one or two letters unreadable,"right column, middle part",R2 line 11: ရူ။၆▢၀။ ရုဇာ–သံ။ ရု
+686,664,columns,L1=8 L2=14 L3=10 R1=9 R2=12 R3=13,,,,
+687,665,columns,L1=9 L2=11 L3=12 R1=11 R2=12 R3=12,,,,
+688,666,columns,L1=14 L2=8 L3=12 R1=10 R2=13 R3=11,,,,
+689,667,columns,L1=13 L2=12 L3=11 R1=15 R2=9 R3=12,,,,
+690,668,columns,L1=11 L2=10 L3=11 R1=9 R2=9 R3=16,,,,
+691,669,columns,L1=11 L2=9 L3=13 R1=15 R2=8 R3=13,,,,
+692,670,columns,L1=12 L2=10 L3=11 R1=11 R2=16 R3=8,,,,
+693,671,columns,L1=11 L2=11 L3=12 R1=9 R2=14 R3=12,,,,
+694,672,columns,L1=13 L2=12 L3=10 R1=13 R2=10 R3=12,,,,
+695,673,columns,L1=11 L2=11 L3=11 R1=11 R2=10 R3=12,,,,
+696,674,columns,L1=9 L2=12 L3=11 R1=11 R2=10 R3=9,,,,
+697,675,columns,L1=10 L2=10 L3=12 R1=9 R2=11 R3=14,,,,
+698,676,columns,L1=11 L2=14 L3=9 R1=12 R2=14 R3=10,,,,
+699,677,columns,L1=14 L2=8 L3=11 R1=12 R2=7 R3=13,,one or two letters unreadable,"left column, middle part",L2 line 3: ၃။၁▢၉)တိ သမီပရုက္ခ
+700,678,columns,L1=9 L2=12 L3=11 R1=7 R2=11 R3=14,,,,
+701,679,columns,L1=11 L2=10 L3=12 R1=11 R2=12 R3=11,,,,
+702,680,columns,L1=9 L2=16 L3=8 R1=11 R2=10 R3=12,,one or two letters unreadable,"left column, middle part",L2 line 4: တော-▢၌- လှည့်လည် -
+703,681,columns,L1=12 L2=14 L3=7 R1=9 R2=14 R3=11,,one or two letters unreadable,"left column, middle part",L2 line 12: ၂၇။ သာရတ္ထ၊၂။၃▢၄။ ဝိမတိ၊
+704,682,columns,L1=11 L2=13 L3=12 R1=10 R2=14 R3=12,,,,
+705,683,columns,L1=13 L2=12 L3=11 R1=12 R2=13 R3=10,,,,
+706,684,columns,L1=15 L2=8 L3=12 R1=9 R2=14 R3=13,,,,
+707,685,columns,L1=11 L2=11 L3=14 R1=14 R2=7 R3=11,,,,
+708,686,columns,L1=13 L2=7 L3=13 R1=12 R2=11 R3=13,,,,
+709,687,columns,L1=12 L2=12 L3=12 R1=12 R2=6 R3=15,,,,
+710,688,columns,L1=8 L2=15 L3=12 R1=12 R2=11 R3=13,,,,
+711,689,columns,L1=11 L2=7 L3=15 R1=17 R2=2 R3=16,,,,
+712,690,columns,L1=12 L2=13 L3=10 R1=11 R2=12 R3=13,,,,
+713,691,columns,L1=10 L2=15 L3=10 R1=12 R2=11 R3=13,,,,
+714,692,columns,L1=12 L2=12 L3=10 R1=12 R2=13 R3=11,,,,
+715,693,columns,L1=8 L2=15 L3=11 R1=11 R2=15 R3=10,,,,
+716,694,columns,L1=13 L2=11 L3=10 R1=11 R2=9 R3=12,,,,
+717,695,columns,L1=13 L2=11 L3=11 R1=13 R2=11 R3=12,,,,
+718,696,columns,L1=11 L2=16 L3=8 R1=8 R2=17 R3=10,,,,
+719,697,columns,L1=11 L2=11 L3=10 R1=13 R2=10 R3=12,,one or two letters unreadable,"right column, top part",R1 line 6: (၁)ထိုတွင် ▢ အကြွင်းမရှိသေ
+720,698,columns,L1=10 L2=13 L3=11 R1=9 R2=12 R3=11,,,,
+721,699,columns,L1=12 L2=10 L3=13 R1=10 R2=13 R3=10,,,,
+722,700,columns,L1=8 L2=15 L3=12 R1=10 R2=14 R3=11,,,,
+723,701,columns,L1=11 L2=14 L3=9 R1=9 R2=15 R3=11,,,,
+724,702,columns,L1=10 L2=10 L3=16 R1=12 R2=11 R3=12,,,,
+725,703,columns,L1=11 L2=12 L3=11 R1=14 R2=8 R3=12,,,,
+726,704,columns,L1=10 L2=14 L3=10 R1=10 R2=13 R3=11,,,,
+727,705,columns,L1=12 L2=11 L3=11 R1=8 R2=17 R3=10,,,,
+728,706,columns,L1=13 L2=12 L3=11 R1=12 R2=12 R3=11,,,,
+729,707,columns,L1=13 L2=11 L3=11 R1=14 R2=9 R3=9,,,,
+730,708,columns,L1=8 L2=10 L3=11 R1=11 R2=9 R3=9,,,,
+731,709,columns,L1=11 L2=7 L3=16 R1=10 R2=11 R3=12,,,,
+732,710,columns,L1=13 L2=10 L3=9 R1=8 R2=15 R3=12,,,,
+733,711,columns,L1=10 L2=11 L3=11 R1=7 R2=15 R3=10,,one or two letters unreadable,"left column, top part",L1 line 3: အရုပ်ဖြင့်ဆန်း▢ြယ်
+734,712,columns,L1=10 L2=14 L3=9 R1=8 R2=15 R3=10,,,,
+735,713,columns,L1=10 L2=13 L3=10 R1=15 R2=6 R3=12,,,,
+736,714,columns,L1=13 L2=10 L3=12 R1=9 R2=12 R3=11,,,,
+737,715,columns,L1=11 L2=11 L3=11 R1=9 R2=12 R3=12,,,,
+738,716,columns,L1=9 L2=13 L3=8 R1=9 R2=14 R3=11,,,,
+739,717,columns,L1=12 L2=14 L3=9 R1=10 R2=11 R3=11,,,,
+740,718,columns,L1=7 L2=15 L3=12 R1=12 R2=12 R3=10,,one or two letters unreadable,"right column, top part",R1 line 6: ္ဌ။ ၈၃။ဇာ၊ဋ္ဌ၊▢။၄၁၈။
+741,719,columns,L1=9 L2=14 L3=11 R1=15 R2=12 R3=7,,,,
+742,720,columns,L1=15 L2=7 L3=12 R1=12 R2=9 R3=14,,,,
+743,721,columns,L1=11 L2=9 L3=13 R1=11 R2=8 R3=13,,,,
+744,722,columns,L1=11 L2=12 L3=10 R1=12 R2=10 R3=9,,,,
+745,723,columns,L1=10 L2=9 L3=13 R1=9 R2=11 R3=13,,one or two letters unreadable,"right column, top part",R1 line 8: ၃၆။ အံ၊ဋီ၊၃။၃၂▢။ ရူပပဋိဘာဂံ က
+746,724,columns,L1=11 L2=10 L3=11 R1=12 R2=10 R3=12,,,,
+747,725,columns,L1=11 L2=12 L3=11 R1=9 R2=11 R3=13,,,,
+748,726,columns,L1=12 L2=10 L3=12 R1=11 R2=11 R3=11,,one or two letters unreadable,"left column, middle part",L2 line 10: ဣတိဝုတ်၊ဋ္ဌ။၂▢၀။
+749,727,columns,L1=11 L2=12 L3=10 R1=9 R2=12 R3=11,,,,
+750,728,columns,L1=10 L2=12 L3=12 R1=12 R2=11 R3=12,,,,
+751,729,columns,L1=13 L2=10 L3=12 R1=9 R2=13 R3=10,,,,
+752,730,columns,L1=10 L2=8 L3=15 R1=11 R2=10 R3=12,,,,
+753,731,columns,L1=10 L2=13 L3=9 R1=15 R2=6 R3=13,,one or two letters unreadable,"left column, top part",L1 line 4: က္ခုဝိညာဏံ၊ ရူ▢
+754,732,columns,L1=12 L2=11 L3=11 R1=11 R2=9 R3=12,,,,
+755,733,columns,L1=8 L2=16 L3=11 R1=16 R2=4 R3=14,,,,
+756,734,columns,L1=11 L2=16 L3=8 R1=14 R2=10 R3=9,,,,
+757,735,columns,L1=11 L2=13 L3=10 R1=12 R2=10 R3=10,,,,
+758,736,columns,L1=13 L2=10 L3=9 R1=10 R2=12 R3=11,,,,
+759,737,columns,L1=14 L2=10 L3=8 R1=13 R2=11 R3=9,,,,
+760,738,columns,L1=11 L2=12 L3=11 R1=15 R2=6 R3=11,,,,
+761,739,columns,L1=10 L2=11 L3=11 R1=13 R2=10 R3=10,,,,
+762,740,columns,L1=11 L2=10 L3=12 R1=14 R2=10 R3=11,,,,
+763,741,columns,L1=14 L2=12 L3=9 R1=8 R2=14 R3=11,,,,
+764,742,columns,L1=16 L2=7 L3=10 R1=10 R2=14 R3=10,,,,
+765,743,columns,L1=13 L2=11 L3=11 R1=12 R2=11 R3=7,,,,
+766,744,columns,L1=13 L2=13 L3=8 R1=7 R2=14 R3=10,,,,
+767,745,columns,L1=9 L2=11 L3=12 R1=9 R2=12 R3=9,,,,
+768,746,columns,L1=11 L2=11 L3=11 R1=10 R2=11 R3=12,,,,
+769,747,columns,L1=10 L2=10 L3=12 R1=14 R2=11 R3=9,,,,
+770,748,columns,L1=11 L2=11 L3=9 R1=12 R2=13 R3=9,,,,
+771,749,columns,L1=10 L2=7 L3=14 R1=10 R2=8 R3=16,,,,
+772,750,columns,L1=10 L2=14 L3=9 R1=10 R2=10 R3=14,,,,
+773,751,columns,L1=14 L2=8 L3=10 R1=10 R2=11 R3=12,,,,
+774,752,columns,L1=9 L2=13 L3=9 R1=13 R2=10 R3=9,,,,
+775,753,columns,L1=13 L2=10 L3=11 R1=12 R2=9 R3=10,,,,
+776,754,columns,L1=11 L2=8 L3=13 R1=12 R2=11 R3=12,,,,
+777,755,columns,L1=16 L2=8 L3=10 R1=10 R2=11 R3=13,,,,
+778,756,columns,L1=9 L2=12 L3=11 R1=12 R2=14 R3=10,,,,
+779,757,columns,L1=12 L2=13 L3=9 R1=11 R2=14 R3=9,,one or two letters unreadable,"right column, middle part",R2 line 6: ၃။၃၅▢။) (၂) ရူပါရူပ; R2 line 14: ၇၂။စူဠနိ။ဋ္ဌ၊ ▢၃)။
+780,758,columns,L1=12 L2=10 L3=12 R1=11 R2=11 R3=9,,,,
+781,759,columns,L1=7 L2=18 L3=7 R1=14 R2=10 R3=8,,,,
+782,760,columns,L1=12 L2=10 L3=11 R1=11 R2=10 R3=12,,,,
+783,761,columns,L1=11 L2=12 L3=12 R1=10 R2=11 R3=12,,,,
+784,762,columns,L1=11 L2=11 L3=11 R1=7 R2=17 R3=12,,,,
+785,763,columns,L1=13 L2=8 L3=13 R1=8 R2=12 R3=12,,,,
+786,764,columns,L1=10 L2=13 L3=9 R1=7 R2=17 R3=11,,,,
+787,765,columns,L1=11 L2=13 L3=11 R1=10 R2=12 R3=12,,,,
+788,766,columns,L1=13 L2=12 L3=8 R1=9 R2=14 R3=9,,one or two letters unreadable,"right column, middle part",R2 line 13: နေတ္တိ၊ ဋီ။ ၉▢။
+789,767,columns,L1=7 L2=15 L3=12 R1=11 R2=10 R3=10,,,,
+790,768,columns,L1=13 L2=6 L3=15 R1=15 R2=9 R3=9,,,,
+791,769,columns,L1=14 L2=9 L3=12 R1=14 R2=9 R3=11,,,,
+792,770,columns,L1=13 L2=9 L3=11 R1=8 R2=12 R3=14,,,,
+793,771,columns,L1=11 L2=10 L3=13 R1=12 R2=12 R3=10,,,,
+794,772,columns,L1=12 L2=11 L3=11 R1=10 R2=13 R3=12,,one or two letters unreadable,"left column, top part",L1 line 1: ၃၄▢။ ဝိ၊ ၅။ ၁၈-၉)
+795,773,columns,L1=13 L2=9 L3=14 R1=15 R2=10 R3=11,,,,
+796,774,columns,L1=14 L2=9 L3=10 R1=12 R2=12 R3=10,,one or two letters unreadable,"right column, middle part",R2 line 7: ဋ္ဌာပေယျ၊ တဒါ ▢န ရူပုပ္ပါဒန-; R2 line 8: ္ထိ။ မူလဋီ၊၂။၁▢။ (-အနုဋီ၊၂။၂၄
+797,775,columns,L1=12 L2=6 L3=15 R1=14 R2=10 R3=10,,,,
+798,776,columns,L1=11 L2=11 L3=12 R1=10 R2=14 R3=8,,,,
+799,777,columns,L1=14 L2=12 L3=9 R1=11 R2=12 R3=12,,one or two letters unreadable,"left column, bottom part",L3 line 5: သံ၊ဋီ၊၁။ ▢၇၆။
+800,778,columns,L1=8 L2=16 L3=11 R1=7 R2=17 R3=11,,,,
+801,779,columns,L1=11 L2=9 L3=13 R1=10 R2=16 R3=9,,one or two letters unreadable,"right column, top part",R1 line 3: ၁။ အံ၊ဋ္ဌ။၃။၁၈▢)တိ
+802,780,columns,L1=10 L2=15 L3=10 R1=13 R2=10 R3=12,,,,
+803,781,columns,L1=13 L2=16 L3=7 R1=13 R2=11 R3=12,,,,
+804,782,columns,L1=12 L2=13 L3=11 R1=15 R2=7 R3=13,,,,
+805,783,columns,L1=11 L2=14 L3=10 R1=12 R2=12 R3=11,,one or two letters unreadable,"left column, bottom part",L3 line 9: ဝိမာန။▢၃။ ပေတ။၂၀၆။ ရေ
+806,784,columns,L1=13 L2=12 L3=10 R1=7 R2=20 R3=8,,,,
+807,785,columns,L1=8 L2=16 L3=11 R1=11 R2=10 R3=13,,,,
+808,786,columns,L1=15 L2=9 L3=11 R1=6 R2=15 R3=12,,letters lost or broken,"left column, middle part; left column, bottom part","L2 line 5: နီတိ၊ သုတ္တ။ ▢၁▢၀။ မောဂ်၊၅။၄; L2 line 6: ရုဇီ,ရုဇတိ, ရု▢သတိတီ ဝါ ရောဂေ; L3 line 7: ၂၉၃။အံ၊ဋီ၊ ▢။၁၄၃။ရောဂ-သံ၊"
+809,787,columns,L1=13 L2=9 L3=13 R1=13 R2=10 R3=13,,,,
+810,788,columns,L1=9 L2=14 L3=11 R1=12 R2=12 R3=11,,letters lost or broken,"left column, top part; left column, middle part; right column, bottom part",L1 line 4: ၃။ ၃၄▢။ မဟာနိ။ ၁၀၊ ၃; L2 line 13: ၁▢၈။ ဇာ၊ ဋ္ဌ၊ ၆။; R3 line 8: ရဏကာလေ ဘာရိယံ ▢ သမ္ပ-
+811,789,columns,L1=11 L2=9 L3=12 R1=12 R2=14 R3=9,,,,
+812,790,columns,L1=13 L2=12 L3=11 R1=14 R2=9 R3=12,,,,
+813,791,columns,L1=10 L2=12 L3=12 R1=12 R2=10 R3=10,,letters lost or broken,"right column, bottom part",print broken or faint
+814,792,columns,L1=8 L2=13 L3=12 R1=10 R2=9 R3=15,,one or two letters unreadable,"left column, top part",L1 line 4: ၂။ ▢၄၁။ (-အပ၊ဋ္ဌ၊၂
+815,793,columns,L1=12 L2=11 L3=11 R1=15 R2=9 R3=11,,letters lost or broken,"left column, middle part; right column, top part",L2 line 10: ဋ္ဌ၊▢။▢၈၄။ ဝိသုဒ္ဓိ; R1 line 3: သစ်၊ ▢။၄၄၁။
+816,794,columns,L1=16 L2=10 L3=8 R1=12 R2=9 R3=12,,,,
+817,795,columns,L1=12 L2=10 L3=9 R1=14 R2=9 R3=10,,,,
+818,796,columns,L1=12 L2=14 L3=8 R1=13 R2=9 R3=10,,,,
+819,797,columns,L1=15 L2=8 L3=11 R1=9 R2=14 R3=9,,,,
+820,798,columns,L1=11 L2=10 L3=12 R1=9 R2=14 R3=9,,,,
+821,799,columns,L1=10 L2=13 L3=10 R1=14 R2=7 R3=13,,,,
+822,800,columns,L1=11 L2=14 L3=8 R1=12 R2=12 R3=10,,letters lost or broken,"right column, middle part",print broken or faint
+823,801,columns,L1=11 L2=12 L3=10 R1=11 R2=10 R3=12,,,,
+824,802,columns,L1=9 L2=10 L3=11 R1=10 R2=12 R3=10,,,,
+825,803,columns,L1=12 L2=16 L3=7 R1=13 R2=9 R3=11,,,,
+826,804,columns,L1=12 L2=6 L3=15 R1=11 R2=11 R3=12,,,,
+827,805,columns,L1=13 L2=15 L3=7 R1=11 R2=16 R3=8,,,,
+828,806,columns,L1=11 L2=12 L3=10 R1=14 R2=9 R3=11,,,,
+829,807,columns,L1=8 L2=16 L3=11 R1=7 R2=16 R3=8,,one or two letters unreadable,"right column, middle part",R2 line 11: ၃။၁▢၀။ ပဋိသံ၊ဋ္ဌ၊၂; R2 line 15: ။ မဟာနိ၊ဋ္ဌ။၃၅▢။
+830,808,columns,L1=7 L2=16 L3=11 R1=9 R2=13 R3=11,,one or two letters unreadable,"left column, bottom part",L3 line 3: ပေတိ။ ဒီ၊ ၃။ ၁▢၅။ (-ဒီ၊ ဋ္ဌ၊
+831,809,columns,L1=13 L2=11 L3=11 R1=13 R2=9 R3=12,,,,
+832,810,columns,L1=16 L2=7 L3=12 R1=12 R2=10 R3=13,,,,
+833,811,columns,L1=8 L2=18 L3=9 R1=13 R2=7 R3=15,,one or two letters unreadable,"right column, top part",R1 line 8: ▢၀)။ (ဂ) ရောမသေ
+834,812,columns,L1=12 L2=11 L3=13 R1=12 R2=13 R3=10,,,,
+835,813,columns,L1=11 L2=13 L3=10 R1=12 R2=11 R3=12,,,,
+836,814,columns,L1=10 L2=15 L3=9 R1=11 R2=10 R3=13,,,,
+837,815,columns,L1=10 L2=12 L3=10 R1=13 R2=6 R3=15,,,,
+838,816,columns,L1=12 L2=7 L3=11 R1=11 R2=11 R3=11,,,,
+839,817,columns,L1=10 L2=12 L3=12 R1=15 R2=9 R3=11,,one or two letters unreadable,"left column, middle part",L2 line 9: ပြု။ ▢ာမလေ ရုဟတိ ဝဍ္
+840,818,columns,L1=11 L2=16 L3=9 R1=12 R2=12 R3=12,,,,
+841,819,columns,L1=9 L2=15 L3=12 R1=7 R2=19 R3=9,,,,
+842,820,columns,L1=13 L2=15 L3=7 R1=11 R2=14 R3=9,,,,
+843,821,columns,L1=6 L2=9 L3=7 R1=7 R2=6 R3=8,,,,
+844,,full,F1=4 F2=4 F3=3,,,,
+845,,full,F1=10 F2=15 F3=9,,,,
+846,,full,F1=16 F2=10 F3=13,,,,
+847,,full,F1=10 F2=12 F3=17,,,,
+848,,full,F1=14 F2=12 F3=13,,,,
+849,,full,F1=15 F2=11 F3=13,,,,
+850,,full,F1=12 F2=17 F3=9,,,,
+851,,full,F1=13 F2=8 F3=18,,,,
+852,,full,F1=13 F2=16 F3=10,,,,
+853,,full,F1=14 F2=13 F3=12,,,,
+854,,full,F1=10 F2=17 F3=12,,,,
+855,,full,F1=13 F2=15 F3=12,,,,
+856,,full,F1=12 F2=11 F3=16,,,,
+857,,full,F1=11 F2=15 F3=13,,,,
+858,,full,F1=11 F2=15 F3=11,,,,
+859,,full,F1=13 F2=9 F3=16,,one or two letters unreadable,"full width, bottom part",F3 line 1: ၅▢၈ ရသမာန ၁ ရသ+မ
+860,,full,F1=14 F2=11 F3=13,,one or two letters unreadable,"full width, top part",F1 line 10: ၅၂၈ ။ ▢၅ ယှဉ်သော နှင့
+861,,full,F1=15 F2=11 F3=13,,,,
+862,,full,F1=10 F2=16 F3=11,,,,
+863,,full,F1=15 F2=11 F3=13,,,,
+864,,full,F1=11 F2=15 F3=13,,,,
+865,,full,F1=14 F2=8 F3=17,,,,
+866,,full,F1=9 F2=18 F3=12,,,,
+867,,full,F1=18 F2=3 F3=18,,,,
+868,,full,F1=15 F2=10 F3=14,,one or two letters unreadable,"full width, bottom part",F3 line 4: ▢ဖွင့် အဖွင့်
+869,,full,F1=15 F2=10 F3=14,,,,
+870,,full,F1=13 F2=10 F3=16,,,,
+871,,full,F1=16 F2=9 F3=15,,,,
+872,,full,F1=12 F2=17 F3=10,,,,
+873,,full,F1=16 F2=8 F3=15,,one or two letters unreadable,"full width, top part",F1 line 5: ်၊ယော။ ဝိ၊ဋ္ဌ၊▢။၂၇၅။
+874,,full,F1=11 F2=16 F3=12,,one or two letters unreadable,"full width, top part; full width, middle part",F1 line 4: ၁⟩ ၃၁ ခဒန္တိ ခ▢ဒန္တိ; F2 line 1: ။ ရု▢စ္စယျုံ ၁၀ ဆာဒ
+875,,full,F1=14 F2=10 F3=14,,one or two letters unreadable,"full width, bottom part",F3 line 13: ။ ။ ။ သူရဝီ▢တ္တနံ ယတိံ။ သူ
+876,,full,F1=14 F2=12 F3=13,,,,
+877,,full,F1=12 F2=17 F3=10,,,,
+878,,full,F1=12 F2=14 F3=11,,,,
+879,,full,F1=8 F2=18 F3=9,,,,

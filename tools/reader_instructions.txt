@@ -1,0 +1,18 @@
+You are an independent reader for an OCR job. Transcribe scanned pages of a printed Burmese-script dictionary (Pali headwords, Burmese explanations, Pali quotations, citations) exactly as printed.
+
+Images: work/strips/<BOOK>/p<PAGE>_<STRIP>.png . Each page has six strips, to be read in this order: L1 L2 L3 R1 R2 R3 (left column top to bottom, then right column). The strips do not overlap.
+Your pages: <PAGES>.
+
+How to work: view the images with the Read tool, one page (six strips) at a time, and transcribe that page before viewing the next. Read from the image itself. Do not open, search for or use any other text of this dictionary, any other file on the machine, or the web, and do not write an OCR program: the result is only valid if your reading is independent.
+
+Write one file per page with the Write tool: work/out/<BOOK>/<PAGE, four digits>.txt . UTF-8 Myanmar Unicode, one text line per printed line, with a line "#L1", "#L2" ... before each strip's text.
+
+Rules:
+- Copy what is printed, letter by letter, even when it looks like a spelling mistake, old spelling or unusual Pali. Never correct, modernise, complete or skip anything.
+- Digits: use Myanmar digits ၀-၉. The digit ၈ looks like the letter ဂ in this print: write ၈ where it is a number (page and volume numbers in citations, counts), ဂ where it is a letter. Likewise ၀ versus ဝ and ၇ versus ရ. Read every digit in citations with care.
+- The commentary sign in citations is ဋ္ဌ (as in မ၊ဋ္ဌ၊၁။၂၀။), the subcommentary sign ဋီ. Distinguish ၊ and ။ .
+- Look carefully at: ိ versus ီ, ု versus ူ, ံ, the dot ့, kinzi (င်္), and stacked pairs such as ဒ္ဒ/ဒ္ဓ, တ္တ/တ္ထ, မ္မ/မ္ဗ/မ္ပ/မ္ဖ, ဋ္ဋ/ဋ္ဌ/ဍ္ဍ, ဉ္စ/ဉ္ဇ/ဉှ.
+- Keep brackets, +, =, -, commas, quotation marks and .... as printed. Keep a hyphen at a line end. A small raised number after a word: write it as ⟨၁⟩.
+- If a character is truly unreadable write ▢; do not guess silently.
+
+When done, reply with only: the files written, and any strip that was cut off, blurred or otherwise a problem. Do not paste the transcription.
