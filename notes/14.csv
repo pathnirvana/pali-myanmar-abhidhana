@@ -1,0 +1,215 @@
+scan_page,strip,line,printed,probably_meant,note,who
+26,L3,4,မည့်သည့်,မည်သည့်,the dot under the first word is clear; printed so again in the next line (26:L3:5),Claude
+26,L3,5,မည့်သည့်,မည်သည့်,printed so also in 26:L3:4,Claude
+27,L2,3,ရပ်ဝန်း,ယပ်ဝန်း,ရ is clear; ယပ်ဝန်း stands elsewhere in the same part,Claude
+28,R1,2,၁၈၃ -၇၂,၁၈၃ -၇,the figures are clear and run backwards; the right figure is only a guess,Claude
+29,L2,3,’ကောသဇ္ဇ,‘ကောသဇ္ဇ,a closing mark is printed at the start; compare ‘ဥဒ္ဓစ္စ’ in the same line,Claude
+32,L2,11,’ဘာတိ,‘ဘာတိ,a closing mark is printed at the start,Claude
+32,L3,1,’ဘာဂတ္ထ,‘ဘာဂတ္ထ,a closing mark is printed at the start; the same with ’ဘာတိ’ in 32:L2:11,Claude
+32,L3,2,ဝနီယပုဒ်,ဝစနီယပုဒ်,the letter စ is missing in the print (the word begins in the line before),Claude
+32,L3,9,စေ့လော့,စေလော့,the dot under စေ is clear,Claude
+35,R3,5,ထိုထွင်း,ထိုးထွင်း,the sign း is missing in the print,Claude
+39,R3,4,လတ္တံ့။,လတ္တံ့၊,two strokes are clear; ၊ is expected between glosses,Claude
+42,R2,1,တုံပြန်,တုံ့ပြန်,no dot below in the print,Claude
+51,L3,1,မြဲမြန်စွာ,မြဲမြံစွာ,န် is clear,Claude
+56,R3,5,ကြော်-လှော်ကြ,ကြော်လှော်-ကြ,the dash is printed before လှော်,Claude
+57,L2,1,⟨၂⟩ [,⟨၂⟩ (ကာ၊ကြိ) [,"no word class is printed; paṭiyādeti 2, to which the entry refers, has (ကာ၊ကြိ)",Claude
+61,R1,1,ပကိ+,ပတိ+,က is clear,Claude
+71,L1,1,ကောာင်းစွာ,ကောင်းစွာ,the sign ာ is printed twice,Claude
+76,L1,2,ပဋိလ့ဘတိ,ပဋိလဘတိ,a dot below is printed that does not belong there,Claude
+77,L2,11,ရ၆။,၇၆။,"the letter ရ is clear (compare ၇ in ၁၈၇ of the same line); page number 76, end of the citation in the line before",Claude
+77,L3,10,ရ၉၊,၇၉၊,"the letter ရ is clear (compare ၇ in ၁၀၇); page number 79, part of the citation ဇာ၊ဋ္ဌ၊၁။",Claude
+86,L2,11,မလျောက်ပက်,မလျောက်ပတ်,က် is clear,Claude
+88,R3,5,[ပဋိလော+,[ပဋိလောမ+,မ is missing in the print,Claude
+105,L3,2,ပဋိဝေဓပဉာဏ်,ပဋိဝေဓဉာဏ်,an extra ပ is printed,Claude
+106,L2,5,ပဋိသိဇ္ဈန္တ,ပဋိဝိဇ္ဈန္တ,သိ is clear in the etymology,Claude
+112,L2,2,သိမြင် သိသော,သိမြင်သော,သိ is printed a second time,Claude
+115,L1,6,အရဟတ္ထဖိုလ်,အရဟတ္တဖိုလ်,ထ is clear; the same in the next line (115:L1:7),Claude
+115,L1,7,အရဟတ္ထဖိုလ်,အရဟတ္တဖိုလ်,"ထ is clear, as in 115:L1:6",Claude
+115,L2,10,ဟတ္ထဖိုလ်ရှိသော၊ အရဟတ္ထဖိုလ်ကို,ဟတ္တဖိုလ်ရှိသော၊ အရဟတ္တဖိုလ်ကို,ထ is clear both times,Claude
+116,L3,1,ဆီးး,ဆီး,the sign း is printed twice,Claude
+118,L3,8,ရာ၏၊။,ရာ၏။,both signs are printed,Claude
+130,R3,6,နက်နဲသည်,နက်နဲသည်၏,၏ is missing in the print at the end of the line,Claude
+132,R2,8,ကာမာစဝရ,ကာမာဝစရ,စ and ဝ are printed in the wrong order,Claude
+133,R3,2,သိခြင်းမြင်၏,သိမြင်ခြင်း၏,the syllables are printed in the wrong order,Claude
+143,R3,1,(တိ[,(တိ)[,bracket missing in the print,Claude
+149,L2,7,] စူးစမ်း,] (၁) စူးစမ်း,no (၁) is printed before the first sense,Claude
+160,L1,5,အညသတ်,အသညသတ်,သ is missing in the print,Claude
+160,L3,6,အသညတ်မှ,အသညသတ်မှ,သ is missing in the print,Claude
+161,R3,6,ဆီးမီး,ဆီမီး,the sign း after ဆီ is clear,Claude
+170,R1,5,ဟု ယူလိုသည်,ယူလိုသည်,ဟု stands at the end of one line and again at the start of the next,Claude
+170,R1,6,“အဘေဒဘေဒူကြံသော,“အဘေဒဘေဒ”ဟု ကြံသော,all letters are clear and no closing mark is printed; what was meant is only a guess,Claude
+171,L1,2,ပဋိသန္ဓဒါန,ပဋိသန္ဓိဒါန,no sign ိ in the etymology,Claude
+172,L2,4,သန္ဓိတိဗ္ဗတ္တန,သန္ဓိနိဗ္ဗတ္တန,တိ is clear in the etymology,Claude
+173,R2,3,၁၁၉-၁၁၂,၁၁၉-၁၂၂,the figures are clear and run backwards; the right figure is only a guess,Claude
+173,R2,9,မဏိမဉ္စူ,မဏိမဉ္ဇူ,the lower letter is a closed စ; compare မဉ္ဇူ in 173:R2:4,Claude
+174,L2,4,ပဋိသန္ဓ+,ပဋိသန္ဓိ+,no sign ိ in the etymology,Claude
+182,R1,2,ပြောဆို၊,ပြောဆို-၏၊,no verb ending is printed,Claude
+194,L1,2,သိုးမှီး,သိုမှီး,the sign း is clear,Claude
+194,L3,6,သိုးမှီး,သိုမှီး,the sign း is clear,Claude
+199,L1,2,ပီဓ,ၑိဓ,"ပီ is clear; the Sanskrit root ṣidh is meant. The words are Sanskrit, so the language mark is wrong too",Claude
+203,L1,4,ပဋိသေသေနီ,ပဋိသေနီ,သေ is printed twice in the headword,Claude
+203,L1,6,ပြုခြင်။,ပြုခြင်း။,the sign း is missing in the print,Claude
+205,L2,10,ပဋိသေနပရိယာယ,ပဋိသေဝနပရိယာယ,ဝ is missing in the headword,Claude
+216,L1,4,] (က),] (၁) (က),"no (၁) is printed before (က); (၂), (၃), (၄) follow",Claude
+216,R3,1,ပဋိဟနတ်,ပဋိဟနတိ,"headword, so in the print (looked at in the scan); the etymology or the index has the other spelling",Claude
+217,L3,10,နှိုင်သော,နိုင်သော,the stroke of နှ is clear,Claude
+217,R3,1,နှိုင်သော,နိုင်သော,the stroke of နှ is clear,Claude
+219,L2,1,ပဋိ-ဟာရိယ,ပဋိဟာရိယ,"the dash is printed in the middle of the line, so it is no line division",Claude
+223,R3,3,ပဋုဒကေ,ပဋုရ္ဒက္ၑေ,"ဒကေ is clear; the Medinī has paṭur dakṣe. The words are Sanskrit, so the language mark is wrong too",Claude
+225,R1,6,လိမ်မာ,လိမ္မာ,မ် and မ are printed side by side,Claude
+226,R2,7,စည်းး,စည်း,the sign း is printed twice,Claude
+230,L2,11,ပဋ္ဋ(တ္တု),ပဋ္ဋု(တ္တု),no sign ု before the bracket; the word before it in the same line has the sign,Claude
+230,L3,9,(တ),(တိ),"grammar sign, so in the print",Claude
+231,L1,7,ပဋ္ဋ(တ္တု),ပဋ္ဋု(တ္တု),no sign ု before the bracket; the headword has it,Claude
+231,L3,4,စစ်သည်၊,စစ်သည်။,"one stroke only, though the next sense (၂) follows",Claude
+249,L2,10,ပဋ္ဌမကာ,ပဌမကာ,ဋ္ဌ is clear in the etymology; the headword has ဌ,Claude
+251,R3,3,တာဂေတ္ထ,တာဝေတ္ထ,printed so,Claude
+253,L3,4,ဘပ၏,ဘဝ၏,"ပ is open at the top, clear",Claude
+263,R3,7,ပဌမပက္ထ,ပဌမပက္က,"the lower letter in the headword is ထ, clearly different from က္က in the etymology",Claude
+268,R1,8,မြေဆိုင်ခဲ,မြေစိုင်ခဲ,ဆ is clear in the scan; slip of the book,Claude
+274,R1,2,ရှေဦး,ရှေးဦး,no း after ရှေ in the scan,Claude
+280,L2,8,မဋီ၊၃,မ၊ဋီ၊၃,no sign between မ and ဋီ in the scan; the intended work is a guess (မူလဋီ is also possible),Claude
+283,L3,11,အနာယုသာသုတ်,အနာယုဿာသုတ်,single သ is clear in the scan,Claude
+283,R3,1,ဣဒ္ဓိပါဒသုတ်၊,ဣဒ္ဓိပါဒသုတ်။,"only one stroke is seen; the page is faint, so a lost second stroke is not quite excluded",Claude
+284,L2,5,မုတ္တဖလသုတ်,မုတ္တိဖလသုတ်,no vowel sign over တ္တ in the scan,Claude
+289,R3,8,အရူပါစရဈာန်,အရူပါဝစရဈာန်,ဝ is not in the scan,Claude
+291,L2,6,ပဌမာဟာရ [,ပဌမာဟာရ (ပု) [,the book has no word class after the headword,Claude
+297,L2,7,ရိုကျိုး ရှိခိုး,ရိုကျိုး-ရှိခိုး,"clean gap and no trace of a dash, though other thin dashes on this page are seen; the dash at the line end before ခြင်း is in the scan",Claude
+297,L3,9,ပြုခြင်း။ (၂),ပြုခြင်း။ (ခ),"the scan has (၂), faint; the other numbers are (က) and (ခ)",Claude
+298,R2,6,အပ့်,အပ်,a dot stands clearly after ပ်; it does not belong there,Claude
+298,R3,11,မောင်းနင်,မောင်းနှင်,plain န without the ှ sign in the scan,Claude
+299,L3,10,ညွတ်-ညွတ်ကိုင်း,(၁) ညွတ်-ညွတ်ကိုင်း,the book has no (၁) before the first sense,Claude
+302,R2,1,ပဏိဓာနသမွတ္တိကာရဏ,ပဏိဓာနသမ္ပတ္တိကာရဏ,"headword, so in the print (looked at in the scan); the etymology or the index has the other spelling",Claude
+305,L1,10,ပဏိဓိမဟန္ထ,ပဏိဓိမဟန္တ,"headword, so in the print (looked at in the scan); the etymology or the index has the other spelling",Claude
+308,L1,5,ဝျဝဟတ္တဝျေ,ဝျဝဟရ်္တဝျေ,no r sign in the scan; တ္တ is clear; the part is Sanskrit,Claude
+309,R1,4,သံသ္က,သံသ္ကၖ,the vowel sign ၖ was never put in; goes on in 309:R1:5 တော’နလး; the part is Sanskrit,Claude
+309,R1,7,က တေ ကိပေ,ကၖတေ က္ၑိပ္တေ,the book has gaps and plain letters where Sanskrit signs are missing; so also ပြကမ နီတး in 309:R1:6 (meant ပြကရ်္ၑေဏ နီတး) and ဝေ-ဂိတေ in 309:R1:7-8 (meant ဝေၐိတေ); the part is Sanskrit,Claude
+309,R2,1,"ထေ, ကိပ္တေ , နိဝေဂိတေ","ရ်္ထေ, က္ၑိပ္တေ , နိဝေၐိတေ",Sanskrit signs are missing in the book; so also သသ္က တာဂေါ် in 309:R2:2 (meant သံသ္ကၖတာဂ္နော်); the part is Sanskrit,Claude
+311,R3,4,(၂),(ခ),(၂) is clear in the scan,Claude
+311,R3,8,မရောင့်ရံ,မရောင့်ရဲ,the dot over ရ is clear in the scan,Claude
+313,R3,10,ချီးးမွမ်း,ချီးမွမ်း,း stands twice in the scan,Claude
+315,L1,2,ချီမွမ်း,ချီးမွမ်း,no း in the scan,Claude
+317,R1,9,ယသ-ရှိသော,သယ-ရှိသော,the scan has အဇ္ဈာ / ယသ over two lines; letters changed round in the book,Claude
+318,L3,11,"ရှေ,နောက်","ရှေ့,နောက်","only the comma is seen; the tone dot would stand lower, beside the leg of ရှ",Claude
+318,R2,3,တော်မူကြလေသည် (,တော်မူကြလေသည်” (,no closing mark in the scan,Claude
+321,L1,4,လုလ္လ,လုံ့လ,လုလ္လ is clear in the scan,Claude
+332,L3,11,မနီ ဇုး ပြာဇုး,မနီၑီ ဇ္ဉး ပြာဇ္ဉး,"the book has gaps where Sanskrit letters are missing, and ဇုး for ဇ္ဉး; the part is Sanskrit",Claude
+333,L2,3,အမျိုးမီးကိုပင်,အမျိုးသမီးကိုပင်,သ is not in the scan,Claude
+336,L3,4,စက်ဆုက်ဖွယ်,စက်ဆုပ်ဖွယ်,က် is clear in the scan,Claude
+341,R3,8,ပဏ္ဍိတလက္ခဏပွတ္တ,ပဏ္ဍိတလက္ခဏပ္ပတ္တ,"headword, so in the print (looked at in the scan); the etymology or the index has the other spelling",Claude
+343,R3,4,မှုး,မှူး,one leg only (ု) in the scan,Claude
+344,R3,3,စိတ်မရှိ,“စိတ်မရှိ,no opening mark in the scan; the closing one stands in 344:R3:7,Claude
+347,R1,1,အရောင်း,အရောင်-,း is clear and there is no dash at the line end,Claude
+348,R1,2,နီးမြန်း,နီမြန်း,း is clear in the scan,Claude
+348,R1,2,သက္ကကလတ်,သက္ကလတ်,the second က is in the scan,Claude
+352,L3,5,ကြွေကြသော,ကြွေကျသော,ကြ is clear in the scan,Claude
+353,L1,9,ပဏ္ဍမည်သော,ပဏ္ဍုမည်သော,no ု in the scan,Claude
+358,L1,12,ဒဂါဏ,ဒၐါရ်္ဏ,plain ဂ without any sign in the scan (the mark above it belongs to the line before); a Sanskrit headword; the book writes the same word ဒရ်္ၐါဏ in 358:L1:9,Claude
+359,R3,10,လယ် သစ်ရွက်,လယ်ကသစ်ရွက်,there is a gap and no က in the scan,Claude
+362,R3,4,သိက္ခပုဒ်,သိက္ခာပုဒ်,no ာ in the scan,Claude
+365,R3,11,နိဒ္ဒသ,နိဒ္ဒေသ,no ေ in the brackets; the headword has it,Claude
+366,L1,10,သိက္ဓာပုဒ်,သိက္ခာပုဒ်,the lower letter is a clear ဓ; the same in 366:L1:11,Claude
+366,L2,8,သိက္ဓာပုဒ်,သိက္ခာပုဒ်,the lower letter is a clear ဓ,Claude
+367,R1,1,သိက္ဓာပုဒ်,သိက္ခာပုဒ်,the lower letter is a clear ဓ,Claude
+368,R1,5,ဝိမောက္ဓ,ဝိမောက္ခ,the lower letter is a clear ဓ,Claude
+371,L2,5,ပေက္ပတေ ဘက္ပဏ,ပေက္ၑတေ ဘက္ၑဏ,the lower letter is printed as ပ; ကု-ဒြာ in 371:L2:5-6 is also as printed (meant က္ၑု-ဒြာ); the part is Sanskrit,Claude
+375,L3,5,သဒိသူပစာ။,သဒိသူပစာရ။,no ရ in the scan,Claude
+386,R2,8,ဖြတ်ခြင်း,ဖြစ်ခြင်း,တ် is clear in the scan; ဖြစ်ခြင်း is clear in 387:L2:9,Claude
+387,L2,10,စည်ဝေး,စည်းဝေး,no း in the scan,Claude
+388,L1,7,ဏ္ခဏေ,က္ခဏေ,ဏ္ခ is clear in the scan,Claude
+388,R1,1,ပတဋ္ဌာနတ္ထာယ,ပတနတ္ထာယ,ဋ္ဌာ is clear in the scan,Claude
+388,R2,9,ဝိဓတိ,ဝိမတိ,ဓ is clear in the scan,Claude
+392,L2,11,ဖြောင့်ဖြာင့်,ဖြောင့်ဖြောင့်,no ေ in the second word in the scan,Claude
+392,R2,10,ကူးပြီး,ကူးပြီ,း is clear in the scan,Claude
+393,L1,1,ပဟရေယျံ,ပတရေယျံ,"headword, so in the print (looked at in the scan); the etymology or the index has the other spelling",Claude
+393,R3,1,ထွန်လင်း,ထွန်းလင်း,no း in the scan,Claude
+393,R3,9,ပဋိသံ၊ဋ္ဌ။၁,ပဋိသံ၊ဋ္ဌ၊၁,။ is clear in the scan,Claude
+394,R1,5,ပတာပေတိ(၈,ပတတိ(၈,"ပတာပေတိ is clear in the scan; 394:R1:4 has the same slip, ပတာပေတိ(၁)",Claude
+396,L3,1,(ခ)အန်,(ဂ)အန်,(ခ) stands twice in the scan; this is the third sense,Claude
+400,L3,10,ပတိကိဋ္ဌော,ပတိကုဋ္ဌော,ိ is clear in the scan,Claude
+401,L1,5,ခင်းပွန်း,ခင်ပွန်း,း is clear in the scan,Claude
+402,R1,4,ပစ္ဆာဇာတ,ပစ္စာဇာတ,the lower letter is a clear ဆ,Claude
+405,R3,2,ထည်စေ,တည်စေ,ထ is clear in the scan,Claude
+408,L1,11,ဝါကဘာသနံ,ဝါစာဘာသနံ,printed so,Claude
+408,L3,1,(ကိ),(တိ),"grammar sign, so in the print",Claude
+409,R1,9,ပတိဋ္ဌဟိဿတိ(၂),ပတိဋ္ဌဟတိ(၂),clear in the scan; by the meaning sense 2 of ပတိဋ္ဌဟတိ is meant,Claude
+409,R2,4,(၂)တိဋ္ဌဟတိ,(၂)ပတိဋ္ဌဟတိ,no ပ in the scan,Claude
+420,L3,7,တည်ဆောက်၏၊,တည်ဆောက်၏။,a single stroke in the scan; the same after စိုက်ပျိုး၏ in this line,Claude
+424,R1,1,တည်ထားပြီ (ခ),တည်ထားပြီ။ (ခ),no ။ in the scan,Claude
+425,R2,4,ဋ္ဌာပေတု,ဋ္ဌာယတု,clearly ပေ; the word begins at the end of 425:R2:3 (မာ ပတိ-),Claude
+429,R3,3,ပတိဋ္ဌိတဓမ္မခံသက,ပတိဋ္ဌိတဓမ္မဓံသက,"headword, so in the print (looked at in the scan); the etymology or the index has the other spelling",Claude
+437,L1,8,နဒီ+တရ,နဒီ+တဋ,clearly ရ; the bold headword on the same line has ဋ,Claude
+447,L1,3,ဘရိယာဘာ-,ဘရိယာဘာဝ-,"no ဝ at the line end, nor at the start of 447:L1:4 (ဟေတု)",Claude
+447,R2,8,ပြုစု-သော,ပြုစု-အပ်သော,no အပ် in the scan; the gloss before it has အပ်သော,Claude
+449,R2,8,သင့်လျှော်,သင့်လျော်,the ha-hto stroke is clearly printed,Claude
+450,R3,6,မဟာနိ၊။,မဟာနိ၊ဋ္ဌ။,no ဋ္ဌ and no gap for it in the scan,Claude
+458,R1,1,ပတိဿေန,ပတိဿဝေန,no ဝ in the scan,Claude
+459,L1,6,(၂),(ခ),clearly ၂; the sense before is (က) and the reference is (ခ),Claude
+459,R3,9,ပတီဟမာနသာ,ပတီတမာနသာ,"damaged print, but the letter is open at the top left like ဟ, not a closed ring like တ",Claude
+461,R3,3,ကျာပွက်,ကျာပွတ်,clearly က,Claude
+462,L3,7,(ပတ+တ။,[ပတ+တ။,round bracket printed for the square one; the etymology closes with ] in 462:R1:10,Claude
+474,L1,3,ပတ္တစီဝရပဋိဂ္ဂဟဏ (န),,the book prints this entry and the next one twice: on printed page 452 and again on 453,Claude
+479,L1,9,အင်္ဂုတ္တနိကာယ်,အင်္ဂုတ္တရနိကာယ်,no ရ in the scan,Claude
+483,L3,3,ကောင်း၊ တစ်ခု,ကောင်း၊ “တစ်ခု,no opening mark in the scan; the closing mark stands at 483:L3:4,Claude
+483,R2,5,ပညာနုန့်မှု,ပညာနုံ့မှု,clearly န့်,Claude
+484,R3,3,ပတ္တပ္ပဋိဂ္ဂဏာဓိပ္ပါယ,ပတ္တပ္ပဋိဂ္ဂဟဏာဓိပ္ပါယ,"headword, so in the print; the etymology and the example have ပဋိဂ္ဂဟဏ",Claude
+490,R1,7,ဆင်တိုးရိုးမှား,ဆင်တူရိုးမှား,clearly တိုး,Claude
+505,L1,10,ဆိပ်ငြိမ်ရာ,ဆိတ်ငြိမ်ရာ,clearly ပ်,Claude
+506,R3,2,ဖြန့်လှမ်းအပ်,ဖြန့်လှန်းအပ်,clearly မ်း,Claude
+508,R1,3,ပြန့်ကား,(၁)ပြန့်ကား,no (၁) in the scan before the first sense,Claude
+509,R2,8,သတ္ထိ,သတ္တိ,the lower letter is clearly ထ,Claude
+514,R3,1,ပထ္ထ,ပတ္ထ,the upper letter is clearly ထ; the bold headword has တ္ထ,Claude
+517,L2,4,ဟူသေအကြောင်း,ဟူသောအကြောင်း,no ာ in the scan,Claude
+520,L2,2,ယတိ(ခ),ယတိ(ဂ),"clearly ခ. The space is only the line end: ပတ္ထ / ယတိ without a hyphen, so join to ပတ္ထယတိ",Claude
+520,L3,9,ပျံ့နှံ့ရာ၊,(၁)ပျံ့နှံ့ရာ၊,no (၁) in the scan before the first sense,Claude
+520,R1,9,ပျံ့နှံစေခြင်း,ပျံ့နှံ့စေခြင်း,no dot under နှံ,Claude
+531,R1,10,တောင့်တ,(က)တောင့်တ,no (က) in the scan before the first sense,Claude
+553,L2,10,ပထဝီနိဿတ+,ပထဝီနိဿိတ+,no ိ on ဿ in the bracket; the headword has it,Claude
+554,L1,1,တို၌ ကဏ္ဍကနိ-,တို့၌ “ကဏ္ဍကနိ-,neither the dot nor the opening mark is in the scan; the closing mark stands at 554:L1:2,Claude
+557,R3,6,+ရမ္မဏ,+အာရမ္မဏ,no အာ in the scan,Claude
+558,L3,2,+သမာ+,+သမ+,သမာ is clearly printed; the headword has သမ; the feminine may be meant,Claude
+563,L2,9,ကျင့်ဝတ်။,ကျင့်ဝတ်၊,clearly the double stroke,Claude
+564,L1,9,အာချာတပဒကောသလ္လံ,အာဂတပဒကောသလ္လံ,printed so; the source text has the other word,Claude
+567,L1,10,ကြေ။,ကျေ။,clearly ကြ; the note is elsewhere ကျေ (or ချေ),Claude
+568,L3,7,[ပဒ+ဂမု+ကွိ။,,the square bracket of the etymology is not closed in the print,Claude
+569,R3,2,ကြသည်။,ကြသည်,full stop is printed here and again after the bracket at 569:R3:3,Claude
+571,L1,2,သည် (,သည်” (,no closing mark in the scan; the opening mark stands at 570:R3:4,Claude
+573,L3,1,ပဒဋ္ဌာနံ ဝိ-,“ပဒဋ္ဌာနံ ဝိ-,no opening mark in the scan; the closing mark stands at 573:L3:3,Claude
+575,R2,3,ပဒဋ္ဌာဟာရ၏,ပဒဋ္ဌာနဟာရ၏,no န in the scan,Claude
+589,L2,5,+အစဝန,+အဝစန,clearly စဝ,Claude
+590,R3,10,ထားသောအပ်သော,ထားအပ်သော,သော is printed twice,Claude
+602,L1,11,ပဝတ္တိဝါရ၌,ပဏ္ဏတ္တိဝါရ၌,clearly ပဝတ္တိ; the correction rests on the sense only,Claude
+609,L1,7,ပဒုမ္မာကြာဟိုက်,ပဒုမ္မာကြာတိုက်,"clearly ဟ, open at the top",Claude
+611,R3,7,၂၆၄))ဇံ,၂၆၄)ဇံ,one closing bracket too many,Claude
+612,L1,3,ပဒုမပလာသမတြဇံ,ပဒုမပလာသပတြဇံ,"clearly မ; the book quotes a variant reading, so it may be meant so",Claude
+621,L1,7,[ပဒမုတ္တရ,[ပဒုမုတ္တရ,no ု under ဒ in the bracket,Claude
+621,L3,8,ပဒုမတ္တရနာယက,ပဒုမုတ္တရနာယက,"headword, so in the print (looked at in the scan); the etymology or the index has the other spelling",Claude
+622,L2,6,[ပဒမုတ္တရ,[ပဒုမုတ္တရ,no ု under ဒ in the bracket,Claude
+622,L3,6,သမ္မသမ္ဗုဒ္ဓ,သမ္မာသမ္ဗုဒ္ဓ,no ာ in the bracket; the headword has it,Claude
+628,R1,1,(၁)အစိတ်,အစိတ်,"(၁) is clearly printed, and the entry has no (၂); a needless number or a lost second sense",Claude
+631,R1,8,သဝတ္တီ,သဝဿီ,clearly တ္တ; the word begins at the end of 631:R1:7 (ပဒေ-),Claude
+631,R2,2,(ပဒေသဝဿီ+ဏ,(တိ) [ပဒေသဝဿီ+ဏ,grammar sign missing and wrong bracket in the print,Claude
+645,R2,7,ဒီ၊၊ဋီ,ဒီ၊ဋီ,two strokes are printed,Claude
+649,L3,1,ဝိညာနဉ္စာယတန,ဝိညာဏဉ္စာယတန,clearly န,Claude
+660,L3,3,သီ၊ဋီသစ်,သီ၊ဋီ၊သစ်,no stroke between ဋီ and သစ်,Claude
+670,L3,6,သရက်,ပိန္နဲ,သရက် / စေ့ is clearly printed over the line end; wrong word for ပနသ,Claude
+675,L1,2,သံ၊၁၁၆၉၊,သံ၊၁။၁၆၉၊,no sign between the two ၁,Claude
+676,L3,6,ဓာန်၊ဋီ၊၄၁၄-၅,ဓာန်၊ဋီ။၇၁၄-၅,clearly ၊ and ၄; the verses are cited as ၇၁၄-၅ at 676:L3:3,Claude
+686,L3,4,သုတ္တနိဋ္ဌ,သုတ္တနိ၊ဋ္ဌ,no stroke before ဋ္ဌ,Claude
+691,R3,10,အမှိုက်သရုပ်,အမှိုက်သရိုက်,clearly ရုပ်,Claude
+699,L2,5,မ၊ဋ္ဌ၊၃။,မ၊ဋ္ဌ၊၁။,clearly ၃; the other two entries cite volume ၁,Claude
+704,L1,10,ဒီ၊ဋီ၊၂။,ဒီ၊ဋီ၊၁။,clearly ၂; the correction rests on the other entry only,Claude
+718,R2,6,+ခဏ]],+ခဏ],one closing bracket too many,Claude
+720,R2,8,ပြောကြာ-,ပြောကြား-,no း in the scan,Claude
+726,R1,8,ကပ်ရောသော,ကပ်ရောက်သော,no က် in the scan,Claude
+734,L2,6,ပဗ္ဗဇိကဘာဝ,ပဗ္ဗဇိတဘာဝ,clearly က in the bold headword; the bracket on the same line has တ,Claude
+739,L1,1,၄၈၈။ [,၄၈၈။],opening bracket printed for the closing one,Claude
+758,L3,2,အကြား-။,အကြား။,"the dash before the full stop is printed; the dash after ၏ is also there, at the end of 758:L3:1",Claude
+781,R3,2,လှိုဏ်ဂူ,လိုဏ်ဂူ,the ha-hto is clearly printed; the next word is လိုဏ်ခေါင်း,Claude
+794,R2,7,(၂)],(၂),a closing bracket that belongs to nothing,Claude
+794,R3,8,နိဘာ]],နိဘာ],one closing bracket too many,Claude
+803,L1,2,(ပဘာ+သမူဟ],(ပု)[ပဘာ+သမူဟ],grammar sign missing and wrong bracket in the print,Claude
+807,R3,1,သင့်းကို,သင်းကို,the dot is clearly printed,Claude
+812,L1,8,နား။ (က),နား-ခြင်း။ (က),"no ခြင်း in the scan; the ending is probably lost, as sense (က) has it",Claude
+815,R2,7,များပြားသည် အဖြစ်,များပြားသည်၏အဖြစ်,"no ၏ in the scan, only a space",Claude

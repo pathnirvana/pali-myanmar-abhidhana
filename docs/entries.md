@@ -128,6 +128,9 @@ Values of `check`:
 - The title page says 6,775 headwords. There are 6,774 entries. No missing entry was found.
 - The Pāḷi quotations and the citations were compared with the Tipiṭaka text and the differences looked at in the scan. If the text shows a correct Pāḷi word where the print has a mistake, this check does not notice it.
 - Volume 12 prints plain ဌ for ဋ္ဌ (aṭṭhakathā) in about 137 citations, and plain ဂ, ပ, ဟ or ဇ for the Sanskrit letters ၐ and ၑ in about 65 etymologies. This was looked at in the scan. The text keeps it, without a note at each place.
+- Volume 14 part 1: printed page 427 is missing in the scan. The end of 14-426-10, about 8 headwords and the beginning of 14-428-01 are lost.
+- Volume 14 part 1: scan page 448 is a second scan of printed page 399 and is left out. The book itself prints two entries twice: 14-452-05 and 14-452-06 stand again as 14-453-01 and 14-453-02. Both are kept.
+- Volume 14 part 1: in about 50 entries a bracket has no partner. In two of them, 14-547-05 and 14-717-07, the etymology therefore stands in the body, as a note. In a headword the second spelling in brackets can stand before the syllable it replaces: ပထ(ဝိ)ဝီ is ပထဝီ or ပထဝိ.
 - The Burmese text has no such check. It was compared with the scan only in samples and at unusual spellings.
 - Whether a short word is Burmese or Pāḷi was decided by a program, which is sometimes wrong.
 - Kind, sense number and limits of the blocks were set by a program. In 45 entries they were wrong and were put right by hand, mostly where the book puts a long remark between meanings and examples. There may be more. The text itself is complete.

@@ -12,9 +12,9 @@ The text of the large Pāḷi-Burmese dictionary of the Tipiṭaka, 25 volumes i
 |---|---|
 | Page text, all 29 books | done: 25,661 pages. The other 39 scan pages are blank |
 | List of missing, cut and unreadable pages | done |
-| Corrections | volume 7: 157 misreadings and the book's own printed corrections; volume 8: 732 corrections; volume 9: 234 corrections; volume 10: 218 corrections; volume 12: 116 corrections. Other books not started |
-| Dictionary entries (headword, grammar, meanings, citations) | volume 7: 6,774 entries, volume 8: 6,366, volume 9: 6,535, volume 10: 7,084, volume 12: 6,866 entries, not proofread by a person. Other books not started |
-| English translation | volume 7: all 6,774 entries, volume 8: all 6,366, volume 9: all 6,535, volume 10: all 7,084, volume 12: all 6,866 entries, **AI draft, not reviewed by a person**. Other books not started |
+| Corrections | volume 7: 157 misreadings and the book's own printed corrections; volume 8: 732 corrections; volume 9: 234 corrections; volume 10: 218 corrections; volume 12: 116 corrections; volume 14 part 1: 36 corrections. Other books not started |
+| Dictionary entries (headword, grammar, meanings, citations) | volume 7: 6,774 entries, volume 8: 6,366, volume 9: 6,535, volume 10: 7,084, volume 12: 6,866, volume 14 part 1: 5,627 entries, not proofread by a person. Other books not started |
+| English translation | volume 7: all 6,774 entries, volume 8: all 6,366, volume 9: all 6,535, volume 10: all 7,084, volume 12: all 6,866, volume 14 part 1: all 5,627 entries, **AI draft, not reviewed by a person**. Other books not started |
 
 Three dictionary pages are missing from the scans: volume 11 page 398, volume 14 part 1 page 427, volume 22 page 879. Some front pages are missing too: see [docs/PHOTO_LIST.md](docs/PHOTO_LIST.md).
 
