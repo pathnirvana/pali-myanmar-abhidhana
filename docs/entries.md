@@ -34,6 +34,7 @@ The entries are made by a program from the page text in `text/` and the correcti
 | `homonym` | 1, 2, 3 … if the book numbers words of the same spelling, otherwise null |
 | `forms` | only if the book prints more than one form in the headword: each form in both scripts |
 | `pos` | grammar sign, as in the book's table (see `abbreviations.csv`) |
+| `headword_printed` | what stands in the place of the headword, where the book has lost it (12-938-03) |
 | `pos_printed` | the sign as printed, if that differs from `pos` |
 | `etymology` | the text in square brackets after the headword, in parts |
 | `etymology_brackets` | only if a square bracket is missing or wrong in the print: what stands there |
@@ -126,6 +127,7 @@ Values of `check`:
 
 - The title page says 6,775 headwords. There are 6,774 entries. No missing entry was found.
 - The Pāḷi quotations and the citations were compared with the Tipiṭaka text and the differences looked at in the scan. If the text shows a correct Pāḷi word where the print has a mistake, this check does not notice it.
+- Volume 12 prints plain ဌ for ဋ္ဌ (aṭṭhakathā) in about 137 citations, and plain ဂ, ပ, ဟ or ဇ for the Sanskrit letters ၐ and ၑ in about 65 etymologies. This was looked at in the scan. The text keeps it, without a note at each place.
 - The Burmese text has no such check. It was compared with the scan only in samples and at unusual spellings.
 - Whether a short word is Burmese or Pāḷi was decided by a program, which is sometimes wrong.
 - Kind, sense number and limits of the blocks were set by a program. In 45 entries they were wrong and were put right by hand, mostly where the book puts a long remark between meanings and examples. There may be more. The text itself is complete.

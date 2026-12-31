@@ -1,0 +1,117 @@
+scan_page,strip,line,kind,old,new,reason,who
+162,R1,10,misread,နတ္▢ိ,နတ္ထိ,"broken letter, legible in the scan",Claude
+205,L3,6,misread,ဒီဃ်နာဒ,ဒီရ်္ဃနာဒ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+205,L3,7,misread,ဒီဃ်ရာဝ,ဒီရ်္ဃရာဝ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+206,L3,7,misread,တုမ,တုၑ,"The last letter is ssa (pa shape with a dot inside), not ma.",Claude
+206,R1,5,misread,ဇုဒ္ဓ,ၐုဒ္ဓ,"The letter is ၐ (round with inner dot, as in နိဒၐ်န at 207:R1), not ဇ. The rest (ဏိတုသ, တုပရဟိတ) is as printed.",Claude
+207,R1,1,misread,ဒၐ်န,ဒရ်္ၐန,Reph on the letter sha (nidarsana); the sign is not a killer.,Claude
+213,R3,9,misread,▢၉။,၇၉။,smudged digit; the quotation stands on page 79 of the source,Claude
+220,L3,9,misread,▢။ ၉။,၁။ ၉။,"broken digit; the quotation stands in volume 1, page 9",Claude
+223,R3,1,misread,နိဒေါ်ဇ,နိရ်္ဒေါၐ,"The mark sits over ဒ (the repha ရ်္) and the last letter is ၐ with its inner dot, not ဇ.",Claude
+223,R3,4,book,ဒေါသာဒေါသာ,ဒေါသဒေါသာ,"printed list of corrections (page 186, column ဒု, line 21)",Claude
+234,L2,4,misread,သုတ္ဘနိ,သုတ္တနိ,name of the book; looked at in the scan,Claude
+240,L3,7,misread,နိင်္ဒုးခ,နိရ်္ဒုးခ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+242,R2,7,misread,နိင်္ဒေၐ,နိရ်္ဒေၐ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+246,L1,9,book,ဣဒါနိ တမတံ,ဣဒါနိ တမတ္ထံ,"printed list of corrections (page 209, column ပ, line 9)",Claude
+255,L3,1,misread,နိဓ်ာရဏ,နိရ်္ဓာရဏ,"The mark over ဓ is the book's repha (same shape as in နိရ်္ဂတ at 83:R2), which belongs before ဓ.",Claude
+259,R2,1,misread,နိင်္ဓူတ,နိရ်္ဓူတ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+261,R1,3,misread,နိင်္ဓူမက,နိရ်္ဓူမက,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+262,L1,2,misread,နိင်္ဒ္ဓေါတက္လေဇ,နိရ်္ဒ္ဓေါတက္လေဇ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+262,R1,6,misread,▢-ပါး,၂-ပါး,"only the stem of the digit is printed, as in other broken ၂",Claude
+284,R1,8,misread,▢ုတ္တာ,ဝုတ္တာ,broken letter; the source has vuttā,Claude
+287,L3,11,book,နှစ်ဦးသာတို့၏,နှစ်ဦးသားတို့၏,"printed list of corrections (page 250, column ပ, line 29)",Claude
+330,L1,9,book,ဘိက္ခူတိ,ဘိက္ခုတိ,"printed list of corrections (page 293, column ပ, line 9)",Claude
+356,L3,10,misread,ဖလိ▢နာ,ဖလိနော,broken vowel sign; the source has phalino,Claude
+361,L3,8,misread,၂၅▢,၂၅၈,smudged digit; the quotation stands on page 258 of the source,Claude
+365,R2,5,book,ဝိပကိဏ္ဏ,ဝိပ္ပကိဏ္ဏ,"printed list of corrections (page 328, column ဒု, line 12)",Claude
+375,L3,5,misread,နိင်္ဝနမာတြ,နိရ်္ဝနမာတြ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+376,R2,1,misread,၈▢,၈၂,only the stem of the digit is printed; the word stands on page 82 of the source,Claude
+377,R1,9,misread,နိင်္ဝတ္တ,နိရ်္ဝတ္တ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+387,L1,7,misread,ဝ်တ္တ်န,ရ်္ဝရ်္တ္တန,"Two reph signs, over va and over the stacked ta (nirvarttana).",Claude
+402,R3,2,misread,ဝ်တ္တ်ိ,ရ်္ဝရ်္တ္တိ,"Two reph signs, over va and over the stacked ta (nirvartti).",Claude
+409,L1,8,misread,ဝ်န,ရ်္ဝန,Reph on va (nirvana).,Claude
+409,R1,3,misread,▢၄၃,၂၄၃,only the stem of the digit is printed; the quotation stands on page 243 of the source,Claude
+411,R1,1,misread,နိဝ်ါဏ,နိရ်္ဝါဏ,"The mark over ဝ is the Sanskrit r sign, the same as in နိရ်္ဝါဏ at 509:R1:8.",Claude
+444,R2,10,misread,▢၆၅,၂၆၅,only the stem of the digit is printed; the word stands on page 265 of the source,Claude
+444,R3,9,misread,၁၅▢,၁၅၂,"only the stem of the digit is printed, as in other broken ၂",Claude
+472,L3,11,misread,ဂပ်သော,စပ်သော,The letter has the inner tongue of စ; only its bottom edge is broken.,Claude
+494,R3,1,misread,ဝ်ါ,ရ်္ဝါ,Reph on va (nirvana).,Claude
+494,R3,6,misread,ဝ်ါ,ရ်္ဝါ,Reph on va.,Claude
+503,L3,5,misread,ဝ်ါ,ရ်္ဝါ,Reph on va.,Claude
+505,L1,5,misread,ဝ်ါ,ရ်္ဝါ,Reph on va.,Claude
+506,R2,7,misread,ဝ်ါ,ရ်္ဝါ,Reph on va.,Claude
+506,R2,8,misread,န်.,န့်,The dot is the same as in နိဗ္ဗာန့်ဟူသော at 507 (no dash). လည်းလျောင်း is printed as we have it.,Claude
+514,R3,1,misread,နိဝ်ဏ,နိရ်္ဝဏ,"The mark over ဝ is the same reph sign as in နိရ်္ဝါဏ (509:R2:1). No ါ and no medial ra under ပ in print, so the word is still misprinted (probably နိရ်္ဝါဏသမ္ပ္ရာပဏ).",Claude
+527,L1,4,misread,အ▢ိပတ္တတာ,အဓိပတ္တတာ,"broken letter, foot of ဓ is seen",Claude
+528,R2,3,misread,နိင်္ဝိကလ္မ,နိရ်္ဝိကလ္မ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+529,L1,5,misread,နိင်္ဝိကာရ,နိရ်္ဝိကာရ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+536,R3,2,misread,၁▢,၁၈,broken digit; the word stands on page 18 of the source,Claude
+547,L1,12,misread,▢၆၃,၃၆၃,broken digit; the word stands on page 363 of the source,Claude
+553,L2,5,misread,နိဗ္ဗေဌိယာယ▢,နိဗ္ဗေဌိယာယ,"a stain, not a letter",Claude
+553,R2,10,misread,၂၇▢,၂၇၀,broken digit; the word stands on page 270 of the source,Claude
+555,L1,1,misread,နိင်္ဝေဒန,နိရ်္ဝေဒန,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
+555,L2,1,misread,နိင်္ဘေဒ,နိရ်္ဘေဒ,"The sign over ဘ is the reph; it looks the same as kinzi, so this is Sanskrit nirbheda (coding only).",Claude
+559,L2,5,misread,၁▢၃,၁၁၃,smudged digit; the word stands on page 113 of the source,Claude
+561,R2,8,misread,ဘ်သ,ရ်္ဘသ,Reph on bha. The following s + th + ya is printed as we have it (bhartsya would be expected).,Claude
+562,L1,1,misread,နိဘ်ယ,နိရ်္ဘယ,"The sign over ဘ is the reph (kinzi shape), not asat on ဘ; Sanskrit nirbhaya.",Claude
+562,R2,2,misread,ဘ်သ,ရ်္ဘသ,Reph on bha (nirbhasthana as printed).,Claude
+562,R3,5,misread,ဘ်ယ,ရ်္ဘယ,Reph on bha.,Claude
+563,L3,4,misread,ကျိူးပဲ့,ကျိုးပဲ့,"Only one tall stroke after the medial ya, as in မျိုး; the blot at its foot is ink, not a second stroke of ူ.",Claude
+589,R3,7,misread,ဝိပဿနာ▢က္ခိက,ဝိပဿနာပက္ခိက,broken letter; the source has vipassanāpakkhika,Claude
+599,R3,8,misread,မြုပ် - ၏,မြှပ် - ၏,"Under မ is the ha-hto with no tall u stroke (compare မြှုပ် and မြုပ် on page 600). So the print says မြှပ်, itself a slip for မြှုပ်.",Claude
+603,R3,2,misread,တမာသာ▢,တမာသား,broken sign at the end of the line,Claude
+603,R3,3,misread,သ္မိ▢,သ္မိံ,broken sign at the end of the line,Claude
+612,L3,1,misread,နိမ်ာက,နိရ်္မာက,"The sign over မ is the reph (kinzi shape). Last letter looks like က, though Sanskrit nirmatr would need another.",Claude
+613,L1,9,misread,နိမ်ာဏ,နိရ်္မာဏ,The sign over မ is the reph (kinzi shape).,Claude
+613,L3,6,misread,နိမ်ာန,နိရ်္မာန,The sign over မ is the reph (kinzi shape).,Claude
+616,R1,9,misread,၂၇▢,၂၇၈,broken digit; the word stands on page 278 of the source,Claude
+622,R2,10,book,နိယံ နိဇံ ပုတ္တန္တိ,နိဇံ ပုတ္တန္တိ,"printed list of corrections (page 585, column ဒု, line 19)",Claude
+632,R3,9,misread,ဋီ၊ ▢။,ဋီ၊ ၂။,"only the stem of the digit is printed; the word stands in volume 2, page 65",Claude
+643,L1,2,misread,က္မမဏ,က္ၑမဏ,"The stacked sign is the Sanskrit ssa (same as in lakssana elsewhere), followed by ma: lakssmana.",Claude
+660,R1,4,misread,▢▢ာ,ဝါစာ,broken letters; the headword is နိယုတ္တဝါစာ,Claude
+679,L2,2,misread,နိယ်ာဏဓမ်,နိရ်္ယာဏဓရ်္မ,"The marks over ya and ma are the Sanskrit repha, not asat.",Claude
+679,L3,5,book,သမဓိကမ,သမဓိဂမ,"printed list of corrections (page 642, column ပ, line 22)",Claude
+680,L1,7,misread,နယ်ာဏိက,နရ်္ယာဏိက,"The mark over ya is repha, not asat. No ai sign over na and no i sign.",Claude
+682,R2,7,misread,နိယ်ာဏိကတွ,နိရ်္ယာဏိကတွ,"The mark over ya is repha, not asat.",Claude
+690,R1,5,book,ကွပ်ကဲမှု - ရှိသော,ကွပ်ကဲ - မှုရှိသော,"printed list of corrections (page 653, column ဒု, line 5)",Claude
+690,R3,7,misread,နိရင်္ဂ,နိရရ်္ဂ,"Mark over ဂ is reph, same shape as kinzi; the etymology has နိရရ်္ဂလ. Separately, ဂဗာဓံ on 690:R3:6 is really printed with ဂ (printing error for အဗာဓံ).",Claude
+692,L2,7,misread,▢ာ။,ဓာ။,broken letter; နီတိ၊ ဓာ is a common reference of the book,Claude
+698,R3,9,misread,သုဗော▢,သုဗောဓ,broken letter; name of the book,Claude
+715,L2,1,misread,ဘဇ၌,ဘဝ၌,Letter is a closed ring like Wa with an ink blot at the top; it has not the open left side of Ja.,Claude
+730,L2,8,misread,အကြောင်▢,အကြောင်း,broken sign at the end of the line,Claude
+756,R1,11,book,ဖြစ်သည်။ ဓာတ်,ဖြစ်သည်။ (၅) ဓာတ်,"printed list of corrections (page 719, column ဒု, line 11)",Claude
+759,R2,6,misread,နိရုတ္တိပယသုတ္တ,နိရုတ္တိပထသုတ္တ,broken ထ in the print; the etymology and the index have ထ,Claude
+771,R3,5,book,(၂) နိဂ္ဂဟက,(၂) နိဂ္ဂဟဏ,"printed list of corrections (page 734, column ဒု, line 23)",Claude
+808,L3,3,book,- ကင်းသော ယောကျ်ား,- ကင်း - သော ယောကျ်ား,"printed list of corrections (page 771, column ပ, line 22)",Claude
+809,R3,7,book,လေက,လောက,"printed list of corrections (page 772, column ဒု, line 25)",Claude
+814,L3,4,book,ရပ်ကြည့်,ရပ်ကြည့်၏,"printed list of corrections (page 777, column ပ, line 23)",Claude
+836,L2,3,book,နိဝါရေ (၁),နိဝါရေတိ (၁),"printed list of corrections (page 799, column ပ, line 12)",Claude
+865,L2,7,book,သာရတ္ထ။ ၁၆၆။,သာရတ္ထ၊ ၁။ ၆၆။,"printed list of corrections (page 828, column ပ, line 16)",Claude
+893,R1,8,book,ဖာသိ,ဟသိ,"printed list of corrections (page 856, column ဒု, line 7)",Claude
+893,R2,5,misread,နိမဏ္ဏ,နိၑဏ္ဏ,"The first Ma has a dot inside, so it is Sanskrit ssa. The same on the next line 893:R2:6: subscript of ဘိက္မု is also ssa (ဘိက္ၑု). The bracket before this Sanskrit is not printed.",Claude
+893,R2,6,misread,ဘိက္မု,ဘိက္ၑု,the letter below က has a dot inside: Sanskrit ssa,Claude
+896,R2,4,book,နိသီဒတိ,နိသီဒသိ,"printed list of corrections (page 859, column ဒု, line 14)",Claude
+904,R3,3,book,နိသီဒါပေတိ⟨၂⟩,နိသီဒါပေသိ⟨၂⟩,"printed list of corrections (page 867, column ဒု, line 18)",Claude
+911,L3,4,misread,အနု▢ူတန္တိ,အနုဘူတန္တိ,broken letter; the source has anubhūtanti,Claude
+913,R3,10,misread,၄▢,၄၈,broken digit; the word stands on page 48 of the source,Claude
+914,R1,1,misread,သင်္ဂ,သရ်္ဂ,The sign over ga is reph (same shape as kinzi); nisarga.,Claude
+919,R1,2,misread,ဇ်န,ရ်္ဇန,Reph on ja.,Claude
+924,L2,5,misread,၂▢၁,၂၂၁,"only the stem of the digit is printed, as in other broken ၂",Claude
+927,R2,5,misread,+ ▢။,+ ဏ။,"broken letter, foot and side of ဏ are seen",Claude
+928,L2,7,misread,၃၄▢,၃၄၀,broken digit; the quotation stands on page 340 of the source,Claude
+943,L2,2,book,(န၊ ဆ၊ ဧ),(န၊ ဆ၊ ဗ),"printed list of corrections (page 906, column ပ, line 12)",Claude
+950,L3,1,misread,ကွာ,တွာ,"The scan has Ta with wa-hswe, the same as in the headword.",Claude
+956,L1,7,misread,နိဂြိ,နိၐြိ,The Ga has the inner mark of Sanskrit sha. ဓမ is printed so (no ရ္; next line starts - သံ).,Claude
+958,L2,1,misread,နိဂိ,နိၐိ,The Ga has a clear dot inside (sha). The last letter လ္ဖ is as printed; လ္ပ is meant.,Claude
+959,R3,8,misread,သမ္ပာဒန▢ဿုက္က,သမ္ပာဒနဥဿုက္က,broken letter; the source has sampādanaussukka,Claude
+973,R1,1,misread,အမူ,အမှု,"Heavy ink, but the shape under Ma flares on both sides like ha-hto with u (as in မှု at 1010:R3:8), not like the two strokes of long u.",Claude
+992,R3,10,misread,▢။ ▢၃၉,၂။ ၂၃၉,"only the stems of the digits are printed; the quotation stands in volume 2, page 239",Claude
+1000,L2,6,misread,▢။ ၁၄၃,၂။ ၁၄၃,"only the stem of the digit is printed; the quotation stands in volume 2, page 143",Claude
+1006,L1,5,misread,▢င်္ဂဟ,သင်္ဂဟ,the first letter is not printed; name of the book,Claude
+1016,L1,4,book,ပရိယာပန,ပရိယာပန္န,"printed list of corrections (page 979, column ပ, line 4)",Claude
+1023,L1,2,misread,ဟ်တ,ရ်္ဟတ,Reph on ha.,Claude
+1040,L1,1,book,ဒူတော,နုံတော,"printed list of corrections (page 1003, column ပ, line 1)",Claude
+1040,R3,3,misread,၁၁▢,၁၁၈,broken digit; the same reference stands under နု,Claude
+1048,R3,1,book,(- ၃၀။),(- ၃၀၄။),"printed list of corrections (page 1011, column ဒု, line 20)",Claude
+1086,R2,2,misread,ဝ်တ,ရ်္ဝတ,Reph on va (meruparvata).,Claude
+1107,R2,3,misread,ထ်,ရ်္ထ,Reph on tha (snanatirtha).,Claude

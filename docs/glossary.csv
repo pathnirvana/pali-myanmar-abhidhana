@@ -728,3 +728,88 @@ burmese,english,kind,note,entries_in_07,entries_in_08,entries_in_09
 ခရိုး,hedge,thing,fence of thorns or brushwood,0,0,0
 တကူ,felloe,thing,"part of a wheel, nemi",7,1,3
 မုရိုးစည်,small double-headed drum,thing,mutiṅga,0,0,2
+မရှိသော၊ ကင်းသော,without / free from,phrase,"မရှိ - ကင်း - သော = ""without / free from …""",0,0,0
+အမြဲမပြတ်,"constantly, without a break",phrase,"အမြဲ, အမြဲတမ်း ""always""; ထာဝစဉ် ""permanently""",9,0,0
+မြဲသော,permanent,doctrine,"for nicca; also ""fixed"" for niyata, niyāma: decide from the headword",5,6,30
+မြဲသည်၏အဖြစ်,permanence,doctrine,"for niyata ""fixedness""",1,1,12
+အခါခပ်သိမ်း,at all times,phrase,,2,3,2
+သိုမှီး,store away,other,"သိမ်းဆည်း ""put away / keep""",6,2,3
+စုဆောင်း,gather up,other,,2,1,0
+မြှုပ်နှံ,bury,other,,2,0,0
+ဥစ္စာအိုး,pot of treasure,thing,"ရွှေအိုး ""pot of gold""",0,0,0
+ဆုတ်နစ်,decline,other,,5,4,20
+ဝဋ်ဆင်းရဲ,suffering of the round,doctrine,vaṭṭadukkha,7,10,11
+ထုတ်ဆောင်,bring out,other,"ဆောင်ယူ ""carry / fetch""; ဆောင်နှင်း ""lead""",7,7,4
+အပ်နှင်း,hand over,other,for niyyāteti,0,1,1
+ဖယ်ရှား,remove,other,,0,1,3
+အကြွင်းမဲ့,without remainder,phrase,"အကြွင်းအကျန်မရှိသော ""leaving no remainder""",3,16,10
+ညိုသော,blue,other,"for nīla: blue, also dark blue or green; စိမ်းညိုသော ""blue-green""",5,4,3
+ယုတ်နိမ့်,low,other,"နိမ့်သော ""low""; ယုတ်ညံ့ ""inferior""; အောက်ကျ ""base"": for nīca, nihīna",1,3,4
+အမှတ်အသား,"mark, sign",other,"for nimitta ""sign""",6,11,9
+နိမိတ်,sign (nimitta),doctrine,"အာရုံနိမိတ် ""sign as object""; ပဋိဘာဂနိမိတ် paṭibhāganimitta",7,15,26
+ကန့်ကွက်,object to,other,"တားမြစ် ""forbid / prevent""; ပိတ်ပင် ""bar""; တားဆီး ""hold back""",1,0,6
+ကန့်သတ်,limit,other,"ပိုင်းခြား ""delimit""; သတ်မှတ် ""fix""",2,0,1
+ငြီးငွေ့,be disenchanted,doctrine,"for nibbindati, nibbidā ""disenchantment""; မမွေ့လျော် ""take no delight""",3,4,2
+ပြီးစီး,be completed,other,"ပြီးဆုံး ""be finished"": for niṭṭhā, nipphatti",13,6,5
+ထွက်မြောက်,escape,doctrine,"for nissaraṇa ""escape""; for niyyāna ""way out / leading out""; for nekkhamma ""renunciation""",13,4,8
+ထွက်မြောက်ကြောင်း,that by which one escapes,doctrine,"for niyyānika ""that leads out""",4,0,2
+လွတ်မြောက်ရာ,place of release,doctrine,,1,1,0
+ချုပ်ငြိမ်း,cease,doctrine,"ချုပ်ငြိမ်းခြင်း ""cessation"" (nirodha); ချုပ်ငြိမ်းရာ ""where … ceases""",11,10,8
+ငြိမ်းအေး,"be cooled, at peace",doctrine,"ငြိမ်းအေးခြင်း ""extinguishing / peace"" (nibbāna, nibbuti); ငြိမ်းအေးရာ ""where … is at peace""; of a fire ""go out""",20,4,14
+နိရောဓသမာပတ်,attainment of cessation (nirodhasamāpatti),doctrine,,4,2,2
+နိရောဓသစ္စာ,truth of cessation (nirodhasacca),doctrine,,3,1,1
+ဂေါတြဘူ,change-of-lineage (gotrabhū),doctrine,,1,2,0
+ဝေါဒါန်,cleansing (vodāna),doctrine,,0,1,0
+အသင်္ခတ,unconditioned (asaṅkhata),doctrine,"သင်္ခတ ""conditioned""",0,0,1
+အထွတ်အထိပ်,summit,other,,0,2,0
+အာရမ္မဏာဓိပတိပစ္စယသတ္တိ,force of the object-predominance condition (ārammaṇādhipatipaccaya),doctrine,,0,0,0
+အာရမ္မဏူပနိဿယပစ္စယသတ္တိ,force of the object-decisive-support condition (ārammaṇūpanissayapaccaya),doctrine,,0,0,0
+အာရမ္မဏပစ္စယသတ္တိ,force of the object condition (ārammaṇapaccaya),doctrine,,0,0,0
+ကျေးဇူးပြု,be a condition (for),doctrine,"in the paṭṭhāna; elsewhere ""help""",3,5,10
+တို့တွင်,among,phrase,"X-တရား, Y-တရား ၂-မျိုးတို့တွင် Y-တရား၌ ပါဝင်၏ = ""of the two, X-states and Y-states, it is included in Y-states""",34,35,35
+ပါဝင်၏,is included in,phrase,,0,0,5
+နေက္ခမ္မ,renunciation (nekkhamma),doctrine,,5,0,5
+နိသျည်း,"support (nissaya, a vinaya term: living in dependence on a teacher)",vinaya,"also printed နိဿယည်း; for the four nissayas ""resource""; နိဿယ as a kind of book: word-by-word translation",0,0,1
+နိဿယည်း,support (nissaya),vinaya,see နိသျည်း,1,0,0
+နိဂုံး,conclusion,other,"နိဂုံးအုပ် ""conclude""; နိဂုံး of a village: market town (nigama)",10,4,14
+နိဂုံးအုပ်,conclude,other,,0,0,0
+နိဒါန်း,introduction (nidāna),other,"as a doctrinal word ""source, cause""",1,1,8
+ပင့်ဖိတ်,invite,other,for nimanteti,2,2,2
+ဖန်ဆင်း,create,other,"for nimmināti ""create (by psychic power)""; နိမ္မိတ- ""created""",7,1,6
+ရေချိုး,bathe,other,"ဆေးကြော ""wash""",6,3,9
+ဝတ်ရုံ,wear (as a lower and upper robe),vinaya,"ဝတ် ""wear below"" (nivāseti), ရုံ ""wear above"" (pārupati)",23,6,2
+ထဘီ,lower garment (woman’s),thing,,0,0,1
+အိပ်ပျော်,fall asleep,other,"အိပ် ""sleep""; ငိုက်မျဉ်း ""nod with sleep, doze""",0,1,2
+လျောင်း,lie down,other,,4,11,16
+ပုန်းအောင်း,hide,other,"ပုန်းကွယ် ""be hidden""; ငုပ်လျှိုး ""crouch out of sight""",4,1,3
+တုပ်ဝပ်,crouch,other,,0,0,0
+လျှို့ဝှက်,secret,other,"for niguhati ""conceal""",2,1,1
+နှင်ထုတ်,drive out,other,"for nikkaḍḍhati ""drag out / throw out""",4,3,1
+ထုတ်ပယ်,expel,other,,1,0,0
+နှိပ်နင်း,suppress,other,"for niggaṇhāti also ""rebuke""",1,0,2
+နစ်မြုပ်,sink,other,,4,0,2
+ထုတ်ဆို,draw out and state,grammar,"for niddhāreti; ထုတ်ဆိုအပ်သော ""drawn out""",0,0,1
+ဝိဂြိုဟ်,analysis (viggaha),grammar,,2,0,1
+ပရိယာယ်မဟုတ်,not figurative (nippariyāya),doctrine,"မုချ ""literally""",0,0,0
+မြွက်ဆို,utter,other,,0,0,3
+အကြောမငါးခု,the five main sinews,thing,"အကြော ""sinew"" (nhāru)",0,0,0
+အကွပ်,binding along the edge,thing,,5,1,1
+တံတွေး,spittle,thing,,3,1,4
+ငရဲ,hell,doctrine,"နိရယ; ငရဲသား ""being in hell""; ငရဲထိန်း ""warden of hell""",16,7,30
+အကြွင်း,remainder,other,,11,18,11
+သံသရာဝဋ်,round of saṃsāra,doctrine,,2,4,3
+တစ်လံမျှလောက်သော ခန္ဓာကိုယ်,fathom-long body,doctrine,,0,0,0
+ဥပါဒ်,arising (uppāda),doctrine,"ဥပါဒ်ခဏ ""moment of arising""; ဘင်ခဏ ""moment of dissolution""",3,8,7
+ပုဒ်ပြည့်ရုံမျှ,only fills up the line (padapūraṇa),grammar,,2,0,3
+အနက်မရှိ,without meaning,grammar,,91,9,2
+သဥပါဒိသေသ,with remainder (saupādisesa),doctrine,"သဥပါဒိသေသနိဗ္ဗာန် = Nibbāna element with remainder; not ""residue""",0,0,1
+အနုပါဒိသေသ,without remainder (anupādisesa),doctrine,"အနုပါဒိသေသနိဗ္ဗာန် = Nibbāna element without remainder; not ""residue""",0,0,1
+အမြိုက်,the Deathless,doctrine,for Nibbāna (amata),0,0,2
+အာမိသ,"material thing, bait (āmisa)",doctrine,the word āmisa is kept beside the English; the explanation of the entry decides,3,0,1
+ဥပက္ကိလေသ,corruption (upakkilesa),doctrine,,2,0,0
+ဆတ္တာသည်,barber,other,နှာပိတ,2,1,0
+ကသယ်မှုန့်,cleansing powder,other,for bathing,5,0,0
+နိသဇ်ဓုတင်,the sitter’s ascetic practice,doctrine,nesajjikaṅga,0,0,0
+ကျိတ်စပါး,wild rice (nīvāra),thing,also ကျိတ်ဆန်,0,0,0
+ဇရပ်,rest house,other,,3,4,0
+သီဟိုဠ်,Sīhaḷa,other,the language and the island,7,8,71

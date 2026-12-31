@@ -13,3 +13,4 @@
 - Volumes 8, 9 and 10: English translation of all entries, AI draft, not reviewed by a person. Places where the meaning is not certain carry `[?]` and a note.
 - Volume 7: a few entries and English wordings changed to match the later volumes. The ids of the entries did not change.
 - `docs/glossary.csv`: terms of volumes 8 to 10 added.
+- Volume 12: dictionary entries (6,866), corrections, notes and doubts, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
