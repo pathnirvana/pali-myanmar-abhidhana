@@ -1,453 +1,730 @@
-burmese,english,kind,note,entries_in_07
-က-အနက်မရှိ,{pi:က} has no meaning of its own,grammar,said of a suffix; the same with other suffixes (ဣက-အနက် မရှိ),79
-နောက်ပုဒ်ချေ,the last member is dropped,grammar,also printed နောက်ပုဒ်ကျေ,13
-နောက်ပုဒ်ကျေ,the last member is dropped,grammar,spelling of နောက်ပုဒ်ချေ,5
--ပြု,changed to,grammar,တ္ထ-ကို ဋ္ဌ-ပြု = {pi:တ္ထ} changed to {pi:ဋ္ဌ},591
-ချေ,dropped,grammar,ဒ္ဒ-ကို ချေ = {pi:ဒ္ဒ} dropped,126
--လာ,inserted,grammar,ဣ-လာ = {pi:ဣ} inserted,387
-အာဂုံ,insertion,grammar,ဣ-အာဂုံ = insertion of {pi:ဣ},37
-ဒွေဘော်,"doubling, doubled",grammar,,9
-ဒွေဘော်ပြု,doubled,grammar,,7
-နိဂ္ဂဟိတ်,niggahīta,grammar,,4
-ရဿ,short (vowel),grammar,,11
-ဒီဃ,long (vowel),grammar,,19
-ရဿပြု,shortened,grammar,,2
-ဒီဃပြု,lengthened,grammar,,6
-ဓာတ်,root,grammar,in grammar only; in doctrine: element,65
-ပစ္စည်း,suffix,grammar,"in grammar only; in Vinaya: requisite, property; as a doctrinal term (ပစ္စယ): condition",74
-ဝိဘတ်,case ending / verb ending,grammar,choose by context,8
-ဥပသာရ,prefix,grammar,,0
-နိပါတ်,particle,grammar,in grammar only; in citations of texts: Nipāta,64
-သဒ္ဒါ,word,grammar,"စ-သဒ္ဒါ = the word {pi:စ}; သဒ္ဒါကျမ်း = grammar, grammatical work",76
-ပုဒ်,word,grammar,,492
-ဝါကျ,sentence,grammar,"set against a compound (သမာသ်): separate words, not a compound",15
-အနက်,meaning,grammar,,171
-သမာသ်,compound,grammar,,4
-တဒ္ဓိတ်,secondary derivative (taddhita),grammar,,1
-ကိတ်,primary derivative (kita),grammar,,1
-အာချာတ်,finite verb,grammar,,2
-လိင်,gender,grammar,,11
-ထီ-၌,in the feminine,grammar,"gives the feminine form: ""feminine {pi:စာရုပုဗ္ဗင်္ဂီ}""",81
-ထီ၌,in the feminine,grammar,,81
-ဘာဝပ္ပဓာန,used as an abstract noun (bhāvappadhāna),grammar,,12
-ရုဠှီ,conventional word (ruḷhī),grammar,,1
-ပရိယာယ်,synonym,grammar,in doctrine: figurative or indirect teaching (pariyāya),6
-သံ,Sanskrit,grammar,only as the sign -သံ,139
-ဧကဝုစ်,singular,grammar,,1
-ဗဟုဝုစ်,plural,grammar,,3
-အဓိစ္စသမုပ္ပန္နနာမ်,name without derivation (adhiccasamuppannanāma),grammar,,4
-သမုစ္စယတ္ထ,sense of adding together (samuccayattha),grammar,,1
-သမ္ပိဏ္ဍနတ္ထ,sense of including (sampiṇḍanattha),grammar,,1
-မူကွဲ,variant reading,phrase,,78
-ဟု ရှိသည်,the reading is,phrase,…-၌ X-ဟု ရှိသည် = … has {pi:X},17
-ရှိသင့်,should be,phrase,X-ဟုသာ ရှိသင့်သည် = it should be {pi:X},20
-သင့်ရာ၏,is probably right / would be fitting,phrase,"a careful opinion of the compilers: keep the ""probably / would""",20
-သော၊သူ,…; one who …,phrase,"""…သော၊သူ"" gives an adjective and the person: ""having a mind; one who has a mind""",567
-မည်သော,named,phrase,,174
-အမည်ရှိသော,named,phrase,,12
-ဟူသော,"called / that is, / consisting of",phrase,choose by context; joins a thing and its name or its members,464
-အစရှိသော,beginning with; … and so on,phrase,X အစရှိသော Y = Y beginning with X,94
-စသော,such as; … and so on,phrase,,96
-စသည်,and so on,phrase,,121
-အဖြစ်,state of being,phrase,…သည်၏ အဖြစ် = the state of being …,380
-ခြင်း,-ing; the act of,phrase,verbal noun,1921
-ခြင်းငှါ,"to …, in order to …",phrase,infinitive,79
-၍,having …,phrase,"absolutive of a headword in -tvā: ""having given up""",410
-ရာ၏,"would, should, may",phrase,optative,84
-ကုန်၏,(they) …,phrase,"plural: ""(they) give up""",51
-စေ၏,causes to …,phrase,"causative, unless English has a plain word: ""moves (something)""",36
-အပ်သော,…ed; to be …ed,phrase,"look at the verb in the Pāḷi example: -ta, -na or a finite passive verb = ""obtained""; only -tabba, -anīya, -ya = ""to be obtained""",679
-တတ်သော,"that …s, tending to …, able to …",phrase,agent or habit; plain relative clause is usually best,356
-ထိုက်သော,"fit to be, worthy of",phrase,,68
-လဘို့ရှိသော,"about to …, that will …",phrase,,7
-ကင်းသော,free from,phrase,,39
-ပြည့်စုံသော,endowed with,phrase,,103
-နှင့် ပြည့်စုံသော,endowed with,phrase,,97
-ယှဉ်သော,associated with,phrase,sampayutta,99
-စပ်သော,connected with,phrase,,38
-မှီသော,"dependent on, based on",phrase,nissita,57
-အပြားရှိသော,of … kinds,phrase,၄-ပါး အပြားရှိသော = of four kinds,71
-ခုမြောက်,-th,phrase,၄-ခုမြောက် = fourth,115
-၏ ပြည့်ကြောင်း,that completes (a number),phrase,"၆-ခုတို့၏ ပြည့်ကြောင်း = that completes six, i.e. sixth",23
-အစု,collection,phrase,,77
-အပေါင်း,"group, collection",phrase,,123
-အဖို့,"part, portion",phrase,,56
-အခြင်းအရာ,"mode, manner (ākāra)",phrase,,44
-အကြောင်း,"cause, reason",phrase,"နှင့်စပ်သောအကြောင်း may be ""matter""",254
-အကျိုး,"result, benefit, purpose",phrase,attha: purpose/benefit; phala: result,171
-အနက်သဘော,"sense, meaning (aṭṭha)",phrase,…ဟူသော အနက်သဘော = in the sense of …,31
-တနည်း,or else; another explanation:,phrase,,23
-အကျယ်,in detail,phrase,အကျယ်ကို X-၌ ကြည့် = for details see X,38
-အဓိပ္ပါယ်,"meaning, intention",phrase,,5
-ဆိုလိုသည်,that is to say; what is meant is,phrase,,1
-ခေါ်သည်,is called,phrase,,28
-သရုပ်,the members themselves; list,phrase,၄-ပါးသရုပ် = what the four are,10
-အထူး,special; particular,phrase,သုတ်အထူး = a particular sutta,66
-ကာလပတ်လုံး,"for the period of, throughout",phrase,,53
-မြတ်စွာဘုရား,the Blessed One,person,bhagavā,38
-ဘုရားရှင်,the Buddha,person,,63
-ဘုရားလောင်း,the Bodhisatta,person,"""a Bodhisatta"" when general",14
-ပစ္စေကဗုဒ္ဓါ,paccekabuddha,person,,6
-ရဟန္တာ,arahant,person,,30
-အရိယာ,noble one (ariya),person,,9
-ပုထုဇဉ်,worldling (puthujjana),person,,4
-ရဟန်း,bhikkhu,person,,101
-ရဟန်းမ,bhikkhunī,person,,23
-သာမဏေ,sāmaṇera,person,,14
-သိက္ခမာန်,sikkhamānā,person,,1
-ပရိဗိုဇ်,wanderer (paribbājaka),person,,11
-ဥပါသကာ,lay follower (upāsaka),person,,12
-ဥပဇ္ဈာယ်,preceptor (upajjhāya),person,,7
-ထေရ်,elder (thera),person,X-ထေရ် = the elder X,95
-ထေရီ,elder nun (therī),person,,9
-ပုဏ္ဏား,brahmin,person,,38
-သူဌေး,wealthy merchant (seṭṭhi),person,,16
-သူကြွယ်,householder (gahapati),person,,21
-စကြဝတေးမင်း,wheel-turning monarch (cakkavatti),person,,70
-မိဖုရား,queen,person,,11
-နတ်,deva,person,,122
-နတ်သား,devaputta,person,,31
-နတ်သမီး,goddess (devadhītā),person,,2
-သိကြားမင်း,Sakka,person,,9
-ဒွန်းစဏ္ဍား,caṇḍāla (outcaste),person,,53
-ဘီလူး,yakkha,person,ဘီလူးရက္ခိုသ် = rakkhasa,8
-သတ္တဝါ,being,person,"""animal"" only where animals are meant",49
-တိတ္ထိ,sectarian (titthiya),person,,6
-စိတ်,"mind, consciousness",doctrine,citta as one of the ultimate realities: consciousness; elsewhere: mind,961
-စေတသိက်,mental factor (cetasika),doctrine,,51
-စေတနာ,volition (cetanā),doctrine,,84
-ဝိညာဉ်,consciousness (viññāṇa),doctrine,,97
-စက္ခုဝိညာဉ်,eye-consciousness,doctrine,the same with the other senses,74
-မံသစက္ခု,fleshly eye,doctrine,,3
-သသမ္ဘာရစက္ခု,eye with its accessories,doctrine,,1
-ပသာဒစက္ခု,sensitivity-eye,doctrine,,1
-ဉာဏစက္ခု,eye of knowledge,doctrine,,2
-ဒိဗ္ဗစက္ခု,divine eye,doctrine,,11
-ပညာစက္ခု,eye of wisdom,doctrine,,4
-ဓမ္မစက္ခု,eye of the Dhamma,doctrine,,3
-ဗုဒ္ဓစက္ခု,Buddha-eye,doctrine,,3
-သမန္တစက္ခု,all-seeing eye,doctrine,,5
-စက္ခုဝတ္ထု,the eye as physical basis,doctrine,,3
-ကလာပ်,material group (kalāpa),doctrine,,13
-ဆဋ္ဌမူ,the Sixth Council edition,books,,18
-စက္ခုပသာဒ,eye-sensitivity (cakkhupasāda),doctrine,,95
-မျက်စိအကြည်,eye-sensitivity,doctrine,Burmese word for cakkhupasāda,10
-စက္ခုန္ဒြေ,eye-faculty,doctrine,,32
-စက္ခာယတန,eye-base,doctrine,,28
-စက္ခုဓာတ်,eye-element,doctrine,,6
-စက္ခုဒွါရ,eye-door,doctrine,,29
-စက္ခုသမ္ဖဿ,eye-contact,doctrine,,19
-ဣန္ဒြေ,faculty,doctrine,,21
-အာယတန,sense base (āyatana),doctrine,,15
-အဇ္ဈတ္တိကာယတန,internal sense base,doctrine,,7
-ဒွါရ,door,doctrine,,64
-အာရုံ,object (ārammaṇa),doctrine,,93
-ရူပါရုံ,visible object,doctrine,,36
-ရုပ်,"matter, materiality (rūpa)",doctrine,,107
-နာမ်,mentality (nāma),doctrine,in grammar: noun,24
-ပရမတ်,ultimate reality (paramattha),doctrine,,0
-တရား,dhamma; teaching; state,doctrine,"""states"" for mental and material dhammas; ""the Dhamma"" for the teaching",337
-သဘောတရား,"state, reality",doctrine,,14
-သဘော,nature,doctrine,,120
-ခန္ဓာ,aggregate,doctrine,ခန္ဓာကိုယ် = body,51
-မဟာဘုတ်,great element,doctrine,,21
-ဝေဒနာ,feeling,doctrine,"""pain"" where illness is meant",32
-သညာ,perception,doctrine,,44
-သင်္ခါရ,formation (saṅkhāra),doctrine,,37
-ဖဿ,contact,doctrine,,46
-တဏှာ,craving,doctrine,,51
-လောဘ,greed,doctrine,,20
-ဒေါသ,"hatred, anger",doctrine,,47
-မောဟ,delusion,doctrine,,23
-ရာဂ,lust,doctrine,,67
-ဒိဋ္ဌိ,view (diṭṭhi),doctrine,"""wrong view"" where that is meant",27
-မိစ္ဆာဒိဋ္ဌိ,wrong view,doctrine,,3
-မာန,conceit,doctrine,,54
-အဝိဇ္ဇာ,ignorance,doctrine,,11
-ကိလေသာ,defilement,doctrine,,53
-နီဝရဏ,hindrance,doctrine,,10
-ဥဒ္ဓစ္စ,restlessness,doctrine,,8
-ဝိစိကိစ္ဆာ,doubt,doctrine,,7
-အာသဝ,taint (āsava),doctrine,,11
-ဆန္ဒ,"desire, wish (chanda)",doctrine,in Vinaya: consent (chanda); ဆန္ဒာဂတိ = bias from desire,148
-ဆန္ဒရာဂ,desire and lust,doctrine,,41
-ဝီရိယ,energy,doctrine,,33
-သဒ္ဓါ,faith,doctrine,,16
-သတိ,mindfulness,doctrine,,45
-သမာဓိ,concentration,doctrine,,63
-ပညာ,wisdom,doctrine,"""learning, skill"" in worldly use",80
-သီလ,virtue,doctrine,,58
-ဒါန,giving,doctrine,,116
-ဥပေက္ခာ,equanimity,doctrine,as a feeling: neutral feeling (upekkhā),18
-သောမနဿ,joy,doctrine,,5
-ဒေါမနဿ,displeasure,doctrine,,3
-မေတ္တာ,loving-kindness,doctrine,,12
-ကရုဏာ,compassion,doctrine,,7
-ဧကဂ္ဂတာ,one-pointedness,doctrine,,7
-ဈာန်,jhāna,doctrine,,89
-စတုတ္ထဈာန်,fourth jhāna,doctrine,,58
-သမာပတ်,attainment (samāpatti),doctrine,,19
-အဘိညာဉ်,direct knowledge (abhiññā),doctrine,,35
-ဉာဏ်,knowledge,doctrine,,107
-ဝိဇ္ဇာ,true knowledge (vijjā),doctrine,,14
-စရဏ,conduct (caraṇa),doctrine,,21
-မဂ်,path,doctrine,,93
-ဖိုလ်,fruition,doctrine,,38
-မဂ်ဉာဏ်,path knowledge,doctrine,,16
-အရဟတ္တမဂ်,path of arahantship,doctrine,,13
-နိဗ္ဗာန်,Nibbāna,doctrine,,46
-စေတောဝိမုတ္တိ,liberation of mind,doctrine,,7
-သမထ,serenity (samatha),doctrine,in Vinaya: settlement of issues,19
-ဝိပဿနာ,insight (vipassanā),doctrine,,28
-ကမ္မဋ္ဌာန်း,meditation subject,doctrine,,25
-သတိပဋ္ဌာန်,foundation of mindfulness,doctrine,,12
-သမ္မပ္ပဓာန်,right striving,doctrine,,9
-ဣဒ္ဓိပါဒ်,basis of spiritual power,doctrine,,9
-တန်ခိုး,spiritual power,doctrine,"""might"" for kings and natural things",26
-သစ္စာ,truth,doctrine,,123
-အရိယသစ္စာ,noble truth,doctrine,,2
-ပဋိစ္စသမုပ္ပါဒ်,dependent origination,doctrine,,3
-ကံ,kamma,doctrine,in Vinaya: act of the Saṅgha (kamma); in grammar: object,70
-ကုသိုလ်,wholesome (kusala),doctrine,,48
-အကုသိုလ်,unwholesome (akusala),doctrine,,15
-အဗျာကတ,indeterminate,doctrine,,1
-ဝိပါက်,result (vipāka),doctrine,,9
-ကိရိယာ,functional (kiriya),doctrine,,8
-လောကီ,mundane,doctrine,,16
-လောကုတ္တရာ,supramundane,doctrine,,13
-ကာမာဝစရ,sense-sphere,doctrine,,21
-ရူပါဝစရ,fine-material sphere,doctrine,,8
-အရူပါဝစရ,immaterial sphere,doctrine,,3
-ဘုံ,plane,doctrine,,80
-ဘဝ,existence,doctrine,,43
-ပဋိသန္ဓေ,rebirth-linking (paṭisandhi),doctrine,,39
-စုတေ,pass away,doctrine,,62
-စုတိ,passing away (cuti),doctrine,စုတိစိတ် = death consciousness,46
-ဝိညတ်,intimation (viññatti),doctrine,,11
-သန္တတိ,continuity,doctrine,,11
-သမုဋ္ဌာန်,origination,doctrine,စိတ္တသမုဋ္ဌာန် = mind-originated,6
-ဥတု,temperature (utu); season,doctrine,,12
-အာဟာရ,nutriment,doctrine,,19
-ဣရိယာပုထ်,posture,doctrine,,22
-ဂတိ,destination (gati),doctrine,,23
-အပါယ်,realm of misery (apāya),doctrine,,10
-စကြဝဠာ,world-system (cakkavāḷa),doctrine,,53
-စကြဝဠာတိုက်,a (whole) world-system,doctrine,"the same as စကြဝဠာ; တိုက် is not ""region"" here",6
-စကြဝဠာတောင်,the mountain ring of the world-system,doctrine,,30
-ကမ္ဘာ,aeon; world,doctrine,,19
-အဓိဋ္ဌာန်,"determination, resolution",doctrine,,31
-ပါရမီ,perfection (pāramī),doctrine,,4
-ဒေသနာ,"teaching, exposition",doctrine,,24
-အတ္တဘော,"individual existence, body (attabhāva)",doctrine,,10
-ပွါးများ,develop,doctrine,bhāveti,23
-ဝိနည်း,Vinaya,vinaya,,15
-သိက္ခာပုဒ်,training rule,vinaya,,37
-အာပတ်,offence (āpatti),vinaya,,20
-ပါရာဇိက,pārājika,vinaya,offence names stay in Pāḷi,4
-သံဃာဒိသိသ်,saṅghādisesa,vinaya,,2
-ထုလ္လစ္စည်း,thullaccaya,vinaya,,0
-ပါစိတ်,pācittiya,vinaya,,5
-နိဿဂ္ဂိ,nissaggiya,vinaya,,2
-ဒုက္ကဋ်,dukkaṭa,vinaya,,3
-သံဃာ,Saṅgha,vinaya,,30
-ဂိုဏ်း,group (gaṇa),vinaya,of Buddhist schools and sects: school,10
-သိမ်,boundary (sīmā),vinaya,,70
-ပဉ္စင်း,fully ordained bhikkhu,vinaya,ပဉ္စင်းခံ = higher ordination,7
-ရှင်ပြု,going forth,vinaya,,1
-သင်္ကန်း,robe,vinaya,,213
-စီဝရ,robe (cīvara),vinaya,,36
-ဒုကုဋ်,double-layered outer robe (saṅghāṭi),vinaya,,2
-ကထိန်,kathina,vinaya,,4
-သပိတ်,alms bowl,vinaya,,16
-ဥပုသ်,uposatha,vinaya,,12
-ပဝါရဏာ,pavāraṇā,vinaya,,6
-ပညတ်,lay down (a rule),vinaya,in doctrine: concept (paññatti),35
-အပ်သော သင်္ကန်း,allowable robe,vinaya,အပ်/မအပ် = allowable / not allowable,10
-စောဒနာ,"accusation, reproof (codanā)",vinaya,,88
-ဝတ်,duty,vinaya,,148
-စေတီ,shrine (cetiya),vinaya,"""stupa"" only where the text means the built form",66
-ကျောင်း,monastery,vinaya,,78
-ဆွမ်း,almsfood,vinaya,,22
-ပါဠိ,Pāḷi (text),books,ပါဠိတော် = the canonical text,111
-အဋ္ဌကထာ,commentary,books,,20
-ဋီကာ,sub-commentary,books,,11
-သုတ်,Sutta,books,,132
-ဝဂ်,Vagga,books,with number: ၄-ဝဂ် = Vagga 4,97
-နိကာယ်,Nikāya,books,,16
-သံယုတ်,Saṃyutta,books,,23
-ပဏ္ဏာသက,Paṇṇāsaka,books,,20
-ဇာတ်,Jātaka,books,,63
-ဂါထာ,verse,books,,42
-ဘာဏဝါရ,recitation section (bhāṇavāra),books,,8
-နိဿယ,word-by-word Burmese translation (nissaya),books,,7
-နှာ,p.,books,page number,49
-အမေး,question,books,,12
-ပဉှာ,"question, problem (pañha)",books,,4
-ကျမ်း,"text, treatise",books,,38
-ယူဇနာ,yojana,measure,,44
-တောင်,cubit,measure,"with a number; without: mountain, or south",220
-လက်သစ်,fingerbreadth,measure,လက် ၄-သစ် = 4 fingerbreadths,2
-ကုဋေ,ten million (koṭi),measure,"၈-ကုဋေ = 80 million; keep ""8 koṭi"" as well: ""8 koṭis (80 million)""",26
-သိန်း,hundred thousand,measure,,28
-သောင်း,ten thousand,measure,,51
-ရှစ်သောင်းလေးထောင်,eighty-four thousand,measure,,18
-အသပြာ,kahāpaṇa,measure,,11
-စင်္ကြံ,walkway; walking up and down (caṅkama),thing,,61
-စကြာ,wheel; discus,thing,စကြာရတနာ = wheel treasure,35
-စကြာရတနာ,wheel treasure (cakkaratana),thing,,30
-စန္ဒကူး,sandalwood,thing,,63
-ပြာသာဒ်,"palace, mansion",thing,,16
-ဗိမာန်,celestial mansion (vimāna),thing,လဗိမာန် = mansion of the moon,22
-လှည့်လည်,"go about, wander",thing,,137
-ဆန်းကြယ်,"variegated, wonderful",thing,"citta/citra: of colour or work ""variegated, ornate""; of facts ""wonderful""",122
-ပန်းချီ,painting,thing,,22
-တန်ခူးလ,Tagu month (March–April),thing,,4
-ဒေသစာရီ,walking tour (desacārikā),thing,,15
-ကြွင်းသော,the remaining; other than,phrase,"X-မှ ကြွင်းသော Y = the Y other than X; not ""remaining apart from""",8
-အပ္ပနာ,absorption (appanā),doctrine,,4
-ကာမဂုဏ်,strand of sensual pleasure (kāmaguṇa),doctrine,,6
-မုဒိတာ,altruistic joy (muditā),doctrine,,3
-အနာဂါမိဖိုလ်,fruition of non-returning,doctrine,,5
-သံဝရ,restraint,doctrine,,9
-ကာယဂတာသတိ,mindfulness of the body,doctrine,,1
-အဓိပတိ,dominant factor (adhipati),doctrine,,2
-တဏှာဆန္ဒ,craving-desire (taṇhāchanda),doctrine,,15
-ဓမ္မဆန္ဒ,dhamma-desire (dhammachanda),doctrine,,0
-ကတ္တုကမျတာဆန္ဒ,desire to act (kattukamyatāchanda),doctrine,,5
-ရွေ့လျော,"slip away, shift",doctrine,"gloss of cuti, cavati, cuta",43
-ဘဏ္ဍာစားထိုက်,liable to make good the loss (bhaṇḍadeyya),vinaya,,1
-အာဏာစက်,wheel of authority (āṇācakka),thing,,3
-စက်လက္ခဏာ,wheel mark,thing,on the soles of the Buddha's feet,16
-စက်ဘီး,round wheel,thing,"today ""bicycle""; not meant here",3
-သျ,nissaya,books,sign for a word-by-word Burmese translation; inside a citation it stays in {cite: },40
-မူလီသွတ်,put in as the one joined to the base (mūlī) [?],phrase,meaning not certain: mark unsure,1
-အကျည်,tier (of a shrine) [?],thing,meaning not certain: mark unsure,8
-သမန်းမြက်,saman grass,thing,the exact plant is not certain,4
-ဇော,impulsion (javana),doctrine,,72
-အာဝဇ္ဇန်း,adverting (āvajjana),doctrine,,3
-ဝီထိ,process (vīthi),doctrine,,9
-လျှပ်ပေါ်,frivolous,other,,18
-လော်လည်,flighty,other,,16
-သာသနာ,dispensation (sāsana),doctrine,,23
-စည်းစိမ်,prosperity,other,,22
-ကျက်သရေ,glory,other,,11
-ပတ္တမြား,ruby; for Pāḷi maṇi: gem,other,,13
-စက္ကဝက်,cakkavāka bird (ruddy goose),other,,12
-ဗိဿနိုးနတ်,the god Vishnu,names,also ဗိသဏိုးနတ်,0
-စင်ရော်,gull / tern,other,bird name,3
-ဒန့်ကျွဲ,"dangywe, a cassia plant",other,plant name,1
-မိုးထိမူ,the Mohti edition,books,,8
-အရတူ,coordinate (of words),grammar,"အရတူ ၂-ပုဒ် = two coordinate words, not two words for one thing",1
-ဉတ္တိဒုတိယကံ,act of the Saṅgha with a motion and one announcement (ñattidutiyakamma),vinaya,,1
-ဉတ္တိစတုတ္ထကံ,act of the Saṅgha with a motion and three announcements (ñatticatutthakamma),vinaya,,1
-ဉတ္တိ,motion (ñatti),vinaya,,1
-ဘဝင်,life-continuum (bhavaṅga),doctrine,,1
-မဟာသကရာဇ်,Great Era,other,the old era used for the life of the Buddha,1
-ပီတိ,delight (pīti),doctrine,,5
-စရိယာ,conduct (cariyā),doctrine,in the Cariyāpiṭaka: account of conduct,9
-သမ္ပဇဉ်,clear comprehension (sampajañña),doctrine,,7
-ပဋိသမ္ဘိဒါ,analytical knowledge (paṭisambhidā),doctrine,,10
-ဥပါဒါန်,clinging (upādāna),doctrine,,3
-ထောပတ်,ghee,other,,5
-ဟာရ,mode of exposition (hāra),doctrine,in the Netti,69
-ပဝတ္တိ,course of existence (pavatti),doctrine,,7
-ယှဉ်ဖက်တရား,associated states,doctrine,,1
-သဟဇာတ,conascent (sahajāta),doctrine,,3
-နာနာက္ခဏိက,asynchronous (nānākkhaṇika),doctrine,,1
-ပစ္စယုပ္ပန်,conditionally arisen state,doctrine,,1
-မဟဂ္ဂုတ်,exalted (mahaggata),doctrine,,3
-စလယ်,salay [a measure],other,grain measure,5
-ပြည်,pyi [a measure],other,"as a grain measure; otherwise: town, country",85
-တင်း,"tin [a measure], basket",other,as a grain measure,59
-ဂန္ထ,bond (gantha),doctrine,,5
-သမ္ပတ္တိစက်,wheel of success,doctrine,,7
-စတုက္ကနည်း,fourfold method,doctrine,,6
-စတုက္ကဈာန်,fourfold jhāna,doctrine,,4
-ပြုဖွယ်,duty / task,other,ပြုဖွယ်-ကိစ္စ = duties / tasks,22
-လိမ်းကျံ,smeared,other,လိမ်းကျံ-ခြယ်သ = smeared / decorated,35
-အသုရိန်,lord of the asuras,other,,4
-စန္ဒကူးနှစ်,sandalwood heartwood,other,,6
-ကုလားပဲ,chickpea,other,,3
-စားတော်ပဲ,garden pea,other,,3
-ပန်းကပ်,flower tray,other,,6
-ပန်းကလပ်,flower stand,other,,5
-ပန်းကြုတ်,flower casket,other,,5
-ဆိုးသွမ်း,vicious,other,,18
-ပုထိုး,pagoda,other,where it is set against စေတီ: cetiya and pagoda,1
-စရိုက်,temperament,doctrine,,26
-ကျက်စား,roam / range over,other,,88
-စွန့်ကြဲ,giving away,other,စွန့်ကြဲ-ပေးကမ်း-လှူဒါန်း = giving away / bestowing / donating,47
-ဝိတက်,thought (vitakka),doctrine,with ဝိစာရ as a jhāna factor: applied thought,10
-ကွမ်းစား,kunsa [a measure],other,,3
-ရွေး,ywe [a measure],other,the red seed used as a weight,2
-အာရုပ္ပ,immaterial state (āruppa),doctrine,,1
-တက္ကဒွန်း,ascetic,other,တက္ကဒွန်းရသေ့ = ascetic,1
-စကော,winnowing tray,other,,3
-စကာ,sieve,other,,155
-ပယ်,pe [a land measure],other,"as a measure; as a verb: reject, abandon",124
-တည်သီး,persimmon,other,,1
-တမတ်,a quarter (pāda),other,the coin,1
-ပံသုကူ,rag-robe (paṃsukūla),vinaya,,3
-သင်းပိုင်,lower robe (antaravāsaka),vinaya,,2
-ဧကစီ,single-layered upper robe (uttarāsaṅga),vinaya,,2
-ဧတဒဂ်,foremost (etadagga),doctrine,,4
-ပဒေသာပင်,wishing tree,other,,3
-ဝသီဘော်,mastery,doctrine,,11
-ဝိတက်ဝိစာရ,"applied thought and sustained thought (vitakka, vicāra)",doctrine,,1
-မဟာပဒေသ,great authorities (mahāpadesa),doctrine,,3
-ယောဂ,yoke (yoga),doctrine,the four yokes,26
-စတုမဓု,the four sweets,other,,0
-လံ,fathom,other,a measure of length,19
-အပွေး,outer bark,other,,4
-အကာ,sapwood,other,of a tree; otherwise covering,11
-အနှစ်,heartwood,other,of a tree; otherwise essence,11
-ဩဃ,flood (ogha),doctrine,,9
-ဝိပလ္လာသ,distortion (vipallāsa),doctrine,,7
-ဝေသာရဇ္ဇဉာဏ်,knowledge of self-confidence (vesārajjañāṇa),doctrine,,7
-အဘိသမယ,breakthrough (abhisamaya),doctrine,,1
-ဥပဓိ,substrate of existence (upadhi),doctrine,,3
-အသင်္ချေ,incalculable (asaṅkhyeyya),doctrine,,3
-ထိုးထွင်း၍သိ,know by penetration,doctrine,,24
-ဖောက်ပြန်,"be altered, change",other,,30
-စူဠန္တရဒုက်,short intermediate dyads,doctrine,,1
-ရသေ့ရဟန်း,hermit or ascetic,other,,3
-စတုသန္တတိရုပ်,matter of fourfold continuity (catusantatirūpa),doctrine,,9
-စန္ဒကူးနံ့သာ,sandalwood perfume,other,,19
-စာရေးတံဆွမ်း,almsfood given by ticket,vinaya,,3
-အလံ,fathom,other,as a measure of length,11
-လောကဓာတ်,world (lokadhātu),doctrine,တသောင်းသောလောကဓာတ် = ten thousand worlds,7
-သားရေလွန်,leather thong,other,,5
-လသာဆောင်,moonlit terrace,other,လသာခန်း = moonlit room,4
-ဖွားဘက်တော်,one born on the same day as the Bodhisatta (sahajāta),other,,3
-ဗြဟ္မဒဏ်,brahmadaṇḍa,vinaya,,2
-ရူပရုပ်,concrete matter (rūparūpa),doctrine,,1
-ဧကသိသ်,ekasesa [keeping one word for several],grammar,also ဧကသိက်,4
-ဒုက်,dyad (duka),doctrine,,9
-ဖန်ရည်,astringent juice,other,,7
-စရည်း,sayi tree,other,Burmese tree name; note if no Pāḷi settles it,17
-ဖျော်ရည်,juice drink,vinaya,also အဖျော်,4
-တန်ဆောင်မုန်း,Tazaungmon,other,month name,4
-တဒါရုံ,registration (tadārammaṇa),doctrine,,1
-ပရိညာ,full understanding (pariññā),doctrine,,2
-စိတ္တဇ,mind-born (cittaja),doctrine,,27
-စိတ္တသင်္ခါရ,mental formation (cittasaṅkhāra),doctrine,,10
-စိတ်အစဉ်,continuity of consciousness,doctrine,"santati, santāna",25
-ဆဝကုဋီ,corpse-hut,other,,1
-လှုပ်ရှား,move,other,လှုပ် = shake; တုန်လှုပ် = tremble,71
-တင့်တယ်,graceful,other,လှပ = beautiful,53
-ကာရိယ,substitute (kāriya),grammar,the letter put in; ကာရီ = original letter (kārī),2
-ဘုံလျှို,cushion (bhisi),vinaya,,4
-ဝေဒကျမ်း,Veda,books,,4
-စိတ္တုပ္ပါဒ်,arising of consciousness (cittuppāda),doctrine,,15
-ကြံစည်,think,other,ကြံစည်-စဉ်းစား-တွေးဆ-ဆင်ခြင် = think / consider / ponder / reflect,126
-ဝိကပ္ပနာ,assignment (vikappanā),vinaya,,6
-ပလိဗောဓ,impediment (palibodha),doctrine,,5
-စုတူပပါတဉာဏ်,knowledge of passing away and rebirth (cutūpapātañāṇa),doctrine,,7
-သင်္ကန်းတန်း,robe rail,vinaya,,3
-သားရေနယ်သမား,tanner,other,သားရေနယ် = tan (as a trade),9
-ပရဝါဒီ,opponent (paravādī),doctrine,"the speaker of another school's view in the Kathāvatthu; not ""outsider""",2
-သကဝါဒီ,proponent (sakavādī),doctrine,the speaker of our own school's view in the Kathāvatthu,1
-သုခ,happiness (sukha),doctrine,,16
-ပူဇော်,honour,other,,54
-ရှိခိုး,pay homage to,other,,13
-စေတောပရိယဉာဏ်,knowledge of others' minds (cetopariyañāṇa),doctrine,,13
+burmese,english,kind,note,entries_in_07,entries_in_08,entries_in_09
+က-အနက်မရှိ,{pi:က} has no meaning of its own,grammar,said of a suffix; the same with other suffixes (ဣက-အနက် မရှိ),79,6,0
+နောက်ပုဒ်ချေ,the last member is dropped,grammar,also printed နောက်ပုဒ်ကျေ,13,2,0
+နောက်ပုဒ်ကျေ,the last member is dropped,grammar,spelling of နောက်ပုဒ်ချေ,5,0,22
+-ပြု,changed to,grammar,တ္ထ-ကို ဋ္ဌ-ပြု = {pi:တ္ထ} changed to {pi:ဋ္ဌ},591,354,520
+ချေ,dropped,grammar,ဒ္ဒ-ကို ချေ = {pi:ဒ္ဒ} dropped,126,76,93
+-လာ,inserted,grammar,ဣ-လာ = {pi:ဣ} inserted,387,189,253
+အာဂုံ,insertion,grammar,ဣ-အာဂုံ = insertion of {pi:ဣ},37,15,16
+ဒွေဘော်,"doubling, doubled",grammar,,9,4,0
+ဒွေဘော်ပြု,doubled,grammar,,7,4,0
+နိဂ္ဂဟိတ်,niggahīta,grammar,,4,5,6
+ရဿ,short (vowel),grammar,,11,3,11
+ဒီဃ,long (vowel),grammar,,19,8,21
+ရဿပြု,shortened,grammar,,2,2,6
+ဒီဃပြု,lengthened,grammar,,6,0,1
+ဓာတ်,root,grammar,in grammar only; in doctrine: element,65,35,94
+ပစ္စည်း,suffix,grammar,"in grammar only; in Vinaya: requisite, property; as a doctrinal term (ပစ္စယ): condition",74,64,70
+ဝိဘတ်,case ending / verb ending,grammar,choose by context,8,2,14
+ဥပသာရ,prefix,grammar,,0,0,1
+နိပါတ်,particle,grammar,in grammar only; in citations of texts: Nipāta,64,12,107
+သဒ္ဒါ,other,grammar,"စ-သဒ္ဒါ = the word {pi:စ}; သဒ္ဒါကျမ်း = grammar, grammatical work",76,77,115
+ပုဒ်,other,grammar,,492,393,498
+ဝါကျ,sentence,grammar,"set against a compound (သမာသ်): separate words, not a compound",15,3,19
+အနက်,meaning,grammar,,171,88,183
+သမာသ်,compound,grammar,,4,2,15
+တဒ္ဓိတ်,secondary derivative (taddhita),grammar,,1,4,19
+ကိတ်,primary derivative (kita),grammar,,1,4,4
+အာချာတ်,finite verb,grammar,,2,0,7
+လိင်,gender,grammar,"; in a list of parts of a word also ""noun stem""",11,6,21
+ထီ-၌,in the feminine,grammar,"gives the feminine form: ""feminine {pi:စာရုပုဗ္ဗင်္ဂီ}""",81,64,88
+ထီ၌,in the feminine,grammar,,81,64,88
+ဘာဝပ္ပဓာန,used as an abstract noun (bhāvappadhāna),grammar,,12,0,9
+ရုဠှီ,conventional word (ruḷhī),grammar,,1,0,2
+ပရိယာယ်,synonym,grammar,in doctrine: figurative or indirect teaching (pariyāya),6,15,13
+သံ,Sanskrit,grammar,only as the sign -သံ,139,165,283
+ဧကဝုစ်,singular,grammar,,1,1,2
+ဗဟုဝုစ်,plural,grammar,,3,3,2
+အဓိစ္စသမုပ္ပန္နနာမ်,name without derivation (adhiccasamuppannanāma),grammar,,4,0,0
+သမုစ္စယတ္ထ,sense of adding together (samuccayattha),grammar,,1,0,0
+သမ္ပိဏ္ဍနတ္ထ,sense of including (sampiṇḍanattha),grammar,,1,0,0
+မူကွဲ,variant reading,phrase,,78,15,61
+ဟု ရှိသည်,the reading is,phrase,…-၌ X-ဟု ရှိသည် = … has {pi:X},17,9,2
+ရှိသင့်,should be,phrase,X-ဟုသာ ရှိသင့်သည် = it should be {pi:X},20,3,2
+သင့်ရာ၏,is probably right / would be fitting,phrase,"a careful opinion of the compilers: keep the ""probably / would""",20,2,0
+သော၊သူ,…; one who …,phrase,"""…သော၊သူ"" gives an adjective and the person: ""having a mind; one who has a mind""",567,705,709
+မည်သော,named,phrase,,174,69,29
+အမည်ရှိသော,named,phrase,,12,20,242
+ဟူသော,"called / that is, / consisting of",phrase,choose by context; joins a thing and its name or its members,464,468,498
+အစရှိသော,beginning with; … and so on,phrase,X အစရှိသော Y = Y beginning with X,94,31,25
+စသော,such as; … and so on,phrase,,96,76,207
+စသည်,and so on,phrase,,121,97,819
+အဖြစ်,state of being,phrase,…သည်၏ အဖြစ် = the state of being …,380,347,420
+ခြင်း,-ing; the act of,phrase,verbal noun,1921,1860,1534
+ခြင်းငှါ,"to …, in order to …",phrase,infinitive,79,107,62
+၍,having …,phrase,"absolutive of a headword in -tvā: ""having given up""",410,302,443
+ရာ၏,"would, should, may",phrase,optative,84,129,61
+ကုန်၏,(they) …,phrase,"plural: ""(they) give up""",51,101,75
+စေ၏,causes to …,phrase,"causative, unless English has a plain word: ""moves (something)""",36,64,40
+အပ်သော,…ed; to be …ed,phrase,"look at the verb in the Pāḷi example: -ta, -na or a finite passive verb = ""obtained""; only -tabba, -anīya, -ya = ""to be obtained""",679,631,649
+တတ်သော,"that …s, tending to …, able to …",phrase,agent or habit; plain relative clause is usually best,356,351,458
+ထိုက်သော,"fit to be, worthy of",phrase,,68,65,46
+လဘို့ရှိသော,"about to …, that will …",phrase,,7,0,0
+ကင်းသော,free from,phrase,,39,52,32
+ပြည့်စုံသော,endowed with,phrase,,103,84,53
+နှင့် ပြည့်စုံသော,endowed with,phrase,,97,82,45
+ယှဉ်သော,associated with,phrase,sampayutta,99,104,61
+စပ်သော,connected with,phrase,,38,42,48
+မှီသော,"dependent on, based on",phrase,nissita,57,11,20
+အပြားရှိသော,of … kinds,phrase,၄-ပါး အပြားရှိသော = of four kinds,71,19,35
+ခုမြောက်,-th,phrase,၄-ခုမြောက် = fourth,115,23,89
+၏ ပြည့်ကြောင်း,that completes (a number),phrase,"၆-ခုတို့၏ ပြည့်ကြောင်း = that completes six, i.e. sixth",23,4,25
+အစု,collection,phrase,,77,45,81
+အပေါင်း,"group, collection",phrase,,123,118,152
+အဖို့,"part, portion",phrase,,56,31,102
+အခြင်းအရာ,"mode, manner (ākāra)",phrase,,44,46,77
+အကြောင်း,"cause, reason",phrase,"နှင့်စပ်သောအကြောင်း may be ""matter""",254,275,277
+အကျိုး,"result, benefit, purpose",phrase,attha: purpose/benefit; phala: result,171,129,115
+အနက်သဘော,"sense, meaning (aṭṭha)",phrase,…ဟူသော အနက်သဘော = in the sense of …,31,33,27
+တနည်း,or else; another explanation:,phrase,,23,15,7
+အကျယ်,in detail,phrase,အကျယ်ကို X-၌ ကြည့် = for details see X,38,23,71
+အဓိပ္ပါယ်,"meaning, intention",phrase,,5,7,6
+ဆိုလိုသည်,that is to say; what is meant is,phrase,,1,0,1
+ခေါ်သည်,is called,phrase,,28,22,16
+သရုပ်,the members themselves; list,phrase,၄-ပါးသရုပ် = what the four are,10,2,8
+အထူး,special; particular,phrase,သုတ်အထူး = a particular sutta,66,63,123
+ကာလပတ်လုံး,"for the period of, throughout",phrase,,53,5,0
+မြတ်စွာဘုရား,the Blessed One,person,bhagavā,38,15,71
+ဘုရားရှင်,the Buddha,person,,63,85,56
+ဘုရားလောင်း,the Bodhisatta,person,"""a Bodhisatta"" when general",14,13,2
+ပစ္စေကဗုဒ္ဓါ,paccekabuddha,person,,6,15,10
+ရဟန္တာ,arahant,person,,30,19,61
+အရိယာ,noble one (ariya),person,,9,10,11
+ပုထုဇဉ်,worldling (puthujjana),person,,4,2,6
+ရဟန်း,bhikkhu,person,,101,66,151
+ရဟန်းမ,bhikkhunī,person,,23,8,15
+သာမဏေ,sāmaṇera,person,,14,9,2
+သိက္ခမာန်,sikkhamānā,person,,1,2,1
+ပရိဗိုဇ်,wanderer (paribbājaka),person,,11,6,19
+ဥပါသကာ,lay follower (upāsaka),person,,12,5,3
+ဥပဇ္ဈာယ်,preceptor (upajjhāya),person,,7,1,2
+ထေရ်,elder (thera),person,X-ထေရ် = the elder X,95,51,171
+ထေရီ,elder nun (therī),person,,9,7,11
+ပုဏ္ဏား,brahmin,person,,38,31,40
+သူဌေး,wealthy merchant (seṭṭhi),person,,16,18,8
+သူကြွယ်,householder (gahapati),person,,21,9,7
+စကြဝတေးမင်း,wheel-turning monarch (cakkavatti),person,,70,12,1
+မိဖုရား,queen,person,,11,5,6
+နတ်,deva,person,,122,71,152
+နတ်သား,devaputta,person,,31,17,7
+နတ်သမီး,deva maiden (devadhītā),person,"""goddess"" only for the Hindu goddesses",2,5,1
+သိကြားမင်း,Sakka,person,,9,9,10
+ဒွန်းစဏ္ဍား,caṇḍāla (outcaste),person,,53,3,1
+ဘီလူး,yakkha,person,ဘီလူးရက္ခိုသ် = rakkhasa,8,7,7
+သတ္တဝါ,being,person,"""animal"" only where animals are meant",49,66,55
+တိတ္ထိ,sectarian (titthiya),person,,6,8,66
+စိတ်,"mind, consciousness",doctrine,citta as one of the ultimate realities: consciousness; elsewhere: mind,961,126,247
+စေတသိက်,mental factor (cetasika),doctrine,,51,13,14
+စေတနာ,volition (cetanā),doctrine,,84,21,26
+ဝိညာဉ်,consciousness (viññāṇa),doctrine,,97,35,4
+စက္ခုဝိညာဉ်,eye-consciousness,doctrine,the same with the other senses,74,3,2
+မံသစက္ခု,fleshly eye,doctrine,,3,0,0
+သသမ္ဘာရစက္ခု,eye with its accessories,doctrine,,1,0,1
+ပသာဒစက္ခု,sensitivity-eye,doctrine,,1,0,0
+ဉာဏစက္ခု,eye of knowledge,doctrine,,2,1,0
+ဒိဗ္ဗစက္ခု,divine eye,doctrine,,11,7,4
+ပညာစက္ခု,eye of wisdom,doctrine,,4,1,1
+ဓမ္မစက္ခု,eye of the Dhamma,doctrine,,3,1,0
+ဗုဒ္ဓစက္ခု,Buddha-eye,doctrine,,3,1,0
+သမန္တစက္ခု,all-seeing eye,doctrine,,5,2,0
+စက္ခုဝတ္ထု,the eye as physical basis,doctrine,,3,0,0
+ကလာပ်,material group (kalāpa),doctrine,,13,7,0
+ဆဋ္ဌမူ,the Sixth Council edition,books,,18,7,1
+စက္ခုပသာဒ,eye-sensitivity (cakkhupasāda),doctrine,,95,5,2
+မျက်စိအကြည်,eye-sensitivity,doctrine,Burmese word for cakkhupasāda,10,2,0
+စက္ခုန္ဒြေ,eye-faculty,doctrine,,32,1,0
+စက္ခာယတန,eye-base,doctrine,,28,0,0
+စက္ခုဓာတ်,eye-element,doctrine,,6,0,0
+စက္ခုဒွါရ,eye-door,doctrine,,29,0,0
+စက္ခုသမ္ဖဿ,eye-contact,doctrine,,19,3,0
+ဣန္ဒြေ,faculty,doctrine,,21,9,18
+အာယတန,sense base (āyatana),doctrine,,15,3,3
+အဇ္ဈတ္တိကာယတန,internal sense base,doctrine,,7,0,1
+ဒွါရ,door,doctrine,,64,15,16
+အာရုံ,object (ārammaṇa),doctrine,,93,55,142
+ရူပါရုံ,visible object,doctrine,,36,4,14
+ရုပ်,"matter, materiality (rūpa)",doctrine,,107,49,56
+နာမ်,mentality (nāma),doctrine,in grammar: noun,24,17,55
+ပရမတ်,ultimate reality (paramattha),doctrine,,0,1,3
+တရား,dhamma; teaching; state,doctrine,"""states"" for mental and material dhammas; ""the Dhamma"" for the teaching",337,184,283
+သဘောတရား,"state, reality",doctrine,,14,13,3
+သဘော,nature,doctrine,,120,168,173
+ခန္ဓာ,aggregate,doctrine,ခန္ဓာကိုယ် = body,51,31,73
+မဟာဘုတ်,great element,doctrine,,21,3,1
+ဝေဒနာ,feeling,doctrine,"""pain"" where illness is meant",32,20,21
+သညာ,perception,doctrine,,44,24,29
+သင်္ခါရ,formation (saṅkhāra),doctrine,,37,20,20
+ဖဿ,contact,doctrine,,46,10,8
+တဏှာ,craving,doctrine,,51,54,373
+လောဘ,greed,doctrine,,20,7,14
+ဒေါသ,"hatred, anger",doctrine,,47,8,28
+မောဟ,delusion,doctrine,,23,5,21
+ရာဂ,lust,doctrine,,67,12,38
+ဒိဋ္ဌိ,view (diṭṭhi),doctrine,"""wrong view"" where that is meant",27,13,36
+မိစ္ဆာဒိဋ္ဌိ,wrong view,doctrine,,3,3,2
+မာန,conceit,doctrine,,54,43,73
+အဝိဇ္ဇာ,ignorance,doctrine,,11,8,19
+ကိလေသာ,defilement,doctrine,,53,29,86
+နီဝရဏ,hindrance,doctrine,,10,8,5
+ဥဒ္ဓစ္စ,restlessness,doctrine,,8,1,4
+ဝိစိကိစ္ဆာ,doubt,doctrine,,7,3,4
+အာသဝ,taint (āsava),doctrine,,11,5,5
+ဆန္ဒ,"desire, wish (chanda)",doctrine,in Vinaya: consent (chanda); ဆန္ဒာဂတိ = bias from desire,148,21,27
+ဆန္ဒရာဂ,desire and lust,doctrine,,41,0,5
+ဝီရိယ,energy,doctrine,,33,18,35
+သဒ္ဓါ,faith,doctrine,,16,9,12
+သတိ,mindfulness,doctrine,,45,37,42
+သမာဓိ,concentration,doctrine,,63,25,18
+ပညာ,wisdom,doctrine,"""learning, skill"" in worldly use",80,52,97
+သီလ,virtue,doctrine,,58,26,62
+ဒါန,giving,doctrine,,116,43,80
+ဥပေက္ခာ,equanimity,doctrine,as a feeling: neutral feeling (upekkhā),18,11,6
+သောမနဿ,joy,doctrine,,5,4,4
+ဒေါမနဿ,displeasure,doctrine,,3,4,2
+မေတ္တာ,loving-kindness,doctrine,,12,5,3
+ကရုဏာ,compassion,doctrine,,7,10,3
+ဧကဂ္ဂတာ,one-pointedness,doctrine,,7,3,0
+ဈာန်,jhāna,doctrine,,89,373,75
+စတုတ္ထဈာန်,fourth jhāna,doctrine,,58,5,5
+သမာပတ်,attainment (samāpatti),doctrine,,19,22,34
+အဘိညာဉ်,direct knowledge (abhiññā),doctrine,,35,25,12
+ဉာဏ်,knowledge,doctrine,,107,496,168
+ဝိဇ္ဇာ,true knowledge (vijjā),doctrine,,14,11,35
+စရဏ,conduct (caraṇa),doctrine,,21,1,4
+မဂ်,path,doctrine,,93,62,70
+ဖိုလ်,fruition,doctrine,,38,30,36
+မဂ်ဉာဏ်,path knowledge,doctrine,,16,21,14
+အရဟတ္တမဂ်,path of arahantship,doctrine,,13,11,11
+နိဗ္ဗာန်,Nibbāna,doctrine,,46,41,68
+စေတောဝိမုတ္တိ,liberation of mind,doctrine,,7,0,0
+သမထ,serenity (samatha),doctrine,in Vinaya: settlement of issues,19,6,13
+ဝိပဿနာ,insight (vipassanā),doctrine,,28,19,44
+ကမ္မဋ္ဌာန်း,meditation subject,doctrine,,25,7,14
+သတိပဋ္ဌာန်,foundation of mindfulness,doctrine,,12,2,3
+သမ္မပ္ပဓာန်,right striving,doctrine,,9,4,0
+ဣဒ္ဓိပါဒ်,basis of spiritual power,doctrine,,9,4,1
+တန်ခိုး,spiritual power,doctrine,"""might"" for kings and natural things",26,26,32
+သစ္စာ,truth,doctrine,,123,23,19
+အရိယသစ္စာ,noble truth,doctrine,,2,0,1
+ပဋိစ္စသမုပ္ပါဒ်,dependent origination,doctrine,,3,5,8
+ကံ,kamma,doctrine,in Vinaya: act of the Saṅgha (kamma); in grammar: object,70,58,77
+ကုသိုလ်,wholesome (kusala),doctrine,,48,29,42
+အကုသိုလ်,unwholesome (akusala),doctrine,,15,10,25
+အဗျာကတ,indeterminate,doctrine,,1,0,4
+ဝိပါက်,result (vipāka),doctrine,,9,8,17
+ကိရိယာ,functional (kiriya),doctrine,,8,14,9
+လောကီ,mundane,doctrine,,16,4,5
+လောကုတ္တရာ,supramundane,doctrine,,13,5,9
+ကာမာဝစရ,sense-sphere,doctrine,,21,5,4
+ရူပါဝစရ,fine-material sphere,doctrine,,8,3,3
+အရူပါဝစရ,immaterial sphere,doctrine,,3,2,1
+ဘုံ,plane,doctrine,,80,36,94
+ဘဝ,existence,doctrine,,43,58,66
+ပဋိသန္ဓေ,rebirth-linking (paṭisandhi),doctrine,,39,200,22
+စုတေ,pass away,doctrine,,62,7,3
+စုတိ,passing away (cuti),doctrine,စုတိစိတ် = death consciousness,46,7,3
+ဝိညတ်,intimation (viññatti),doctrine,,11,1,1
+သန္တတိ,continuity,doctrine,,11,3,3
+သမုဋ္ဌာန်,origination,doctrine,စိတ္တသမုဋ္ဌာန် = mind-originated,6,3,3
+ဥတု,temperature (utu); season,doctrine,,12,4,6
+အာဟာရ,nutriment,doctrine,,19,9,8
+ဣရိယာပုထ်,posture,doctrine,,22,12,6
+ဂတိ,destination (gati),doctrine,,23,35,15
+အပါယ်,realm of misery (apāya),doctrine,,10,8,12
+စကြဝဠာ,world-system (cakkavāḷa),doctrine,,53,7,2
+စကြဝဠာတိုက်,a (whole) world-system,doctrine,"the same as စကြဝဠာ; တိုက် is not ""region"" here",6,0,1
+စကြဝဠာတောင်,the mountain ring of the world-system,doctrine,,30,1,0
+ကမ္ဘာ,aeon; world,doctrine,,19,14,46
+အဓိဋ္ဌာန်,"determination, resolution",doctrine,,31,2,6
+ပါရမီ,perfection (pāramī),doctrine,,4,10,10
+ဒေသနာ,"teaching, exposition",doctrine,,24,20,64
+အတ္တဘော,"individual existence, body (attabhāva)",doctrine,,10,5,16
+ပွါးများ,develop,doctrine,bhāveti,23,31,20
+ဝိနည်း,Vinaya,vinaya,,15,5,20
+သိက္ခာပုဒ်,training rule,vinaya,,37,8,32
+အာပတ်,offence (āpatti),vinaya,,20,16,30
+ပါရာဇိက,pārājika,vinaya,offence names stay in Pāḷi,4,7,5
+သံဃာဒိသိသ်,saṅghādisesa,vinaya,,2,2,4
+ထုလ္လစ္စည်း,thullaccaya,vinaya,,0,0,0
+ပါစိတ်,pācittiya,vinaya,,5,2,3
+နိဿဂ္ဂိ,nissaggiya,vinaya,,2,2,3
+ဒုက္ကဋ်,dukkaṭa,vinaya,,3,6,2
+သံဃာ,Saṅgha,vinaya,,30,17,31
+ဂိုဏ်း,group (gaṇa),vinaya,of Buddhist schools and sects: school,10,7,16
+သိမ်,boundary (sīmā),vinaya,,70,39,46
+ပဉ္စင်း,fully ordained bhikkhu,vinaya,ပဉ္စင်းခံ = higher ordination,7,1,0
+ရှင်ပြု,going forth,vinaya,,1,0,0
+သင်္ကန်း,robe,vinaya,,213,56,50
+စီဝရ,robe (cīvara),vinaya,,36,8,15
+ဒုကုဋ်,double-layered outer robe (saṅghāṭi),vinaya,,2,2,2
+ကထိန်,kathina,vinaya,,4,3,0
+သပိတ်,alms bowl,vinaya,,16,9,19
+ဥပုသ်,uposatha,vinaya,,12,7,4
+ပဝါရဏာ,pavāraṇā,vinaya,,6,3,4
+ပညတ်,lay down (a rule),vinaya,in doctrine: concept (paññatti),35,23,40
+အပ်သော သင်္ကန်း,allowable robe,vinaya,အပ်/မအပ် = allowable / not allowable,10,8,5
+စောဒနာ,"accusation, reproof (codanā)",vinaya,,88,1,6
+ဝတ်,duty,vinaya,,148,71,65
+စေတီ,shrine (cetiya),vinaya,"""stupa"" only where the text means the built form",66,11,43
+ကျောင်း,monastery,vinaya,,78,63,83
+ဆွမ်း,almsfood,vinaya,,22,19,18
+ပါဠိ,Pāḷi (text),books,ပါဠိတော် = the canonical text,111,59,190
+အဋ္ဌကထာ,commentary,books,,20,14,12
+ဋီကာ,sub-commentary,books,,11,18,15
+သုတ်,Sutta,books,,132,75,148
+ဝဂ်,Vagga,books,with number: ၄-ဝဂ် = Vagga 4,97,36,136
+နိကာယ်,Nikāya,books,,16,7,3
+သံယုတ်,Saṃyutta,books,,23,24,52
+ပဏ္ဏာသက,Paṇṇāsaka,books,,20,3,33
+ဇာတ်,Jātaka,books,"as the sign of the book; ဇာတ် = အမျိုးဇာတ်: birth, lineage, class",63,149,106
+ဂါထာ,verse,books,,42,19,38
+ဘာဏဝါရ,recitation section (bhāṇavāra),books,,8,2,4
+နိဿယ,word-by-word Burmese translation (nissaya),books,,7,1,5
+နှာ,p.,books,page number,49,25,46
+အမေး,question,books,,12,12,10
+ပဉှာ,"question, problem (pañha)",books,,4,1,7
+ကျမ်း,"text, treatise",books,,38,32,58
+ယူဇနာ,yojana,measure,,44,11,53
+တောင်,cubit,measure,"with a number; without: mountain, or south",220,55,152
+လက်သစ်,fingerbreadth,measure,လက် ၄-သစ် = 4 fingerbreadths,2,0,3
+ကုဋေ,ten million (koṭi),measure,"၈-ကုဋေ = 80 million; keep ""8 koṭi"" as well: ""8 koṭis (80 million)""",26,13,9
+သိန်း,hundred thousand,measure,,28,16,13
+သောင်း,ten thousand,measure,,51,15,20
+ရှစ်သောင်းလေးထောင်,eighty-four thousand,measure,,18,4,0
+အသပြာ,kahāpaṇa,measure,,11,11,3
+စင်္ကြံ,walkway; walking up and down (caṅkama),thing,,61,12,3
+စကြာ,wheel; discus,thing,စကြာရတနာ = wheel treasure,35,8,19
+စကြာရတနာ,wheel treasure (cakkaratana),thing,,30,0,0
+စန္ဒကူး,sandalwood,thing,,63,0,2
+ပြာသာဒ်,"palace, mansion",thing,,16,8,16
+ဗိမာန်,celestial mansion (vimāna),thing,လဗိမာန် = mansion of the moon,22,8,27
+လှည့်လည်,"go about, wander",thing,,137,32,19
+ဆန်းကြယ်,"variegated, wonderful",thing,"citta/citra: of colour or work ""variegated, ornate""; of facts ""wonderful""",122,11,3
+ပန်းချီ,painting,thing,,22,1,0
+တန်ခူးလ,Tagu month (March–April),thing,,4,1,0
+ဒေသစာရီ,walking tour (desacārikā),thing,,15,2,3
+ကြွင်းသော,the remaining; other than,phrase,"X-မှ ကြွင်းသော Y = the Y other than X; not ""remaining apart from""",8,3,8
+အပ္ပနာ,absorption (appanā),doctrine,,4,5,2
+ကာမဂုဏ်,strand of sensual pleasure (kāmaguṇa),doctrine,,6,3,7
+မုဒိတာ,altruistic joy (muditā),doctrine,,3,2,1
+အနာဂါမိဖိုလ်,fruition of non-returning,doctrine,,5,1,0
+သံဝရ,restraint,doctrine,,9,4,3
+ကာယဂတာသတိ,mindfulness of the body,doctrine,,1,2,3
+အဓိပတိ,dominant factor (adhipati),doctrine,,2,3,1
+တဏှာဆန္ဒ,craving-desire (taṇhāchanda),doctrine,,15,2,4
+ဓမ္မဆန္ဒ,dhamma-desire (dhammachanda),doctrine,,0,0,0
+ကတ္တုကမျတာဆန္ဒ,desire to act (kattukamyatāchanda),doctrine,,5,0,0
+ရွေ့လျော,"slip away, shift",doctrine,"gloss of cuti, cavati, cuta",43,7,1
+ဘဏ္ဍာစားထိုက်,liable to make good the loss (bhaṇḍadeyya),vinaya,,1,0,0
+အာဏာစက်,wheel of authority (āṇācakka),thing,,3,1,0
+စက်လက္ခဏာ,wheel mark,thing,on the soles of the Buddha's feet,16,0,3
+စက်ဘီး,round wheel,thing,"today ""bicycle""; not meant here",3,0,0
+သျ,nissaya,books,sign for a word-by-word Burmese translation; inside a citation it stays in {cite: },40,15,118
+မူလီသွတ်,put in as the one joined to the base (mūlī) [?],phrase,meaning not certain: mark unsure,1,2,0
+အကျည်,tier (of a shrine) [?],thing,meaning not certain: mark unsure,8,6,3
+သမန်းမြက်,saman grass,thing,the exact plant is not certain,4,0,4
+ဇော,impulsion (javana),doctrine,,72,159,100
+အာဝဇ္ဇန်း,adverting (āvajjana),doctrine,,3,2,3
+ဝီထိ,process (vīthi),doctrine,,9,9,1
+လျှပ်ပေါ်,frivolous,other,,18,1,3
+လော်လည်,flighty,other,,16,0,3
+သာသနာ,dispensation (sāsana),doctrine,,23,31,45
+စည်းစိမ်,prosperity,other,,22,14,8
+ကျက်သရေ,glory,other,,11,0,2
+ပတ္တမြား,ruby; for Pāḷi maṇi: gem,other,,13,16,6
+စက္ကဝက်,cakkavāka bird (ruddy goose),other,,12,0,0
+ဗိဿနိုးနတ်,the god Vishnu,names,also ဗိသဏိုးနတ်,0,0,0
+စင်ရော်,gull / tern,other,bird name,3,0,0
+ဒန့်ကျွဲ,"dangywe, a cassia plant",other,plant name,1,0,0
+မိုးထိမူ,the Mohti edition,books,,8,0,0
+အရတူ,coordinate (of words),grammar,"အရတူ ၂-ပုဒ် = two coordinate words, not two words for one thing",1,0,0
+ဉတ္တိဒုတိယကံ,act of the Saṅgha with a motion and one announcement (ñattidutiyakamma),vinaya,,1,3,0
+ဉတ္တိစတုတ္ထကံ,act of the Saṅgha with a motion and three announcements (ñatticatutthakamma),vinaya,,1,5,1
+ဉတ္တိ,motion (ñatti),vinaya,,1,17,2
+ဘဝင်,life-continuum (bhavaṅga),doctrine,,1,5,4
+မဟာသကရာဇ်,Great Era,other,the old era used for the life of the Buddha,1,1,0
+ပီတိ,delight (pīti),doctrine,,5,11,10
+စရိယာ,conduct (cariyā),doctrine,in the Cariyāpiṭaka: account of conduct,9,4,4
+သမ္ပဇဉ်,clear comprehension (sampajañña),doctrine,,7,0,2
+ပဋိသမ္ဘိဒါ,analytical knowledge (paṭisambhidā),doctrine,,10,2,12
+ဥပါဒါန်,clinging (upādāna),doctrine,,3,6,5
+ထောပတ်,ghee,other,,5,4,12
+ဟာရ,mode of exposition (hāra),doctrine,in the Netti,69,25,58
+ပဝတ္တိ,course of existence (pavatti),doctrine,,7,5,3
+ယှဉ်ဖက်တရား,associated states,doctrine,,1,0,1
+သဟဇာတ,conascent (sahajāta),doctrine,,3,0,0
+နာနာက္ခဏိက,asynchronous (nānākkhaṇika),doctrine,,1,1,0
+ပစ္စယုပ္ပန်,conditionally arisen state,doctrine,,1,0,0
+မဟဂ္ဂုတ်,exalted (mahaggata),doctrine,,3,2,1
+စလယ်,salay [a measure],other,grain measure,5,0,3
+ပြည်,pyi [a measure],other,"as a grain measure; otherwise: town, country",85,43,81
+တင်း,"tin [a measure], basket",other,as a grain measure,59,40,117
+ဂန္ထ,bond (gantha),doctrine,,5,3,1
+သမ္ပတ္တိစက်,wheel of success,doctrine,,7,0,0
+စတုက္ကနည်း,fourfold method,doctrine,,6,1,4
+စတုက္ကဈာန်,fourfold jhāna,doctrine,,4,0,3
+ပြုဖွယ်,duty / task,other,ပြုဖွယ်-ကိစ္စ = duties / tasks,22,1,1
+လိမ်းကျံ,smeared,other,လိမ်းကျံ-ခြယ်သ = smeared / decorated,35,3,22
+အသုရိန်,lord of the asuras,other,,4,0,0
+စန္ဒကူးနှစ်,sandalwood heartwood,other,,6,0,0
+ကုလားပဲ,chickpea,other,,3,0,0
+စားတော်ပဲ,garden pea,other,,3,0,0
+ပန်းကပ်,flower tray,other,,6,0,0
+ပန်းကလပ်,flower stand,other,,5,0,1
+ပန်းကြုတ်,flower casket,other,,5,0,0
+ဆိုးသွမ်း,vicious,other,,18,0,1
+ပုထိုး,pagoda,other,where it is set against စေတီ: cetiya and pagoda,1,2,28
+စရိုက်,temperament,doctrine,,26,8,0
+ကျက်စား,roam / range over,other,,88,16,23
+စွန့်ကြဲ,giving away,other,စွန့်ကြဲ-ပေးကမ်း-လှူဒါန်း = giving away / bestowing / donating,47,2,3
+ဝိတက်,thought (vitakka),doctrine,with ဝိစာရ as a jhāna factor: applied thought,10,9,13
+ကွမ်းစား,kunsa [a measure],other,,3,1,3
+ရွေး,ywe [a measure],other,the red seed used as a weight,2,8,5
+အာရုပ္ပ,immaterial state (āruppa),doctrine,,1,1,0
+တက္ကဒွန်း,ascetic,other,တက္ကဒွန်းရသေ့ = ascetic,1,5,0
+စကော,winnowing tray,other,,3,1,1
+စကာ,sieve,other,,155,97,162
+ပယ်,pe [a land measure],other,"as a measure; as a verb: reject, abandon",124,207,117
+တည်သီး,persimmon,other,,1,1,13
+တမတ်,a quarter (pāda),other,the coin,1,0,0
+ပံသုကူ,rag-robe (paṃsukūla),vinaya,,3,4,2
+သင်းပိုင်,lower robe (antaravāsaka),vinaya,,2,2,5
+ဧကစီ,single-layered upper robe (uttarāsaṅga),vinaya,,2,1,0
+ဧတဒဂ်,foremost (etadagga),doctrine,,4,1,1
+ပဒေသာပင်,wishing tree,other,,3,1,0
+ဝသီဘော်,mastery,doctrine,,11,1,1
+ဝိတက်ဝိစာရ,"applied thought and sustained thought (vitakka, vicāra)",doctrine,,1,0,0
+မဟာပဒေသ,great authorities (mahāpadesa),doctrine,,3,0,0
+ယောဂ,yoke (yoga),doctrine,the four yokes,26,11,21
+စတုမဓု,the four sweets,other,,0,0,0
+လံ,fathom,other,a measure of length,19,9,22
+အပွေး,outer bark,other,,4,0,2
+အကာ,sapwood,other,of a tree; otherwise covering,11,2,12
+အနှစ်,heartwood,other,of a tree; otherwise essence,11,7,39
+ဩဃ,flood (ogha),doctrine,,9,1,2
+ဝိပလ္လာသ,distortion (vipallāsa),doctrine,,7,1,2
+ဝေသာရဇ္ဇဉာဏ်,knowledge of self-confidence (vesārajjañāṇa),doctrine,,7,2,0
+အဘိသမယ,breakthrough (abhisamaya),doctrine,,1,0,0
+ဥပဓိ,substrate of existence (upadhi),doctrine,,3,0,2
+အသင်္ချေ,incalculable (asaṅkhyeyya),doctrine,,3,2,1
+ထိုးထွင်း၍သိ,know by penetration,doctrine,,24,7,19
+ဖောက်ပြန်,"be altered, change",other,,30,11,51
+စူဠန္တရဒုက်,short intermediate dyads,doctrine,,1,0,0
+ရသေ့ရဟန်း,hermit or ascetic,other,,3,1,3
+စတုသန္တတိရုပ်,matter of fourfold continuity (catusantatirūpa),doctrine,,9,0,0
+စန္ဒကူးနံ့သာ,sandalwood perfume,other,,19,0,0
+စာရေးတံဆွမ်း,almsfood given by ticket,vinaya,,3,0,0
+အလံ,fathom,other,as a measure of length,11,3,11
+လောကဓာတ်,world (lokadhātu),doctrine,တသောင်းသောလောကဓာတ် = ten thousand worlds,7,2,6
+သားရေလွန်,leather thong,other,,5,0,3
+လသာဆောင်,moonlit terrace,other,လသာခန်း = moonlit room,4,0,0
+ဖွားဘက်တော်,one born on the same day as the Bodhisatta (sahajāta),other,,3,0,0
+ဗြဟ္မဒဏ်,brahmadaṇḍa,vinaya,,2,0,0
+ရူပရုပ်,concrete matter (rūparūpa),doctrine,,1,0,0
+ဧကသိသ်,ekasesa [keeping one word for several],grammar,also ဧကသိက်,4,0,0
+ဒုက်,dyad (duka),doctrine,,9,0,8
+ဖန်ရည်,astringent juice,other,,7,1,0
+စရည်း,sayi tree,other,Burmese tree name; note if no Pāḷi settles it,17,2,5
+ဖျော်ရည်,juice drink,vinaya,also အဖျော်,4,0,0
+တန်ဆောင်မုန်း,Tazaungmon,other,month name,4,1,1
+တဒါရုံ,registration (tadārammaṇa),doctrine,,1,2,22
+ပရိညာ,full understanding (pariññā),doctrine,,2,4,7
+စိတ္တဇ,mind-born (cittaja),doctrine,,27,3,0
+စိတ္တသင်္ခါရ,mental formation (cittasaṅkhāra),doctrine,,10,0,0
+စိတ်အစဉ်,continuity of consciousness,doctrine,"santati, santāna",25,6,1
+ဆဝကုဋီ,corpse-hut,other,,1,0,0
+လှုပ်ရှား,move,other,လှုပ် = shake; တုန်လှုပ် = tremble,71,5,4
+တင့်တယ်,graceful,other,လှပ = beautiful,53,16,16
+ကာရိယ,substitute (kāriya),grammar,the letter put in; ကာရီ = original letter (kārī),2,6,13
+ဘုံလျှို,cushion (bhisi),vinaya,,4,0,3
+ဝေဒကျမ်း,Veda,books,,4,0,3
+စိတ္တုပ္ပါဒ်,arising of consciousness (cittuppāda),doctrine,,15,6,15
+ကြံစည်,think,other,ကြံစည်-စဉ်းစား-တွေးဆ-ဆင်ခြင် = think / consider / ponder / reflect,126,17,44
+ဝိကပ္ပနာ,assignment (vikappanā),vinaya,,6,0,0
+ပလိဗောဓ,impediment (palibodha),doctrine,,5,5,2
+စုတူပပါတဉာဏ်,knowledge of passing away and rebirth (cutūpapātañāṇa),doctrine,,7,3,0
+သင်္ကန်းတန်း,robe rail,vinaya,,3,0,0
+သားရေနယ်သမား,tanner,other,သားရေနယ် = tan (as a trade),9,0,0
+ပရဝါဒီ,opponent (paravādī),doctrine,"the speaker of another school's view in the Kathāvatthu; not ""outsider""",2,0,1
+သကဝါဒီ,proponent (sakavādī),doctrine,the speaker of our own school's view in the Kathāvatthu,1,0,1
+သုခ,happiness (sukha),doctrine,,16,11,14
+ပူဇော်,honour,other,,54,42,37
+ရှိခိုး,pay homage to,other,,13,7,8
+စေတောပရိယဉာဏ်,knowledge of others' minds (cetopariyañāṇa),doctrine,,13,1,1
+အမျိုးဇာတ်,"birth, lineage (jāti)",other,"where the four classes are meant: class, caste (jāti)",11,84,5
+ဇာတိ,birth (jāti),doctrine,,10,129,20
+ပဋိသန္ဓေနေ,"be conceived, take rebirth",doctrine,"ပဋိသန္ဓေနေခြင်း = conception, taking rebirth; the bare term ပဋိသန္ဓေ stays ""rebirth-linking""",14,128,14
+မွေးဖွား,"be born, give birth",other,choose by who does it,13,96,16
+ဖွားမြင်,give birth to,other,,4,31,6
+အို,"be old, age",other,အိုခြင်း = ageing,55,280,66
+အိုမင်း,grow old,other,,1,159,5
+ရင့်ယော်,become decrepit,other,အိုမင်း-ရင့်ယော် = grow old / become decrepit,0,129,0
+ယိုယွင်း,deteriorate,other,,1,59,2
+ဇရာ,ageing (jarā),doctrine,,1,77,2
+ဇရာမရဏ,ageing and death (jarāmaraṇa),doctrine,,1,29,0
+မရဏ,death (maraṇa),doctrine,,2,37,0
+ဟောင်းနွမ်း,"worn out, old",other,of clothes and things,1,54,0
+စုတ်ပြတ်,tattered,other,,3,17,0
+ဆွေးမြေ့,"decayed, rotten",other,also ဆွေးမြွေ့,0,69,0
+အသက်,life,other,with a number of years: age,36,327,32
+အသက်ရှင်,"live, be alive",other,,4,95,1
+အသက်မွေး,make a living,other,အသက်မွေးခြင်း / အသက်မွေးမှု = livelihood (ājīva),6,100,9
+အသက်ရှည်,live long,other,,9,52,1
+ဇီဝိတိန္ဒြေ,life faculty (jīvitindriya),doctrine,,3,89,4
+ဝိညာဉ်ကောင်,soul (jīva),doctrine,"in wrong views; not ဝိညာဉ် ""consciousness""",0,16,0
+လိပ်ပြာ,soul; butterfly,other,"""soul"" beside အတ္တ and ဝိညာဉ်ကောင်",0,16,0
+အတ္တ,self (atta),doctrine,,26,26,31
+ဈာန်အင်္ဂါ,jhāna factor (jhānaṅga),doctrine,,1,26,2
+ဈာန်ဝင်စား,enter jhāna,doctrine,,0,38,2
+ဝင်စား,enter upon (an attainment),doctrine,,12,50,6
+ဈာန်သမာပတ်,jhāna attainment (jhānasamāpatti),doctrine,,1,15,12
+ဈာန်ချမ်းသာ,happiness of jhāna,doctrine,,2,14,1
+ဈာနင်,jhāna factor (jhānaṅga),doctrine,,1,32,0
+ပဌမဈာန်,first jhāna,doctrine,,4,7,7
+ဒုတိယဈာန်,second jhāna,doctrine,,3,1,3
+တတိယဈာန်,third jhāna,doctrine,,4,3,14
+ဉာဏ်အမြင်,knowledge and vision (ñāṇadassana),doctrine,,1,14,2
+ဉာဏ်တော်,knowledge (of the Buddha),doctrine,,4,18,6
+ဆင်ခြင်,"reflect, consider",other,,128,41,43
+ပိုင်းခြား၍သိ,"know with full delimitation, understand fully",doctrine,,9,4,4
+သိထိုက်,"to be known, should be known",other,,4,26,0
+နားလည်,understand,other,နားလည်စေ = make understand,6,34,1
+နိုးကြား,"be awake, be wakeful",other,နိုးကြားခြင်း = wakefulness (jāgariya),1,34,0
+လောင်,burn (without object),other,,68,283,116
+လောင်ကျွမ်း,be burnt up,other,,1,59,3
+တောက်လောင်,blaze,other,,2,113,2
+တောက်ပ,shine,other,,14,78,30
+ထွန်းလင်း,"give light, shine",other,,7,69,11
+ညှိထွန်း,"light, kindle",other,,2,31,1
+မီးရှို့,set fire to,other,,6,50,1
+ရှို့မြှိုက်,burn (something),other,,0,49,1
+မီးသင်္ဂြိုဟ်,cremate,other,,9,29,0
+မီးလျှံ,flame,other,,2,29,2
+အောင်နိုင်,"conquer, win",other,အောင်နိုင်ခြင်း = victory,0,87,1
+ရှုံး,"be defeated, lose",other,,1,55,4
+ဆုံးရှုံး,lose; loss,other,,1,45,1
+ကြွေအန်ကစား,play dice,other,ကြွေအန် = dice,0,17,0
+ဖြတ်,cut,other,"ပိုင်းဖြတ် = cut in pieces; လှီးဖြတ် = slice off; ခုတ်ဖြတ် = chop; ရိတ်ဖြတ် = reap, shave",69,277,109
+ပယ်ဖြတ်,"cut off, abandon by cutting off",other,,3,50,1
+ပယ်ဖျက်,do away with,other,,4,23,1
+ပြတ်,"be cut off, be severed",other,,53,162,24
+ဖောက်ထွင်း,"break through, pierce",other,,2,19,3
+ဆွေမျိုး,"relative, kinsman (ñāti)",person,,3,153,5
+ဆွေမျိုးတော်စပ်,be related by blood,other,,0,35,0
+ခင်ပွန်း,husband,person,,0,19,3
+ဇနီး,wife,person,,4,16,2
+ဇနပုဒ်,country district (janapada),other,,14,64,11
+ဇမ္ဗူဒိပ်,Jambudīpa,names,,4,22,2
+သပြေ,"jambu, rose-apple",thing,သပြေပင် = jambu tree,1,38,4
+ဇေတဝန်,the Jeta Grove (Jetavana),names,ဇေတဝန်ကျောင်း = the Jetavana monastery,7,33,1
+ဆံကျစ်,matted hair (jaṭā),thing,of women: plaited hair,0,20,0
+ဇဋိလ,matted-hair ascetic (jaṭila),person,,0,16,0
+ကွန်ရက်,net,thing,,5,38,6
+သလုံးမြင်းခေါင်း,"shin, lower leg (jaṅghā)",thing,also ခြေသလုံး = calf,0,34,3
+ပုဆစ်ဒူး,knee,thing,,0,9,1
+လေးကြိုး,bowstring,thing,also လေးညှို့,0,16,0
+လျှာ,tongue,thing,,10,48,4
+ဇိဝှါပသာဒ,tongue-sensitivity (jivhāpasāda),doctrine,,1,10,0
+ဇိဝှါဝိညာဉ်,tongue-consciousness,doctrine,,4,12,0
+ရသာရုံ,taste object,doctrine,,1,7,3
+စက်ဆုပ်,be disgusted at,other,စက်ဆုပ်-ရွံရှာ = be disgusted at / loathe,4,70,11
+ကဲ့ရဲ့,blame,other,,12,64,20
+အကြီးအမှူး,chief,person,,23,59,4
+အကြီးအကဲ,"head, leader",person,,9,58,7
+လျင်မြန်,"quick, swift",other,,14,50,37
+အဟုန်,"speed, force (java)",other,,3,22,11
+ရပ်တည်,"stand, stay",other,"တည်တံ့ = last, endure; ရပ်တန့် = stop, stand still",3,27,11
+ဆာလောင်,be hungry,other,,20,35,18
+သိသင့်,"should be known, ought to know",other,,2,27,0
+သံသရာ,saṃsāra,doctrine,,7,22,19
+ဟိတ်,root (hetu),doctrine,"in grammar and logic: cause, reason",7,21,22
+နယုန်လ,Nayon month (May–June),thing,Pāḷi jeṭṭha,0,16,1
+ပုဆိုး,"cloth, garment",thing,,20,4,24
+ကုက္ကုစ္စ,regret; worry (kukkucca),doctrine,,3,3,0
+ဥပစယ,growth (upacaya),doctrine,of matter,2,3,0
+နိပ္ဖန္နရုပ်,produced matter (nipphannarūpa),doctrine,,0,3,0
+ဌီခဏ,presence moment (ṭhitikhaṇa),doctrine,,1,16,0
+ပြိတ္တာ,peta,other,,6,5,6
+ဟင်္သာ,goose (haṃsa),other,in a name: Haṃsa,5,9,4
+ပဏ္ဍုက်,paṇḍaka,person,,0,3,3
+တက္ကီ,reasoner (takkī),person,,1,3,9
+ဝါကပ်,enter the rains residence,vinaya,"ဝါ alone, of bhikkhus: ""rains residence""",0,2,0
+ပုရိမဝါ,earlier rains residence,vinaya,ပစ္ဆိမဝါ = later rains residence,0,1,0
+ဝါပန်,take leave from the rains residence,vinaya,,0,1,1
+သီတင်းသုံးဖော်,companion in the holy life,vinaya,,4,1,1
+သီတင်းကျွတ်,Thadingyut month (September–October),thing,,3,1,2
+သံယောဇဉ်,fetter (saṃyojana),doctrine,,2,2,5
+ပပဉ္စ,proliferation (papañca),doctrine,,0,3,2
+မီးတင်းကုပ်,fire-room (jantāghara),vinaya,,0,3,0
+လေသာပြူတင်း,window,other,,2,13,0
+အကင်း,newly set young fruit,other,,0,3,1
+မိဒ္ဓ,torpor (middha),doctrine,"{pi:ထိန} beside it is ""sloth""",3,1,41
+ထိန,sloth (thina),doctrine,,21,19,63
+တာဒီ,such (tādī),doctrine,"an arahant or a Buddha who is the same towards what is pleasant and unpleasant; write ""one who is ‘such’ (tādī)"" if the Burmese only has တာဒီ",0,0,11
+ထုလ္လစဉ်း,grave offence (thullaccaya),vinaya,other spelling of ထုလ္လစ္စည်း,0,0,16
+ဝိနည်းကံ,formal act of the Vinaya,vinaya,,0,0,8
+တဇ္ဇနီယကံ,act of censure (tajjanīyakamma),vinaya,,0,0,10
+တိဏဝတ္ထာရက,covering over with grass (tiṇavatthāraka),vinaya,a way of settling a legal question,1,1,3
+တိရစ္ဆာန်,animal,other,"တိရစ္ဆာန်ဘုံ ""the animal realm""",4,4,67
+နက္ခတ်,constellation,other,"lunar mansion; တာရာ ""star""",8,15,35
+ယဒိစ္ဆာနာမ်,arbitrary name (yadicchānāma),grammar,a name given at will; also ယာဒိစ္ဆကနာမ်,0,0,28
+သဗ္ဗနာမ်,pronoun (sabbanāma),grammar,,0,0,9
+နိပါတ်ပုဒ်,particle (nipāta),grammar,,1,2,10
+အာဒေသ,substitute (ādesa),grammar,"အာဒေသ=ကာရိယ: both ""substitute""",0,0,12
+ကတ္တား,agent (kattā),grammar,,0,3,11
+အလယ်ပုဒ်,the middle member,grammar,of a compound,1,1,17
+အနက်မဲ့,has no meaning of its own,grammar,,0,2,19
+မြဲမြံ,firm,other,"ခိုင်မြဲ ""steadfast""; ခိုင်ခံ့ ""strong""",2,2,115
+ကြံ့ခိုင်,sturdy,other,,0,0,60
+ရောင့်ရဲ,content,other,,10,3,66
+တင်းတိမ်,satisfied,other,,5,1,43
+အားရ,well pleased,other,with ရောင့်ရဲ and တင်းတိမ်: well pleased / content / satisfied,11,31,101
+ထက်မြက်,keen,other,"ထက်သော ""sharp""",5,11,52
+ထက်သန်,"keen, eager",other,,4,1,42
+စူးရှ,piercing,other,,1,0,16
+လွန်ကဲ,"surpassing, excessive",other,by the sense,13,12,58
+ရုန့်ရင်း,rough,other,"also ရုန့်ကြမ်း; ကြမ်းတမ်း ""coarse""",1,1,25
+ဟောပြရာသုတ်,the sutta that teaches,other,"""X-ကို ဟောပြရာသုတ်"" = the sutta that teaches X",0,0,94
+ဟောပြရာ,in which … is taught,other,,5,3,111
+အဋ္ဌုပ္ပတ်,origin story (aṭṭhuppatti),other,,3,0,8
+ထန်းပင်,palmyra palm,thing,"ထန်းရွက် palmyra leaf, ထန်းသီး palmyra fruit",0,4,36
+နှမ်း,sesame,thing,နှမ်းစေ့ sesame seed,0,0,49
+တမာ,neem,thing,,6,3,3
+သလွဲ,lead,other,,0,2,21
+ကြေးနီ,copper,other,,1,5,29
+ဖျဉ်,coarse cloth,other,,1,0,12
+ယက်ကန်းသည်,weaver,other,,0,3,14
+ချိန်ခွင်,pair of scales,other,"ချိန်တံ, ချိန်ရိုး ""beam of the scales""",0,0,21
+တူရိယာ,musical instrument,other,,1,0,42
+ကျောင်းတိုက်,monastery,other,,9,7,41
+တံတိုင်း,wall,other,round a place,4,4,13
+တခဏချင်း,at that very moment,other,,0,0,17
+လတ်တလော,"just then, for the time being",other,"by the sense; လောလောဆယ် ""just now""",0,0,11
+အလားတူ,of the same kind,other,,3,5,28
+ထိုထို,this or that,other,တံတံ,6,10,62
+သီဟိုဠ်ကျွန်း,the island of Sīhaḷa,other,"သီဟိုဠ် ""Sīhaḷa""",6,8,55
+တမိလ,Damiḷa,other,the Tamils; also ဒမိဠ,0,0,4
+နေ,sun,other,as a noun,429,462,409
+မိုးတိမ်,rain cloud,other,,9,8,3
+ကပ္ပိယ,allowable (kappiya),vinaya,,2,3,0
+ဧကနိပါတ်,Ekanipāta,books,likewise ဒုကနိပါတ် Dukanipāta … မဟာနိပါတ် Mahānipāta,1,1,15
+ဇာတ်၊ဋီ,ṭīkā on the Jātaka,books,"after the name of a story: ""Mahānipāta, ṭīkā on the Vidhura-jātaka""",3,0,64
+ရက်တက်ရည်,buttermilk,thing,Pāḷi takka,0,0,18
+နို့ဓမ်း,curd,thing,Pāḷi dadhi,3,0,3
+အိုးစရည်း,large jar,thing,,13,2,4
+အဂ္ဂသာဝက,chief disciple (aggasāvaka),person,,4,1,6
+တောင်ဇလပ်,rhododendron,thing,used for Pāḷi tagara,1,1,6
+ထုံးအိုင်,pool,thing,"a natural pool, Pāḷi sobbha",0,2,0
+လှံကန်,heavy rod,thing,"သံလှံကန် ""heavy iron rod""",0,2,1
+ဗုံလုံ,snake gourd,thing,,0,2,1
+သကတ်,own meaning (sakattha),grammar,,0,7,0
+ကရဝေး,wild cinnamon,thing,a tree (Pāḷi takkola),0,1,3
+သထွေး,thahtwe,thing,"a Burmese plant name, a tuber (Pāḷi takkala); unsure",0,0,3
+အစစွာ,at first,phrase,"= အစ–အဦး–၌, not ""thoroughly""",0,1,6
+မျောက်ဥ,yam,thing,,0,0,1
+ပုံးရည်,sour fermented liquid,thing,made from beans,0,0,2
+သခွတ်ပင်,trumpet-flower tree,thing,Pāḷi pāṭalī,3,0,1
+တပ်မက်မှု,attachment,other,တပ်မက်ခြင်း the same,9,2,28
+အထက်ပုဒ်နက်ကြည့်,see the meaning of the word above,phrase,"အောက်ပုဒ်နက်ကြည့် ""see the meaning of the word below""",0,0,87
+တံစည်း,rake,thing,,0,0,4
+ထုပ်လျောက်,tie beam,thing,in a roof,0,0,4
+ပေ,palm-leaf manuscript,other,,509,445,562
+ရှိန်းဂို,asafoetida,thing,,0,0,3
+ခွေးအ,jackal,thing,"မြေခွေး ""fox""; the two together for Pāḷi siṅgāla",4,4,4
+-ချည်း,– all from this place,phrase,alone after a citation: the examples of all meanings are from that place,12,5,62
+ပြယုဂ်,use (payoga),grammar,an instance of use,0,0,3
+မာတိကာ,mātikā,doctrine,"outline, table of contents",10,4,5
+ပန်းညို,tamāla,thing,the tree tamāla; under Pāḷi tālīsa it is another plant: write pannyo there,1,1,12
+လင်းလွန်း,rājāyatana,thing,the tree of the seventh week after the Awakening,1,0,2
+အောင်း,hyena,thing,with an unsure note,8,7,12
+သစ်ဆိမ့်,belleric myrobalan,thing,the tree Terminalia bellirica,0,0,3
+ဖန်ခါး,chebulic myrobalan,thing,the tree Terminalia chebula,0,1,1
+ဆီးဖြူ,emblic myrobalan,thing,,0,2,2
+ယက်မ,crossbeam,thing,in a building,1,0,7
+မိစ္ဆာအယူ,wrong view,doctrine,"for Pāḷi diṭṭhi, micchādiṭṭhi; not ""belief""",3,2,19
+အယူမှား,wrong view,doctrine,,1,4,16
+အမြင်မှား,wrong seeing,doctrine,"next to အယူမှား; alone ""wrong view""",1,0,6
+အမြင်မှန်,right seeing,doctrine,,0,0,5
+ဒုစရိုက်,misconduct,doctrine,ကာယ / ဝစီ / မနော: bodily / verbal / mental misconduct,12,1,0
+ဒုဂ္ဂတိ,bad destination (duggati),doctrine,သုဂတိ good destination,2,0,4
+ဒဠှ,firm,other,,1,0,2
+မျက်မှောက်ဘဝ,the present life,doctrine,for diṭṭhadhamma,4,3,1
+မျက်မှောက်အတ္တဘော,the present existence,doctrine,for diṭṭhadhamma,0,0,0
+ဒိဗ္ဗသောတ,divine ear (dibbasota),doctrine,,2,2,3
+ဒုက္ကဋ်အာပတ်,dukkaṭa offence,vinaya,,3,6,2
+ဒုဗ္ဘာသီအာပတ်,dubbhāsita offence,vinaya,,0,0,0
+နတ်၌ဖြစ်သော,divine,phrase,"word for word ""that arises among devas""; for dibba",0,0,3
+နတ်စည်းစိမ်,divine splendour,other,,2,0,3
+နတ်စင်,deva shrine,thing,"နတ်ကွန်း shrine of a deva; နတ်နန်း deva palace; three together for devakula, devāyatana",0,0,0
+အလှူ,gift,other,for dāna; အလှူပေး give a gift,26,5,10
+ပေးလှူ,give / donate,other,,21,11,28
+အလှူဝတ္ထု,thing given,other,"also လှူဖွယ်ဝတ္ထု ""thing to be donated""",0,0,0
+လှူဖွယ်ဝတ္ထု,thing to be donated,other,,1,0,3
+အလှူခံပုဂ္ဂိုလ်,recipient of the gift,person,အလှူခံ alone: recipient; receive as a gift,5,0,1
+အလှူ့ဒါယကာ,donor,person,,0,0,0
+ဆုံးမ,admonish,other,"for √dam ""train, tame"" too: ဆုံးမ-ယဉ်ကျေးစေ ""admonish / tame""",29,12,13
+ယဉ်ကျေးစေ,tame,other,"ယဉ်ကျေးသော tame, well trained",0,0,0
+နှိပ်ကွပ်,subdue,other,,2,0,3
+ပဲ့ပြင်,correct,other,,2,1,0
+သွန်သင်,instruct,other,,1,0,1
+မကောင်းသဖြင့်,badly,phrase,"gloss of the prefix du-: ""badly done""; ဆင်းရဲသဖြင့် ""with hardship""",0,0,1
+ခဲယဉ်းသဖြင့်,with difficulty,phrase,gloss of the prefix du-,0,0,0
+-နိုင်ခဲသော,hard to …,phrase,"ရနိုင်ခဲသော hard to get, သိနိုင်ခဲသော hard to know",2,2,6
+အခွဲနှင့်တကွ,with a half,measure,"for diyaḍḍha: အခွဲနှင့်တကွ ၂၀၀–၁၅၀–သော ""one hundred less than … with a half, 150""; write ""[the second hundred only] a half: 150""; in short ""one and a half hundred, 150""",0,0,0
+ဒန်ပူ,tooth stick,thing,for dantakaṭṭha; also သွားပွတ်တံ,0,1,1
+တုတ်,stick,thing,"တုတ်သော ""thick""",14,9,29
+တုတ်တံ,stick,thing,,0,2,1
+တုတ်ချောင်း,stick,thing,,0,2,3
+လှံတံ,spear,thing,"also ""staff"" next to တုတ်, for daṇḍa",1,0,10
+တောင်ဝှေး,walking stick,thing,,0,1,3
+အပြစ်ဒဏ်,punishment,other,"ဒဏ် punishment, fine, blow; မင်းဒဏ် punishment by the king",0,2,1
+ပျဉ်ချပ်,board,thing,,7,6,2
+တံခါးစောင့်,doorkeeper,person,also တံခါးမှူး,0,1,0
+တံခါးပေါင်,doorpost,thing,,0,0,4
+ဆီမီးတိုင်,lamp stand,thing,,0,1,3
+မီးရှူး,torch,thing,,1,8,6
+မီးစည်း,bundle of firebrands,thing,,0,0,3
+ထင်း,firewood,thing,,26,3,16
+ကျေးကျွန်,slave,person,for dāsa; ကျွန်မ slave woman; အစေခံ servant,4,1,0
+အမွေဥစ္စာ,inheritance,other,for dāyajja,0,0,0
+အမြိတ်,fringe,thing,for dasā,1,0,1
+ဘွဲ့ဖြူ,fine white cloth (dukūla),thing,,1,2,0
+ပဲခွပ်,adze,thing,,0,0,3
+ယောက်မ,ladle,thing,ဇွန်း spoon,6,5,6
+နုံ့နှေး,dull,other,"နုံ့-နှေး ""dull / slow""; လေးကန် sluggish; for dandha",0,0,3
+လေးကန်,sluggish,other,,0,0,0
+တောင့်ထွာ,cubit and a span,measure,"၁-တောင့်ထွာ, for diyaḍḍhahattha ""one cubit and one span""",1,0,1
+အရပ်မျက်နှာ,direction,other,for disā; quarter,3,1,4
+တူရူအရပ်မျက်နှာ,direction straight ahead,other,,0,0,0
+ကွန့်မြူး,display playfully,other,"for vilāsa, with စံပယ် be elegant, တင့်တယ် be graceful",2,2,1
+ဒမိဠ,Tamil (damiḷa),names,,0,0,9
+နေဇာမြက်,Bermuda grass,thing,a grass (Cynodon dactylon),0,1,9
+တောက်ရပ်ပင်,the lodh tree,thing,"a tree (Pāḷi tirīṭa, lodda)",0,0,4
+ကျည်းပင်,the barringtonia tree,thing,a tree (Pāḷi nicula),3,0,4
+ကြံဟင်းဖြူ,white turpeth,thing,a plant (Pāḷi tivutā),2,0,4
+ပျားတူ,hornet,thing,an insect,0,0,2
+နွယ်သာကီ,oleander,thing,a plant,0,0,1
+ရှားစောင်းလက်ပတ်,aloe,thing,a plant,0,0,2
+မင်းဘောပင်,the fishtail palm,thing,a palm,0,0,1
+ချင်ရွေး,rosary pea,thing,a plant (Abrus); its seeds are used as weights,1,5,1
+ပိန္နဲနွယ်,cockspur thorn,thing,a thorny climbing plant,1,0,3
+မှော်သေး,small duckweed,thing,a water plant,1,0,2
+တံဖျာ,whip,thing,a stick for driving animals,0,0,4
+တင်ကျည်း,truncheon,thing,a short stick for beating,0,0,0
+လက်ရိုက်,hand beater,thing,a stick or mallet held in the hand; not certain,0,0,2
+မှန်ကင်း,standard [?],thing,given beside flag and banner; not certain,0,0,2
+ဆင်သမနွယ်,heart-leaved moonseed,thing,a creeper (Tinospora),0,1,1
+ပိုလ်,pala,thing,a weight of 4 kyats,2,0,2
+တစိတ်,one seit,thing,"စိတ် as a grain measure: seit, a quarter of a tin (basket), 4 pyi",4,5,8
+လိပ်ဆူးရွှေ,yellow barleria,other,Barleria prionitis,0,0,0
+လိပ်ဆူးညို,blue barleria,other,,0,0,0
+ကနဖော့,buffalo spinach,other,Enhydra,0,0,0
+ဝံဘို,pelican,other,also ဝန်ပို,0,0,0
+သင်္ဘောကြက်ဆူ,physic nut,other,Jatropha,0,0,0
+ချေးပင်,marking-nut tree,other,bhallātaka,0,0,0
+ပါဒရက်,gout,other,,0,0,0
+ကျင်စွယ်မွေး,whiskers,other,dāṭhikā,0,0,0
+စောင်ရန်း,fence,thing,railing round a bed or place,0,0,0
+ခရိုး,hedge,thing,fence of thorns or brushwood,0,0,0
+တကူ,felloe,thing,"part of a wheel, nemi",7,1,3
+မုရိုးစည်,small double-headed drum,thing,mutiṅga,0,0,2

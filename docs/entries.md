@@ -1,6 +1,6 @@
 # The dictionary entries
 
-`entries/BOOK.jsonl` holds the entries of one book, one entry on each line, in the order of the book. So far there is one book, `07` (6,774 entries).
+`entries/BOOK.jsonl` holds the entries of one book, one entry on each line, in the order of the book. So far there are four books: `07` (6,774 entries), `08` (6,366 entries), `09` (6,535 entries) and `10` (7,084 entries).
 
 The entries are made by a program from the page text in `text/` and the corrections in `corrections/`. Do not edit them by hand. To change something, add a correction.
 
@@ -40,6 +40,7 @@ The entries are made by a program from the page text in `text/` and the correcti
 | `body` | the rest of the entry, in blocks |
 | `printed_page` | page number in the book |
 | `start`, `end` | first and last line: scan page, strip, line, as in `text/` |
+| `appendix` | `true` if the entry stands in the additions at the end of the book (in book 08 from printed page 779), not in the main part. A word can stand in both |
 | `corrected` | the corrections used in this entry |
 | `notes` | mistakes and odd spellings that are really in the print |
 | `flags` | anything else unusual about the entry |

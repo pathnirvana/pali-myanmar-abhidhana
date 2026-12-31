@@ -1,0 +1,235 @@
+scan_page,strip,line,kind,old,new,reason,who
+53,L3,6,book,"(၁), (၂) တို့လည်း ကြည့်။",(၁)လည်း ကြည့်။,"printed list of corrections (page 1, column ပ, line 20)",Claude
+53,R1,7,book,(၃) ကြည့်။,(၂) ကြည့်။,"printed list of corrections (page 1, column ဒု, line 7)",Claude
+53,R3,5,book,တမ္မယ (ခ) ကြည့်။,တမ္မယ (၁) ကြည့်။,"printed list of corrections (page 1, column ဒု, line 18)",Claude
+55,R3,4,misread,ဒွဲကာလိက,ဒွိကာလိက,"the sign above is a circle broken on the left (ိ), not the slanting stroke of ဲ",Claude
+56,R3,5,misread,ဂဏ္ဍိ,ဂဏ္ဌိ,the lower letter is the same ဌ as in 73:R2:10 and unlike ဍ in ပဏ္ဍိတ; the same misreading stands in 56:R3:6 (သမ္ဗန္ဓစိန္တာ၊ဂဏ္ဍိ),Claude
+56,R3,6,misread,ဂဏ္ဍိ,ဂဏ္ဌိ,"the lower letter is ဌ, as in the line above",Claude
+58,L1,12,misread,၁၂၆,၁၅၆,the scan has ၅,Claude
+63,R1,4,book,[တံအဂ္ဃနက+,[တံအဂ္ဃနကာ+,"printed list of corrections (page 11, column ဒု, line 4)",Claude
+70,L3,1,book,[တံသဒိသ+,[တံသဒိသာ+,"printed list of corrections (page 18, column ပ, line 23)",Claude
+70,R2,5,book,(၂),(တိ) (၂),"printed list of corrections (page 18, column ဒု, line 16)",Claude
+70,R2,9,book,(၂),(တိ) (၂),"printed list of corrections (page 18, column ဒု, line 20)",Claude
+71,R2,1,book,(န),(တိ),"printed list of corrections (page 19, column ဒု, line 11)",Claude
+71,R2,2,book,(တိ) (၂),(၂),"printed list of corrections (page 19, column ဒု, line 12)",Claude
+74,R2,8,book,တကယတိ,တကီယတိ,"printed list of corrections (page 22, column ဒု, line 19)",Claude
+76,R2,13,book,တွေးဆ -,တွေးဆ - ၍ယူ,"printed list of corrections (page 24, column ဒု, line 20)",Claude
+77,L2,6,book,(တိ),(န),"printed list of corrections (page 25, column ပ, line 17)",Claude
+77,L3,6,book,ရက်တက်ရည် - နို့ဓမ်း -,"ရက်တက်ရည်, နို့ဓမ်း -","printed list of corrections (page 25, column ပ, line 28)",Claude
+77,L3,7,book,ရက်တက် - နို့ဓမ်း -,"ရက်တက်ရည်, နို့ဓမ်း -","printed list of corrections (page 25, column ပ, line 29)",Claude
+77,R1,1,book,"အမြင်မှား, အယူမှား။",- အမြင်မှား - အယူမှား။,"printed list of corrections (page 25, column ဒု, line 1)",Claude
+77,R1,9,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+81,L1,9,misread,ဎန (န) [တက္က⟨၁⟩+ဝ,ဍ္ဎန (န) [တက္က⟨၁⟩+ဝဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+81,L1,11,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+81,L1,12,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+82,L2,9,misread,တက္ၑဇိရ,တက္ၑၐိရ,"the letter is ဂ-shaped with a dot, the same ၐ as in ၐိလာ at 81:R3:6",Claude
+84,L1,3,book,ရေသကျည်း,(၁) ရေသကျည်း,"printed list of corrections (page 32, column ပ, line 3)",Claude
+84,L1,4,book,ဆူးခေါင်းနက်–,ပင်။ (၂) ဆူးခေါင်းနက်,"printed list of corrections (page 32, column ပ, line 4)",Claude
+90,L1,2,book,တဂ္ဂတိက (၃),တဂ္ဂတိက,"printed list of corrections (page 38, column ပ, line 2)",Claude
+90,R3,3,misread,တပ္ပဗ္ဘံာရော,တပ္ပဗ္ဘာရော,"the mark above is a small slanting speck, not the round ring of ံ",Claude
+101,R3,13,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+102,R2,2,book,(ထီ),(ပု၊ထီ),"printed list of corrections (page 50, column ဒု, line 17)",Claude
+107,R3,9,book,(ပု),(တိ),"printed list of corrections (page 55, column ဒု, line 31)",Claude
+109,R3,7,book,တဇ္ဇေန္တ⟨၁⟩-ကြည့်။,တဇ္ဇေန္တ⟨၁⟩နှင့် ယှဉ်ကြည့်။,"printed list of corrections (page 57, column ဒု, line 29)",Claude
+110,L1,3,misread,ဉံ,ဥံ,ဉ was written for ဥ,Claude
+110,L3,7,book,(န),(တိ),"printed list of corrections (page 58, column ပ, line 27)",Claude
+116,L1,3,misread,စပက,စၑက,"the letter has a dot inside: ၑ, not ပ",Claude
+118,L3,9,misread,ဎု,ဍ္ဎု,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+123,R2,3,misread,တၖၐ္ဏါ,တၖၑ္ဏါ,"the letter is ပ-shaped with a dot: ၑ, not ၐ; a hyphen at the line end stands before သံ, so သံ is separate",Claude
+128,R3,1,misread,ဂုဏ္ဍိတ,ဂုဏ္ဌိတ,"the lower letter is ဌ, as in the etymology",Claude
+128,R3,2,misread,ဂုဏ္ဍိတ,ဂုဏ္ဌိတ,"the lower letter is the same ဌ as in 128:R3:6 and unlike ဍ in ပဏ္ဍိတ; the headword at 128:R3:1 has the same misreading (ဂုဏ္ဍိတ, print ဂုဏ္ဌိတ)",Claude
+128,R3,6,misread,ဏ္ဍိ,ဏ္ဌိ,the scan has ဂုဏ္ဌိ,Claude
+140,L2,4,misread,ဍ္ဎ,ဠှ,the scan has ဒဠှဗ,Claude
+145,L1,4,misread,ဎ (ဒ္ဓ) ကီ (ပု) [တဏှာ+ဝ,ဍ္ဎ (ဒ္ဓ) ကီ (ပု) [တဏှာ+ဝဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+145,L1,5,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+153,R2,1,book,(န),(ပု၊န),"printed list of corrections (page 101, column ဒု, line 13)",Claude
+155,R3,12,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+156,L1,1,misread,ဎီ,ဍ္ဎီ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+158,R1,12,misread,လုဉ္ဆိ,လုဉ္စိ,the lower letter is blotted but narrow like စ; a second reader sees the same,Claude
+161,L1,4,misread,သုတ္က,သုတ္တ,the left part of the lower letter is a closed ring: တ,Claude
+168,L1,5,book,တတိဘာဏဝါ-,တတိယဘာဏဝါ-,"printed list of corrections (page 116, column ပ, line 5)",Claude
+176,L1,4,book,တော-လောပါဘာဝေါ,လောပါဘာဝေါ,"printed list of corrections (page 124, column ပ, line 4)",Claude
+176,L1,10,misread,ဋံ,ဍံ,the scan has ဍံသနံ,Claude
+176,R1,10,misread,ဎာ,ဍ္ဎာ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+188,R2,9,misread,ဎုန = အနုကဎု,ဍ္ဎန = အနုကဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+189,L3,2,misread,ဎုန = အနုကဎု,ဍ္ဎန = အနုကဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+189,L3,7,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+189,L3,8,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+189,R1,3,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+189,R1,7,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+189,R1,8,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+189,R1,11,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+189,R3,9,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+190,R3,6,book,တထ+အာဂဒ,တထ+အဂဒ,"printed list of corrections (page 138, column ဒု, line 31)",Claude
+192,R3,5,book,တထ+အာဂဒ,တထ+အဂဒ,"printed list of corrections (page 140, column ဒု, line 29)",Claude
+203,R2,3,misread,ဏှ,ဏ္ဌ,the scan has နိဂဏ္ဌဿ,Claude
+208,L3,2,book,(တိ),(ပု),"printed list of corrections (page 156, column ပ, line 30)",Claude
+211,L2,10,misread,ဎုက (တိ) [တ+အဎု,ဍ္ဎက (တိ) [တ+အဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+211,L2,12,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+219,L3,1,book,+အနုပဿန],+အနုပဿနာ],"printed list of corrections (page 167, column ပ, line 21)",Claude
+220,R1,10,book,[တဒနုဝတ္တိ+,[တဒနုဝတ္တီ+,"printed list of corrections (page 168, column ဒု, line 10)",Claude
+223,L3,2,misread,ဝန္တုံ,ဝန္တု,"only a speck over န, no ring; a second reader sees the same",Claude
+235,L1,8,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+243,R1,10,misread, တွာ,တွာ,no space inside the word,Claude
+246,R2,9,misread,တက္ကနက်,တကွနက်,"the scan has the triangle ွ below က, not a second က",Claude
+251,L1,7,book,[တနုက+,[တနုကာ+,"printed list of corrections (page 199, column ပ, line 7)",Claude
+251,L3,4,misread,ဎိကာ (ထီ) [ တနုကာ + မိ,ဍ္ဎိကာ (ထီ) [ တနုကာ + မိဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+251,L3,7,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+251,L3,10,misread,ဎိကာ ဝုစ္စတိ။ တနုကမိ,ဍ္ဎိကာ ဝုစ္စတိ။ တနုကမိဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+251,L3,11,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+251,R1,1,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+257,L3,9,book,(တိ),(န),"printed list of corrections (page 205, column ပ, line 33)",Claude
+270,R2,8,book,တပဿီ⟨၂⟩ (ခ),တပဿီ⟨၁⟩ (၆),"printed list of corrections (page 218, column ဒု, line 19)",Claude
+271,L2,2,book,(၁) (င),(၂),"printed list of corrections (page 219, column ပ, line 13)",Claude
+277,L3,1,book,အကျင့်–သီလ–,"အကျင့်, သီလ","printed list of corrections (page 225, column ပ, line 23)",Claude
+277,L3,4,book,အကျင့် – သီလ – နှင့်,"အကျင့်, သီလနှင့်","printed list of corrections (page 225, column ပ, line 26)",Claude
+280,R2,2,book,တပတိ,တပေတိ,"printed list of corrections (page 228, column ဒု, line 13)",Claude
+284,R1,3,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+301,L2,1,misread,တဗ္ဗဟုလဝုတ္တိနံယ,တဗ္ဗဟုလဝုတ္တိနယ,"only a flat speck over န, no ring; a second reader sees the same",Claude
+303,R3,3,book,(တိ) (၂),(၂),"printed list of corrections (page 251, column ဒု, line 22)",Claude
+304,L1,10,misread,တဗ္ဗိပရီတောကိ ဝက္တဗ္ဗေတိ,တဗ္ဗိပရီတောတိ ဝတ္တဗ္ဗေတိ,both are တ with a thin crack at the bottom of the left ring; real က is wide open there,Claude
+309,L2,4,misread,ဃု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+312,R3,4,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+316,R1,6,book,တမဿိနိ,တမဿိနီ,"printed list of corrections (page 264, column ဒု, line 6)",Claude
+319,L3,5,book,နီသော အဆင်း။,(၁) နီသော အဆင်း။,"printed list of corrections (page 267, column ပ, line 25)",Claude
+319,L3,11,book,တမ္ဗပဏ္ဏိ⟨၁⟩,တမ္ဗပဏ္ဏိ,"printed list of corrections (page 267, column ပ, line 31)",Claude
+320,R1,10,book,E. S.,E. S. D.,"printed list of corrections (page 268, column ဒု, line 10)",Claude
+320,R3,7,book,[တမ္ဗ+စူဠ။,[တမ္ဗာ+စူဠာ။,"printed list of corrections (page 268, column ဒု, line 30)",Claude
+322,R1,7,misread,ပဆဝိယံ,ပထဝိယံ,ထ with a break in the left ring; the small lower loop of ဆ is not there,Claude
+328,L3,1,book,(ပု),(ပု၊ထီ),"printed list of corrections (page 276, column ပ, line 24)",Claude
+342,R3,12,misread,(၈၀-ဏ),,"the printer's sheet mark at the foot of the page, not text of the dictionary",Claude
+344,R2,4,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+348,R3,5,book,[တရုဏ+,[တရုဏာ+,"printed list of corrections (page 296, column ဒု, line 27)",Claude
+351,L2,9,misread,ဟရုဏဝစ္ဆာ,တရုဏဝစ္ဆာ,တ with a break at the top of the left ring; broken in the print: the gap is too small for the letter we read; compared with the same letters near by,Claude
+352,L3,7,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+360,R2,10,misread,ဎေ,ဍ္ဎေ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+363,L2,13,misread,တ▢ီလ,တဿီလ,"the letter is half worn away; the rest fits ဿ, and တဿီလ is the next entry; checked by a second reader",Claude
+369,L3,1,misread,တာဒိဘာဝသဏ္ဍိတ (တိ) [တာဒိဘာဝ+သဏ္ဍိ-,တာဒိဘာဝသဏ္ဌိတ (တိ) [တာဒိဘာဝ+သဏ္ဌိ-,"the lower letter is ဌ in both words, same shape as in the example (369:L3:5); ္ဍ looks different (444:R2:7)",Claude
+369,L3,5,misread,ဏ္ဍိ,ဏ္ဌိ,the scan has သဏ္ဌိ,Claude
+375,L2,7,misread,ရွှံမုန်းသော,ရွံမုန်းသော,plain triangle without the long foot to the left that ွှ has in ရွှေ,Claude
+382,L1,2,misread,မိမ္ဗဒုတွစော်,မိမၖဒုတွစော်,"below မ stands the sign ၖ, same shape as in ဝၖဏ (324:R3:2), not ္ဗ",Claude
+387,R2,10,misread,ဎို,ဍ္ဎို,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+388,R2,6,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+392,L2,1,misread,တာရကိဘ,တာရကိတ,တ with a small break in the left ring; broken in the print: the gap is too small for the letter we read; compared with the same letters near by,Claude
+392,L3,1,misread,တာရင်္ကိဘ,တာရင်္ကိတ,တ with a small break in the left ring; broken in the print: the gap is too small for the letter we read; compared with the same letters near by,Claude
+392,R3,7,misread,ဘာရယတံ,တာရယတံ,တ with small breaks in the left ring; broken in the print: the gap is too small for the letter we read; compared with the same letters near by,Claude
+394,L2,1,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+394,L2,2,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+394,L2,5,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+394,L3,13,misread,ငုစ္စန္တိ,ဝုစ္စန္တိ,a worn ဝ with a gap on the right; the phrase is တာရာ ဝုစ္စန္တိ,Claude
+402,L2,9,misread,ဘာလပဏ္ဏဿ,တာလပဏ္ဏဿ,တ with a small break in the left ring; broken in the print: the gap is too small for the letter we read; compared with the same letters near by,Claude
+404,L2,1,misread,ပဘ္တိကာ,ပတ္တိကာ,တ with a hair-thin break in the left ring; broken in the print: the gap is too small for the letter we read; compared with the same letters near by,Claude
+408,R2,4,misread,၁ဇိရ။,ဝဇိရ။,ဝ with a small break on the left; the gap is much smaller than in a real ၁,Claude
+409,R3,8,book,တရုဏတာလဋ္ဌိကူပက-ကြည့်။,နာတိပရိဏတာနံ သဇလကာနံ အဂ္ဂတော ဆိန္နာနံ တာလသလာဋုကာနံ ဝိဝရာနိ။ ဝိသုဒ္ဓိ၊ဋီ၊၁။၄၄၂။,"printed list of corrections (page 357, column ဒု, line 33)",Claude
+412,L2,12,misread,ဋ,ဍ,the scan has သောဍ,Claude
+417,R2,1,misread,[ဘာဝကာလိက,[တာဝကာလိက,တ with a small break in the left ring; broken in the print: the gap is too small for the letter we read; compared with the same letters near by,Claude
+424,R2,8,book,ကာလရှိသော၊,ကာလရှိသော အသီး၊,"printed list of corrections (page 372, column ဒု, line 21)",Claude
+429,R1,1,misread,ဎာ,ဍ္ဎာ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+433,R2,5,book,(န),(ပု),"printed list of corrections (page 381, column ဒု, line 12)",Claude
+434,L3,11,book,သုံးသောင်း၊ ၃၀၀၀၀,သုံးထောင်၊ ၃၀၀၀,"printed list of corrections (page 382, column ပ, line 35)",Claude
+434,R1,10,misread,ဍ္ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+437,L3,6,misread,တိံသပိဓ,တိံသဝိဓ,ဝ with a small break at the top; ပ in (ပု) of the same line is wide open,Claude
+444,R3,5,misread,ရွှံရှာဖွယ်,ရွံရှာဖွယ်,"no long foot to the left as in ရွှေ; only a small stray tick beside the triangle. The other ရွှံရှာ of this entry (444:R3:6, R3:7 twice, R3:8, R3:9) look the same: ရွံ",Claude
+444,R3,6,misread,ရွှံရှာ,ရွံရှာ,"only the triangle ွ stands under ရ, no ှ",Claude
+444,R3,7,misread,"ရွှံရှာဖွယ်မရှိ, စက်ဆုပ်ရွှံရှာ","ရွံရှာဖွယ်မရှိ, စက်ဆုပ်ရွံရှာ","only the triangle ွ stands under ရ, no ှ",Claude
+444,R3,8,misread,ရွှံရှာ,ရွံရှာ,"only the triangle ွ stands under ရ, no ှ",Claude
+444,R3,9,misread,ရွှံရှာ,ရွံရှာ,"only the triangle ွ stands under ရ, no ှ",Claude
+452,L3,10,book,(ပု),(တိ),"printed list of corrections (page 400, column ပ, line 33)",Claude
+455,R2,8,book,[တိကိစ္ဆ+,[တိကိစ္ဆာ+,"printed list of corrections (page 403, column ဒု, line 20)",Claude
+465,R2,4,misread,တီက္မဏ,တီက္ၑဏ,"the letter below က is an open ပ shape with a free dot inside (ၑ), not မ; the other တီက္ၑဏ entries have the same word",Claude
+467,R1,5,book,(န),(ပု),"printed list of corrections (page 415, column ဒု, line 5)",Claude
+471,R2,2,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+471,R2,3,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+471,R2,7,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+479,R2,7,book,ဝိနာသော၊,ဝိနာသော,"printed list of corrections (page 427, column ဒု, line 16)",Claude
+488,L3,7,misread,ဎို,ဍ္ဎို,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+499,R2,10,misread,ဝိမွမေဒိနီ,ဝိၑွမေဒိနီ,"the letter is an open ပ shape with a free dot (ၑ), unlike the မ of မေ beside it; not ၐ, which has the ဂ shape (Viśva would need ၐ)",Claude
+505,R1,5,misread,ဏု,ဏ္ဋ,the scan has ကဏ္ဋကေန,Claude
+510,R1,4,misread,သာရှဲသည်၏,သာရှိသည်၏,"the sign above is the lower half of a broken ring (ိ), not the slanting stroke ဲ",Claude
+522,L2,5,misread,ဘိတ္ထာယတန,တိတ္ထာယတန,"a တ with a small break in its left ring; a real ဘ (489:L3:4, 590:L1:7) has a much wider opening",Claude
+530,L3,2,misread,တိတ္ထိဘို့၏,တိတ္ထိတို့၏,"a တ with a tiny break in the thin left ring, not ဘ",Claude
+538,R3,15,book,(င),(န) (င),"printed list of corrections (page 486, column ဒု, line 34)",Claude
+539,L2,14,book,(င),(န) (င),"printed list of corrections (page 487, column ပ, line 25)",Claude
+539,L3,7,misread,ဝဏ္ဏာ-ပုဒ်,ဝဏ္ဏ ၁-ပုဒ်,"a gap and then the figure ၁ (both ends slanted, unlike ာ in the same line); ""၁-ပုဒ် ကျေ"" is the usual phrase of the book",Claude
+540,L2,9,misread, တွာ,တွာ,no space inside the word,Claude
+546,L1,7,book,+ပရိခ။,+ပရိခါ။,"printed list of corrections (page 494, column ပ, line 7)",Claude
+573,R2,3,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+576,R3,9,misread,"ကိုယ့်,စိတ်၏","ကိုယ်,စိတ်၏","no dot under ယ်; after the comma is a small speck, smaller than the dot of ကျင့် in the same line",Claude
+581,R2,2,misread,သိ▢းဆည်း,သိမ်းဆည်း,only the foot of မ is left and ် is worn away; no other word fits,Claude
+582,L3,2,misread,တိင်္ယျက်,တိရ်္ယျက်,"the sign above ယ is the small ရ with a loop, the same as in တိရ်္ယျက် at 575:L2:7",Claude
+587,L1,1,misread,ပုရိတ္ထ်-,ပုရိတ္ထိ-,"the sign above is a ring ိ broken on the right, larger and rounder than ်; ပုရိတ္ထိမ is itself a misprint for ပုရတ္ထိမ; the part is Pāḷi, so its kind should also change",Claude
+594,R2,1,book,(ပု),(န),"printed list of corrections (page 542, column ဒု, line 13)",Claude
+598,L2,1,book,(န),(တိ),"printed list of corrections (page 546, column ပ, line 13)",Claude
+607,R1,6,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+607,R2,3,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+607,R2,5,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+611,R2,12,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+612,R1,6,book,[တိဝိဓ+,[တိဝိဓာ+,"printed list of corrections (page 560, column ဒု, line 6)",Claude
+622,R3,11,misread,မဟာဂို,မဟာဝိ,a damaged ဝ with ိ: the ring is broken at the bottom and has a thin tail; there is no separate ု as in a real ဂို (73:R2:7); the word goes on ဟာရ,Claude
+643,L3,1,book,(န),(န၊ထီ),"printed list of corrections (page 591, column ပ, line 25)",Claude
+647,L3,6,misread,(၁),(ခ),"the letter has the inner hook at the lower left, the same shape as (ခ) at 647:L3:3; a (၁) at 628:L3:9 has no hook",Claude
+650,L3,7,misread,ညွှန်ကင်း,ညွန်ကင်း,"only the triangle ွ stands under ည, as in ညွန် at 250:L3:11; ညွှန်း at 63:L3:4 has an extra stroke for ှ",Claude
+653,R3,10,misread,ကဏ▢ကော,ကဏ္ဋကော,"the small sign under ဏ is a blotted ဋ, the same size and place as in ကဏ္ဋက at 125:L2:7",Claude
+672,R3,11,book,(ပု),(တိ),"printed list of corrections (page 620, column ဒု, line 34)",Claude
+675,L1,6,misread, တွာ,တွာ,no space inside the word,Claude
+675,L3,6,book,တီရေတိ,တုလေတိ,"printed list of corrections (page 623, column ပ, line 31)",Claude
+675,R1,4,book,တီရေတိ,တုလေတိ,"printed list of corrections (page 623, column ဒု, line 4)",Claude
+675,R1,5,book,(ခ) တီရေတိ,(ခ) တုလေတိ,"printed list of corrections (page 623, column ဒု, line 5)",Claude
+675,R1,5,book,(၂) တီရေတိ,(၂) တုလေတိ,"printed list of corrections (page 623, column ဒု, line 5)",Claude
+680,L2,3,book,၂၆၀။,၂၆၀။ (၄) (က) လည်း ကြည့်။,"printed list of corrections (page 628, column ပ, line 15)",Claude
+682,L1,7,book,(ဂ),(ဃ),"printed list of corrections (page 630, column ပ, line 7)",Claude
+702,R1,3,misread,တေဇေန္တေဂ,တေဇေန္တော,"the last sign is a ာ with a thin stray line at its left, not a ဂ or န; the source (TPR, Th-a-i 64:2) reads ñāṇapharasuṃ tejento",Claude
+706,L1,2,misread,စျာန်,ဈာန်,the letter looks the same as ဈ in ဈာန် at 98:R3:3; only our coding differs; also 706:L1:7 and other lines,Claude
+706,L1,7,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+706,L1,12,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+706,L2,3,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+707,L1,2,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+707,L1,8,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+707,R3,5,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+708,L1,8,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+710,R1,3,book,ဇနီး၏ ဗိဿဏိုးနတ်,သိဝနတ်၏ ဇနီး,"printed list of corrections (page 658, column ဒု, line 3)",Claude
+710,R3,4,book,နာမမင်း,နာဂမင်း,"printed list of corrections (page 658, column ဒု, line 24)",Claude
+710,R3,7,misread,ဂံသ,ဝံသ,a ring with only a small break at the bottom: a damaged ဝ; a real ဂ has a wide opening; the same at 728:L1:10 ဒီပဂံသ,Claude
+713,R2,7,book,[တေပိဋက⟨၁⟩,[တေပိဋက⟨၂⟩,"printed list of corrections (page 661, column ဒု, line 20)",Claude
+714,R3,12,book,ကယံ,အယံ,"printed list of corrections (page 662, column ဒု, line 34)",Claude
+724,L2,2,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+728,L1,10,misread,ဒီပဂံသ,ဒီပဝံသ,a damaged ဝ with a small break at the bottom,Claude
+728,R1,5,book,(၃),(ပု) (၃),"printed list of corrections (page 676, column ဒု, line 5)",Claude
+728,R2,4,book,(၃),(ပု) (၃),"printed list of corrections (page 676, column ဒု, line 16)",Claude
+730,R1,6,misread,ညွှန်,ညွန်,"only the triangle ွ stands under ည, no ှ; compare ညွန် at 250:L3:11",Claude
+730,R1,7,misread,နယ်ညွှန်,နယ်ညွန်,"same number, second place: no ှ in the scan",Claude
+730,R1,7,misread,သောညွှန်,သောညွန်,"same number, third place: no ှ in the scan",Claude
+735,R3,3,misread,ဏှေ,ဏ္ဌေ,the scan has သဏ္ဌေ,Claude
+735,R3,5,misread,ဏှိ,ဏ္ဌိ,the scan has သဏ္ဌိ,Claude
+740,R1,1,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+740,R2,8,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+741,R1,9,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+745,R3,11,misread,ကဏ▢ကော,ကဏ္ဋကော,"the small sign under ဏ is a blotted ဋ, as in 653:R3:10 and 125:L2:7",Claude
+759,L2,8,misread,ဉံ,ဥံ,ဉ was written for ဥ,Claude
+760,L2,1,misread,ဉံ,ဥံ,ဉ was written for ဥ,Claude
+765,R3,5,misread, တွာ,တွာ,no space inside the word,Claude
+767,L3,4,book,‘လက္ခဏာ’,‘လက္ခဏာ’ရှိသော,"printed list of corrections (page 715, column ပ, line 28)",Claude
+767,R2,1,book,[ထဒ္ဓ+,[ထဒ္ဓါ+,"printed list of corrections (page 715, column ဒု, line 14)",Claude
+768,R2,1,book,[ထဒ္ဓလူခ+,[ထဒ္ဓလူခါ+,"printed list of corrections (page 716, column ဒု, line 14)",Claude
+771,L1,7,book,(ပု၊န),(တိ),"printed list of corrections (page 719, column ပ, line 7)",Claude
+773,L1,2,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+773,L2,9,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+774,R2,8,misread,ဃု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+777,R1,3,misread,ဏ္ဟိ,ဏ္ဌိ,the scan has ဏ္ဌ,Claude
+777,R1,5,misread,ဏ္ဟိ,ဏ္ဌိ,the scan has ဏ္ဌ,Claude
+782,R3,9,misread,နိဓေသိ ံ,နိဓေသိံ,no space before ံ; the scan has it over the letter,Claude
+783,L1,1,misread,နိဓေသိ ံ,နိဓေသိံ,no space before ံ; the scan has it over the letter,Claude
+783,L2,4,misread,အလဘိ ံ,အလဘိံ,no space before ံ; the scan has it over the letter,Claude
+784,R1,10,misread,ထလသ္မိ ံ,ထလသ္မိံ,no space before ံ; the scan has it over the letter,Claude
+785,L1,1,misread,ဥဋ္ဌဟိ ံသု,ဥဋ္ဌဟိံသု,no space before ံ; the scan has it over the letter,Claude
+810,L2,3,misread,စျာန်,ဈာန်,"same shape as the letter ဈ in ဈာန် at 114:R2:2; the print makes no difference, so it is ဈ",Claude
+827,L2,11,misread,သြ,ဩ,သြ was written for ဩ,Claude
+828,L1,6,misread,သြ,ဩ,သြ was written for ဩ,Claude
+832,R3,11,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+846,R3,5,misread,သမန္တံတော,သမန္တတော,"over န္တ is only a small uneven speck touching the letter height; the real niggahīta over ဝံ in the same line is a full ring, larger and higher",Claude
+852,R2,3,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+855,R1,4,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+855,R1,6,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+885,L1,5,misread,ဎေ,ဍ္ဎေ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+888,L1,2,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
+888,L2,1,misread,၁▢၈,၁၀၈,"the middle figure is a ring with a small break at the right, a damaged ၀; so မ၊ဋ္ဌ၊၁။၁၀၈၊ and ၁၃၄။ on the next line, one citation with two pages",Claude

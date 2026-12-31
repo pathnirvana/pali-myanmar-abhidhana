@@ -1,0 +1,219 @@
+scan_page,strip,line,kind,old,new,reason,who
+65,R2,3,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+70,L1,7,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+79,R3,9,misread,ဏာဟီ-သံ,ဏာရ်္ဟ-သံ,"the sign over ဟ is open at the right: the r-sign, as in ဒရ်္ပ (180:L2:9), not ီ; Sanskrit dakṣiṇārha",Claude
+110,R1,1,misread,ဎို,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+121,R2,3,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+123,R1,3,misread,ဂနာမြစ်,ၐနာမြစ်,there is a dot inside the letter: ၐ; the word is ကရိၐနာ (Krishna),Claude
+130,L1,6,misread,ပါဏိဂိဝ,ပါဏိၐိဝ,there is a dot inside the letter: ၐ; the word is ၐိဝ (Śiva),Claude
+147,R1,4,misread,ဉံ။ ဉံ,ဥံ။ ဥံ,ဉ was written for ဥ,Claude
+148,R3,7,misread,ဉံ,ဥံ,ဉ was written for ဥ,Claude
+154,L2,4,misread,ဍ္ဎ,ဠှ,the scan has ဒဒ္ဒဠှ,Claude
+154,R1,5,misread,ဍ္ဎမာ,ဠှမာ,the scan has ဒဒ္ဒဠှ,Claude
+154,R1,7,misread,ဍ္ဎ,ဠှ,the scan has ဒဒ္ဒဠှ,Claude
+155,L1,6,misread,ဃိုံ,ဍ္ဎိံ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+159,L3,7,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+160,L1,4,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+178,L3,6,misread,မန္ဒဇက္တိ,မန္ဒၐက္တိ,"the letter is ၐ (open at the bottom, dot inside), not ဇ",Claude
+181,R2,6,misread,ဍ္ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+185,R3,5,misread,ဒဗ္ဗိ ဉ္စ,ဒဗ္ဗိဉ္စ,only our typing had a space inside the word,Claude
+202,L1,10,misread,၂၈၇ ဂ။,၂၈၇ ၈။,"the same shape as the digit ၈ in ၂၈၇; pages 287-8, the hyphen is lost in the print",Claude
+202,R2,2,misread,ဒယတော-သံ,ဒယတေ-သံ,"the last letter is one broken တ, as wide as ယ beside it; there is no ာ",Claude
+213,R2,9,misread,ဒလိဒ္ဒါနံ,ဒလိဒ္ဒါနိ,the sign over န is a ိ broken at the left; it is larger than the dot ံ,Claude
+214,L2,2,misread,ကရ်္ၐက,ကရ်္ၑက,the letter is open at the top with a dot: ၑ,Claude
+217,R2,7,misread,ဎ (တိ) [ဒဝဍာဟ + ဒ,ဍ္ဎ (တိ) [ဒဝဍာဟ + ဒဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+217,R2,9,misread,ဎေ,ဍ္ဎေ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+235,L1,8,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+236,R1,2,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+238,L1,4,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+238,L1,5,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+238,L1,11,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+238,L2,2,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+238,L2,3,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+238,L2,4,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+238,L2,6,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+238,L2,8,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+240,L2,3,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+240,R2,4,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+240,R3,5,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+243,R2,3,misread,ဒသမိ,ဒသမီ,"a thin line is seen inside the round sign: ီ, as in ထီ on the line above",Claude
+265,L1,2,misread,(ဂ),(၈),"၈ and ဂ look the same in this print; (က) follows on the next line, so it is the figure ၈, as in the entry it points to",Claude
+265,R2,15,misread,"(ဂ), (က)","(၈), (က)","letter ဂ and digit ၈ have the same shape in print; 266:R1:2 has the same reference, read as (၈),(က)",Claude
+275,R3,4,misread,ဎေ,ဍ္ဎေ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+276,R1,8,misread,ကြောငဲး,ကြောင်း,"the mark is the curved lower part of a worn ်, not the long straight stroke of ဲ",Claude
+282,L1,1,misread,၁၆၀.၁,၁၆၀-၁,"short mark at mid height, same as the small hyphen elsewhere (355:L3:13); page range 160-1",Claude
+290,L1,4,misread,ဉံ,ဥံ,ဉ was written for ဥ,Claude
+291,R3,11,misread,ဎံ,ဍ္ဎံ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+299,L1,5,misread,ယျာတ၊,ယျာထ၊,the right bowl is closed like ထ (only a hairline break); real တ has a wider gap,Claude
+301,R1,8,misread,ဎာ,ဍ္ဎာ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+305,R1,8,misread,ဒဟဟိ,ဒဟတိ,last letter is a worn တ: the opening is wider than in the real ဟ before it and its left tip is cut off; the i-sign is broken too,Claude
+306,L3,9,misread,ကြမ်း▢မ်း,ကြမ်းတမ်း,damaged letter; the middle stroke and right arch that remain fit တ,Claude
+307,L3,8,misread,မလွှဘ်,မလွှတ်,"worn တ, left side broken away; opening larger than in real ဘ",Claude
+308,R3,5,misread,ဏ္ဟေ,ဏ္ဌေ,the scan has ဂဏ္ဌေ,Claude
+309,L3,2,misread,ဉ တ္တိ,ဉတ္တိ,only our typing had a space inside the word,Claude
+311,L2,13,misread,တော်ဘို့၌,တော်တို့၌,"worn တ: only a tiny break at the left, real ဘ is much wider open",Claude
+311,L3,5,misread,အာရောပိဘဿ,အာရောပိတဿ,worn တ: only a tiny break at the left,Claude
+319,L1,11,misread,တရိုဘသေ,တရိုတသေ,worn တ: the opening is smaller than in real ဘ,Claude
+319,R3,6,misread,ငဇိရ,ဝဇိရ,"worn ဝ: the circle has only a small break at the right, real င is wider open",Claude
+320,L1,9,misread,သော,သာ,the scan has ဧသာ,Claude
+328,R1,8,misread,ဝိရဘီ,ဝိရတီ,worn တ: only a tiny break at the left,Claude
+333,R1,14,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+335,L2,9,misread,ပျက်ကွကဲ,ပျက်ကွက်,"the mark is the curved lower part of a worn ်, not ဲ",Claude
+339,L3,10,misread,မဟုဘ်ပဲ,မဟုတ်ပဲ,worn တ: the opening is smaller than in real ဘ,Claude
+345,L3,1,misread,အလှူ့ ရှင်,အလှူ့ရှင်,only our typing had a space inside the word,Claude
+348,L2,6,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+354,L2,3,misread,လိုက်ဘတ်,လိုက်တတ်,worn တ: only a tiny break at the left,Claude
+355,L3,13,misread,ဖြစ်ဘတ်၏,ဖြစ်တတ်၏,"worn တ, left side broken away; opening larger than in real ဘ",Claude
+355,R3,6,misread,ယမခင်း၏,ယမမင်း၏,"worn မ: right upright and lower loop are those of မ, only the left upright is lost; ခ would have an arch on top",Claude
+357,R3,1,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+363,R2,2,misread,ရှင်မှဘပါး,ရှင်မှတပါး,"worn တ, left side thin and broken; less sure, near to a real ဘ",Claude
+369,R2,2,misread,စေဘနာ,စေတနာ,worn တ: only a small break at the left,Claude
+370,L3,8,misread,လှူဖွယဲ,လှူဖွယ်,"the mark is the curved lower part of a worn ်, not ဲ",Claude
+376,L3,3,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+380,R1,9,misread,ပစ္စည်း၁တ္ထု,ပစ္စည်းဝတ္ထု,"worn ဝ, thin and cut off at the left side",Claude
+382,L2,8,misread,ဒါဘဗ္ဗဿ,ဒါတဗ္ဗဿ,worn တ: the opening is smaller than in real ဘ,Claude
+386,L1,5,misread,အလှူခံဆိုက်,အလှူခံထိုက်,"worn ထ: right bowl closed, left bowl broken at the side, without the inner loop of ဆ",Claude
+387,R3,10,misread,သမီးဘောင်း,သမီးတောင်း,worn တ: only a tiny break at the left,Claude
+389,R3,10,misread,၁၁၂,၁၀၂,the middle figure is a worn ၀,Claude
+415,L1,10,misread,ပထာိယံ,ပထဝိယံ,"worn ဝ, left side cut off; the ends are not those of a real ာ",Claude
+415,L3,7,misread,ဖြတ်ဘောက်,ဖြတ်တောက်,worn တ: only a tiny break at the left,Claude
+417,L2,10,misread,အန္ကောဇာတ,အန္တောဇာတ,"the lower letter is damaged; pieces of the left bowl remain, so a broken တ",Claude
+424,L3,13,misread,ဘူဘ,ဘူတ,worn တ: the opening is much smaller than in the ဘ just before,Claude
+433,R3,3,misread,ယဆာသတ္တိ,ယထာသတ္တိ,"worn ထ: right bowl closed, left bowl broken at the side, without the inner loop of ဆ",Claude
+434,R1,3,misread,ကဘေသိ,ကထေသိ,"worn ထ: the right bowl is closed, ဘ would be open there",Claude
+437,R1,7,misread,သမာပဘ်၄,သမာပတ်၄,"worn တ, left side broken away; opening larger than in real ဘ",Claude
+438,L2,6,misread,ဘတ်သော,တတ်သော,worn တ: the opening is smaller than in real ဘ,Claude
+438,R3,6,misread,အဟ္တဘော,အတ္တဘော,worn တ with a small break on top; the opening of real ဟ is wider,Claude
+444,R3,1,misread,ဒၖၐ္ဋာန္တ- ဒိၐ္ဋာန္တ,ဒၖၑ္ဋာန္တ- ဒိၑ္ဋာန္တ,"the letter is open on top (ပ with a dot = ၑ), as in 435:L3:10; ၐ is open below",Claude
+446,L2,10,misread,ဒၖၐ္ဋပူ,ဒၖၑ္ဋပူ,"open on top with a dot = ၑ; in the same line အဒ္ဓမာဂမီ is really printed with မ, a slip for အဒ္ဓမာဂဓီ",Claude
+448,L2,1,misread,"ဒၖၐ္ဋဒဃ္န, ဒၖၐ္ဋ-","ဒၖၑ္ဋဒဃ္န, ဒၖၑ္ဋ-","open on top with a dot = ၑ, both times",Claude
+448,R2,9,misread,ဘေ သန္ဒိဋ္ဌာ,တေ သန္ဒိဋ္ဌာ,"worn တ, left side broken away; opening larger than in real ဘ",Claude
+451,L2,14,misread,သောဘဝိညာဉ်,သောတဝိညာဉ်,"worn တ, left side broken away; opening larger than in real ဘ",Claude
+451,L3,2,misread,ပဉ္စာိညာဉ်,ပဉ္စဝိညာဉ်,"worn ဝ, left side cut off; it differs from the real ာ two letters later",Claude
+451,L3,6,misread,မတ္က,မတ္တ,"worn lower တ: the left bowl has only a small break below, real lower က is wider open",Claude
+455,R2,8,misread,ဋီ၊▢။,ဋီ၊၃။,"damaged digit; base line and tail that remain fit ၃. Between အံ and ဋီ only a space is printed. It is a citation, not an example",Claude
+460,R1,3,misread,ကိုယ်ဘိုင်,ကိုယ်တိုင်,worn တ: only a small break at the left,Claude
+461,L3,7,misread,အဘူပင်ဘည်း,အတူပင်တည်း,"both letters are worn တ, left side broken away; opening larger than in real ဘ",Claude
+463,L1,8,misread,အဘ္တဘော,အတ္တဘော,worn တ: the opening is smaller than in real ဘ,Claude
+463,L3,8,misread,အတ္ကာနု,အတ္တာနု,the lower letter is damaged at the left; a broken တ,Claude
+463,R3,1,misread,သဘ္တဝါ,သတ္တဝါ,worn တ: the opening is smaller than in real ဘ,Claude
+476,R2,8,misread,ဏ္ဍ,ဏ္ဌ,the scan has နိဂဏ္ဌ,Claude
+495,L3,5,misread,နေက္ကိ,နေတ္တိ,it is တ္တ with a thin break through the lower part of the left loops; a real က has a wide gap there,Claude
+505,L1,8,misread,ဒိဋ္ဌိဂိသုဒ္ဓိ,ဒိဋ္ဌိဝိသုဒ္ဓိ,it is a round ဝ with a small break at the lower left; a real ဂ has a wide gap at the bottom,Claude
+519,R1,2,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+519,R1,6,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+519,R1,7,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+519,R1,9,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+519,R1,10,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+519,R2,2,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+521,L1,6,misread,ဒိန္နေံ,ဒိန္နေ,"the mark above န is a small speck of the worn type, not the ring of ံ",Claude
+521,L2,6,misread,ဒိန္နေံသု,ဒိန္နေသု,"the mark above န is a small speck of the worn type, not the ring of ံ",Claude
+524,R2,3,misread,ဍ္ဎို,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+525,L2,8,misread,ဒိန္နံဝရာကိ,ဒိန္နဝရာတိ,"the mark above န is a speck, not ံ; the last letter is တ with a small break at the lower left",Claude
+538,L3,3,misread,ဘွားတတ်,ဆွားတတ်,"the right loop is closed, so the letter is ဆ, not ဘ; it is a printing mistake for သွားတတ်",Claude
+541,R2,1,misread,ဒိဗ္ဗံ+,ဒိဗ္ဗ+,"the mark above is a small slanting speck, not the ring of ံ as in သံ on the same line",Claude
+541,R2,6,misread,ဒိဗ္ဗံမန္တ,ဒိဗ္ဗမန္တ,"the mark above is a small slanting speck, not the ring of ံ",Claude
+542,L1,5,misread,ဒိဗ္ဗံမာလာ,ဒိဗ္ဗမာလာ,"the mark above is a small speck, not the ring of ံ; the same at 542:L1:7",Claude
+542,L1,7,misread,ဒိဗ္ဗံမာလာ,ဒိဗ္ဗမာလာ,"the mark above is a small speck, not the ring of ံ",Claude
+570,L1,8,misread,သ,ယ,the scan has နိစ္စယတ္တေန,Claude
+575,L1,8,misread,ဒိဂါဒါဟ,ဒိၐါဒါဟ,"the letter has a dot inside; it is the Sanskrit letter ၐ (diśādāha), not ဂ",Claude
+581,L2,3,misread,ဉ တွာ,ဉတွာ,only our typing had a space inside the word,Claude
+591,L3,11,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+604,R1,10,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+616,R2,9,misread,ဎိံ,ဍ္ဎိံ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+618,R3,12,misread,ဝာန်,ဓာန်,the ends of the broken inner bar of ဓ can be seen on both sides of the ring,Claude
+633,R2,1,misread,ကမီ,ကရ်္မ,"the mark above မ is the Sanskrit ရ် sign, the same as in စရ်္ယာ at 637:R3:2, not ီ",Claude
+639,L2,2,misread,မဘား,မတား,"worn တ: the break in the left ring is small and the ends are thin, not the blunt open ends of a ဘ",Claude
+639,L2,9,misread,ဘည်း,တည်း,"worn တ: the break in the left ring is small and the ends are thin, not the blunt open ends of a ဘ",Claude
+642,L3,2,misread,ဖျံက်,ဖျက်,"only a small flat speck stands above, not the ring of ံ",Claude
+647,L3,6,misread,ရွှေ,ရွေ,"only the triangle ွ stands below, without the hook of ှ that ရွှေ ""gold"" has (compare 210:R1:7, 749:L2:5); same form as in ရွေး 754:L3:7. So not ""gold""",Claude
+647,L3,9,misread,လောဟိဘ,လောဟိတ,"worn တ: the break in the left ring is small and the ends are thin, not the blunt open ends of a ဘ",Claude
+651,L2,9,misread,ဂဘိကံ,ဂတိကံ,worn တ: a piece of the left wall of the ring is still there,Claude
+654,R3,5,misread,ဓရ်္မ့,ဓရ်္မ,"only a small speck, much smaller than the ring of a real ့",Claude
+657,R2,1,misread,နိရောခ,နိရောဓ,"worn ဓ: it has the straight cross bar of ဓ, not the slanting loop of ခ; only the left side of the ring is broken",Claude
+665,R1,7,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+665,R2,7,misread,ဎန (တိ) [ဒုက္ခ+ဝ,ဍ္ဎန (တိ) [ဒုက္ခ+ဝဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+665,R2,9,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+665,R2,11,misread,ဎိက ( တိ ) [ဒုက္ခဝ,ဍ္ဎိက ( တိ ) [ဒုက္ခဝဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+665,R2,12,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+665,R2,13,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+665,R3,1,misread,ဎိဒါယက (တိ) [ဒုက္ခဝ,ဍ္ဎိဒါယက (တိ) [ဒုက္ခဝဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+665,R3,3,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+670,L2,4,misread,ကင်းလွှတ်,ကင်းလွတ်,"only the triangle ွ is there; ွှ has a hook at the left (compare 680:L2:5, 745:R1:4)",Claude
+673,L1,2,misread,သဘျ,သတျ,"worn တ: the lower end still runs up along the left side of the ring, and the ends are thin",Claude
+673,L3,2,misread,သဘျ,သတျ,"worn တ: the upper end still turns down along the left side of the ring, and the ends are thin",Claude
+674,L3,2,misread,ပြခာန်း,ပြဓာန်း,"worn ဓ: it has the straight cross bar of ဓ, not the slanting loop of ခ; only the left side of the ring is broken",Claude
+675,L3,8,misread,ကြွင်းသောံ,ကြွင်းသော,"a filled speck, higher than a real ံ and without its ring",Claude
+677,L2,6,misread,သမ္မဘ,သမ္မတ,"worn တ: the break in the left ring is small and the ends are thin, not the blunt open ends of a ဘ",Claude
+677,R3,5,misread,သံယုဘ်,သံယုတ်,"worn တ: the break in the left ring is small and the ends are thin, not the blunt open ends of a ဘ",Claude
+678,L1,4,misread,ဘဂ၌,ဘဝ၌,"worn ဝ: only a very small break at the bottom, much smaller than the opening of a ဂ",Claude
+687,L2,12,misread,ပစ္စယောဘိ,ပစ္စယောတိ,"worn တ: the break in the left ring is small and the ends are thin, not the blunt open ends of a ဘ",Claude
+689,L2,10,misread,ဍ္ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+690,R1,7,misread,)ဘိ,)တိ,worn တ: only a tiny break in the left wall of the ring,Claude
+691,L1,10,misread,စေဘတ်,စေတတ်,"worn တ: only a tiny break in the left wall of the ring, same as the တ beside it",Claude
+694,L1,13,misread,ဎာ,ဍ္ဎာ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+694,L2,5,misread,ဍ္ဎိ,ဠှိ,the scan has ဒဠှိ,Claude
+698,L1,1,misread,ဒုဇ်တိ,ဒုရ်္ဂတိ,"the letter is ဂ with a blot at the right (no curl at the top as in ဇ), and the sign above is the Sanskrit r (ရ်္), as in ဒုရ်္ဂတိ 695:L3:8",Claude
+698,L3,5,misread,ဏ္ဍိ,ဏ္ဌိ,the scan has ဂဏ္ဌိ,Claude
+698,R3,1,misread,ဒုဂ္ဇတိ,ဒုဂ္ဂတိ,the lower letter is ဂ with a blot at the right; it has no curl at the top as ဇ has; the same blot is on the ဂ in 698:L1:1,Claude
+703,R3,12,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+728,L2,12,misread,ဉ တွာ,ဉတွာ,only our typing had a space inside the word,Claude
+731,L2,5,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+734,L1,8,misread,ရွှေ,ရွေ,"only the triangle ွ stands below, without the hook of ှ; ရွေ is ""to plane"", not ရွှေ ""gold""",Claude
+734,L1,9,misread,ရွှေ,ရွေ,"only the triangle ွ stands below, without the hook of ှ; ရွေ is ""to plane"", not ရွှေ ""gold""",Claude
+734,L2,3,misread,ရွှေ,ရွေ,"only the triangle ွ stands below, without the hook of ှ; ရွေ is ""to plane"", not ရွှေ ""gold""",Claude
+740,L1,1,misread,ဎိယ (တိ) [ဒု+နိက္က,ဍ္ဎိယ (တိ) [ဒု+နိက္ကဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+740,L1,6,misread,ဎိ,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+741,L3,3,misread,ဏှ,ဏ္ဌ,the scan has သဏ္ဌပေ,Claude
+745,L1,1,misread,ပညာရှိဘော,ပညာရှိသော,"worn သ: the right half stands apart with its own blunt upper end, open at the top as in သ; in ဘ the halves are joined at the top. Only the join at the bottom is lost",Claude
+746,R1,3,misread,နိုင်ခဲ့သော,နိုင်ခဲသော,"only a small flat speck below, not the round dot of a real ့ (compare 717:L1:11)",Claude
+746,R2,9,misread,ငိသုဒ္ဓိ,ဝိသုဒ္ဓိ,"worn ဝ: a small break at the right, the thin ends almost meet",Claude
+748,R1,9,misread,ခဲ့ယဉ်း,ခဲယဉ်း,"only a small speck below, not the round dot of a real ့",Claude
+748,R2,6,misread,နိုင်ခဲ့သော,နိုင်ခဲသော,"only a tiny speck below, not the round dot of a real ့",Claude
+752,L2,3,misread,ကောမ,ကောဓ,"worn ဓ: the opening at the top is narrow with thin ends, less than half of that of a မ, and the cross bar is broken too",Claude
+763,L2,1,misread,ဎို,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+766,R2,1,misread,ဒုဗ္ဘီ,ဒုဗ္ဘိ,"the ring has only a small blot at the lower right, not the cross bar of ီ",Claude
+768,R2,1,misread,ဒဝဘိ,ဒဝတိ,"worn တ: the break in the left ring is small and the ends are thin, not the blunt open ends of a ဘ",Claude
+773,L1,13,misread,ပ္ပံ,ပ္ပ,a filled speck touches the top of ပ; it is not the ring of ံ,Claude
+785,L2,5,misread,ဎဂေဟ (ပု၊န) [ဒုဝ,ဍ္ဎဂေဟ (ပု၊န) [ဒုဝဍ္,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+785,L2,7,misread,ဎေ,ဍ္ဎေ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+785,L2,8,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+786,L3,8,misread,ဒုဝိမ,ဒုဝိဓ,"worn ဓ: only a very narrow break at the top, much smaller than the opening of a မ",Claude
+789,R3,3,misread,ဒါခပ,ဒါမပ,worn မ: open at the top with two ends and a straight cross bar; only the left side of the ring is broken,Claude
+801,R2,1,misread,ဒူဘ,ဒူတ,"worn တ: the upper end still turns down along the left side of the ring, and the ends are thin",Claude
+801,R2,6,misread,ဘိစေ,သိစေ,"worn သ: the right half stands apart with its own blunt upper end, open at the top as in သ; only the join at the bottom is lost",Claude
+803,L2,6,misread,သံယုဘ်,သံယုတ်,"worn တ: the break in the left ring is small and the ends are thin, not the blunt open ends of a ဘ",Claude
+803,L2,8,misread,သဘင်း,သတင်း,worn တ: only a tiny break in the left wall of the ring,Claude
+822,R3,9,misread,ဒေဝကာ,ဒေဝတာ,"enlarged, the letter is တ with a small break in the left ring; က has a wide opening",Claude
+829,R2,2,misread,ဆဍ္ဍေံတွာ,ဆဍ္ဍေတွာ,"only a stray speck, much smaller and lower than the ံ of ဝါဒံ in the same line",Claude
+833,R3,9,misread,သြ,ဩ,သြ was written for ဩ,Claude
+835,R3,9,misread,ဥှ (တိ) [ ဒေဝ+ပဥှ,ဉှ (တိ) [ ဒေဝ+ပဉှ,ဥ was written for ဉ,Claude
+836,L1,2,misread,ဥှံ ဒေဝပဥှံ,ဉှံ ဒေဝပဉှံ,ဥ was written for ဉ,Claude
+836,L1,3,misread,ဥှာ,ဉှာ,ဥ was written for ဉ,Claude
+836,L1,4,misread,ဥှာနံ ဗြဟ္မပဥှာ,ဉှာနံ ဗြဟ္မပဉှာ,ဥ was written for ဉ,Claude
+836,L1,5,misread,ဥှာ,ဉှာ,ဥ was written for ဉ,Claude
+853,R1,5,misread,သမ္ပံတ္တိံ,သမ္ပတ္တိံ,"only a stray thin tick over မ္ပ, not the round ံ",Claude
+871,R1,12,misread,ဍ္ဎေ,ဠှေ,the scan has ရုဠှေ,Claude
+872,R1,6,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+874,R2,4,misread,ဍ္ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+880,L2,9,misread,ကေဝလံ့,ကေဝလံ,"only a small stray speck under လ, much smaller than the sign ့; the words are Pāḷi",Claude
+889,R3,3,misread,ဉေ ယျ,ဉေယျ,only our typing had a space inside the word,Claude
+894,L3,2,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+894,L3,4,misread,ဏေံာ,ဏော,"only a stray speck on top of ဏ, much smaller than ံ",Claude
+895,L2,7,misread,ဒေဟရာဂိ,ဒေဟရာၐိ,the letter has a dot inside: it is the Sanskrit ၐ,Claude
+898,L2,2,misread,ဎို,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+899,R1,13,misread,ဏ္ဟာ,ဏ္ဌာ,the scan has ကဏ္ဌာ,Claude
+905,L2,4,misread,စျ,ဈ,စျ was written for ဈ,Claude
+905,R1,5,misread,ဒေါမနဿိန္ဒြေံ,ဒေါမနဿိန္ဒြေ,"only a small stray speck over န္ဒြ, smaller and lower than ံ",Claude
+907,R3,3,misread,ဍ္ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+909,R3,1,misread,(ဂ),(၈),"၈ and ဂ look the same in this print; (၇) stands before it and no (က), (ခ), so it is the figure ၈",Claude
+922,R2,5,misread,ဒေါမဝတ်,ဒေါၑဝတ်,"the letter has a dot inside, not the bar of မ: it is the Sanskrit ၑ",Claude
+937,R3,4,misread,ဉ တွာ,ဉတွာ,only our typing had a space inside the word,Claude
+945,L3,10,misread,ဒွါဒဂ,ဒွါဒၐ,the letter has a dot inside: it is the Sanskrit ၐ,Claude
+953,R3,2,misread,အပေါငဲး,အပေါင်း,the sign over င is only the lower end of a broken ်,Claude
+953,R3,8,misread,လဉေ ယျာ,လဉေယျာ,only our typing had a space inside the word,Claude
+954,L2,7,misread,ခြင်.။,ခြင်း။,the mark is what is left of a worn း,Claude
+963,L3,12,misread,အဘိဓာန် (တ-ဝဂ်) ၂-၅၉—ပ-မ-ဗ-သ-စ,,"the printer's sheet mark at the foot of the page, not text of the dictionary",Claude
+967,R1,5,misread,စျာ,ဈာ,စျ was written for ဈ,Claude
+970,L3,7,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or with a stray vowel",Claude
+971,L3,2,misread,ပြန့်,ပြန်,"only a tiny speck at the foot of န, not the round ့",Claude

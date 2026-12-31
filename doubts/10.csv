@@ -1,0 +1,17 @@
+scan_page,strip,line,our_text,other_reading,reason,who
+87,L2,11,အ▢ြင်မှန်,အမြင်မှန်,"the letter is broken; the top of ြ and a lower right piece are left, which fit မြ",Claude
+99,R2,10,၃၊.၁၃,၃။၁၃,one stroke and a dot at the foot of the line; most likely a broken ။,Claude
+256,R1,3,သောင်းဆော,သောင်းသော,the letter is open at the left as သ but closed at the top; it has no inner curl as ဆ has,Claude
+259,L2,6,၁၅▢,၁၅၁,"only the lower right curve is left, on the line; it fits ၁, not ၅ (no tail below)",Claude
+344,R3,15,၂င။,၂၀။,"second sign is a circle open at the right, probably a worn ၀; the real page number is not certain",Claude
+461,R2,7,အတ္က,အတ္တ,"lower letter has a gap below the left bowl, smaller than usual for က; perhaps a worn တ",Claude
+462,R3,5,မဂ္ဂန္ကရာယ်,မဂ္ဂန္တရာယ်,lower letter looks like က but is thin and damaged; perhaps a worn တ,Claude
+475,L2,10,သီ-ဋီ,သီ၊ဋီ,only a tiny upright mark is left between the letters; more likely a broken ၊ than a hyphen,Claude
+497,R1,6,အံ့ ဋီ,အံ၊ဋီ,"the mark below is a small slanting speck, not the round dot of ့; no ၊ can be seen",Claude
+512,R1,4,သမ္မန္နော,သမ္ပန္နော,the lower letter is damaged and is like neither a clean ပ nor a clean မ; ပ is meant,Claude
+578,L1,2,၃▢၃,၃၃၃,the middle figure is broken; the bits that are left fit ၃,Claude
+578,L2,7,၁၀၃▢၁၀၆,၁၀၃၊၁၀၆,only a speck at the top is left; probably a broken ၊,Claude
+657,R1,12,ဂါမိ▢ံ,ဂါမိနံ,"the letter is not printed, only a gap with ံ above it; no sign of ိ over the gap; narrow, so probably န",Claude
+843,L1,1,ဓာရယုံ့,ဓာရယုံ,"a dot stands to the lower right of ယုံ, smaller than the usual sign; a stray dot or a printed ့",Claude
+855,R2,4,၂၃၇-▢,၂၃၇-၈,"the figure is worn; what is left (a round top, an open foot) fits ၈",Claude
+923,R1,11,၂င၇,၂၀၇,"the middle figure is a ring open at the right, probably a worn ၀",Claude

@@ -1,0 +1,733 @@
+scan_page,strip,line,kind,old,new,reason,who
+43,R1,2,book,ဇာ၊ဋ္ဌ၊၄။၄၃၁။,ဇာ၊ဋ္ဌ၊၄။၄၃၀။,"printed list of corrections, scan 29",Claude
+43,R3,11,book,သဗ္ဗသော နံ ဝိဝဇ္ဇယေ။,သဗ္ဗသော တံ ဝိဝဇ္ဇယေ။,"printed list of corrections, scan 29",Claude
+44,L2,5,book,အံ၊ဋီ၊၃။၉၃။,အံ၊ဋီ၊၃။၉၄။,"printed list of corrections, scan 29",Claude
+44,R1,9,book,အနုဋီ၊၃။၇၄။,အနုဋီ၊၂။၇၄။,"printed list of corrections, scan 29",Claude
+44,R3,10,book,ဋ္ဌ၊၂။၈၈။,ဋ္ဌ၊၂။၂၈၈။,"printed list of corrections, scan 29",Claude
+45,R2,2,book,ဆိဒ္ဒ⟨၁⟩ (၅)ကြည့်။,ဆိဒ္ဒ⟨၁⟩ (၆)ကြည့်။,"printed list of corrections, scan 29",Claude
+46,L1,5,book,ကီစကမဟာဝေဏုပဗ္ဗာနံ,ကီစကမဟာဝေဠုပဗ္ဗာနံ,"printed list of corrections, scan 29",Claude
+46,R2,12,book,မေဒကထာလိယံ,မေဒကထာလိကံ,"printed list of corrections, scan 29",Claude
+48,R2,4,book,ဇာ၊ဋ္ဌ၊၅။၅၄၆။,(ဇာ၊ဋ္ဌ၊၅။၅၄၆။),"printed list of corrections, scan 29",Claude
+50,R1,2,book,ဝိစိယော,ဝီစိယော,"printed list of corrections, scan 29",Claude
+50,R1,8,book,မုခေနပိ,နခေနပိ,"printed list of corrections, scan 29",Claude
+50,R2,6,book,သံ။၁၇၈။,သံ။၁၇၀။,"printed list of corrections, scan 29",Claude
+50,R3,13,book,အညမညဿ ဆိန္ဒန္တီ (ဇာ၊၂။၇၃)တိ ဆိန္ဒန္တိ,အညမညဿ ဆိန္ဒန္တီ (ဇာ၊၂။၇၃)တိ အညမညံ ဆိန္ဒန္တိ,"printed list of corrections, scan 29",Claude
+51,R1,1,book,အသာဒယန္တဿ,အသာဒိယန္တဿ,"printed list of corrections, scan 29",Claude
+51,R1,4,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+53,R1,12,book,သန္ဓိံ ဆိန္ဒန္တော။,သန္ဓိံ ဆိန္ဒတော။,"printed list of corrections, scan 29",Claude
+54,L3,1,book,[ဆိဒိ+မာန],[ဆိဒိ+အ+မာန],"printed list of corrections, scan 29",Claude
+54,R1,10,book,အမ္ဗရုက္ခာ,အမ္ဗရုက္ခေ,"printed list of corrections, scan 29",Claude
+54,R2,1,misread,ဉံ,ဥံ,the letter has the same shape as ဥ in +ဥံ] of 215:R3:8,Claude
+55,L2,14,book,(-အံ၊၁။,(-အံ၊ဋ္ဌ၊၁။,"printed list of corrections, scan 29",Claude
+55,R1,4,book,ဏာပေ+သိ],ဏာပေ+ဤ],"printed list of corrections, scan 29",Claude
+56,L2,4,book,လှီးဖြတ် - တတ်,လှီးဖြတ် - အပ်,"printed list of corrections, scan 29",Claude
+57,L1,9,book,ရုံးဖြတ်ခြင်းငှါ။,ရုန်းဖြတ်ခြင်းငှါ။,"printed list of corrections, scan 29",Claude
+57,L2,1,book,ဆိန္ဒိတု (ဝိ၊၃။၂၉၈)န္တိ ခါရေန ဆိန္ဒိတုံ။,ဆိန္ဒိတု(ဝိ၊၃။၂၉၈)န္တိ ခုရေန ဆိန္ဒိတုံ။,"printed list of corrections, scan 29",Claude
+58,L1,1,misread,စျ,ဈ,same letter as on the pages around it: ဈ,Claude
+59,L1,11,misread,စျ,ဈ,same letter as on the pages around it: ဈ,Claude
+59,L3,6,book,ပက္ကမိ။,ပက္ကာမိ။,"printed list of corrections, scan 29",Claude
+60,L1,6,book,‘ဆိန္ဒေ-,ဆိန္ဒေ-,"printed list of corrections, scan 29",Claude
+60,L1,7,book,တွာ’တိ ဝိဟနန္တိ,တွာ ဝိဟနန္တိ,"printed list of corrections, scan 29",Claude
+64,R2,10,book,ကုဏ္ဍ-,ကုဏ္ဌ-,"printed list of corrections, scan 29",Claude
+64,R2,12,book,ဇာနိယော,ဇာနီယော,"printed list of corrections, scan 29",Claude
+70,L3,7,book,နေတ္တိဆိန္န-,နေတ္တိစ္ဆိန္န-,"printed list of corrections, scan 29",Claude
+72,L1,2,book,စုတ်ပြက်,စုတ်ပြတ်,"printed list of corrections, scan 29",Claude
+81,L1,7,book,တိဋ္ဌတိ စေ အနာပတ္တိ။,တိဋ္ဌတိ စေ၊ အနာပတ္တိ။,"printed list of corrections, scan 30",Claude
+82,L1,3,book,မိလာယန္တိယေဝ,မီယန္တိယေဝ,"printed list of corrections, scan 30",Claude
+83,L2,7,book,ဝဿန္တရဿ,ဝေဿန္တရဿ,"printed list of corrections, scan 30",Claude
+84,L2,5,book,ဓမ္မ၊ဋ္ဌ၊၁။၂၂၄။,ဓမ္မ၊ဋ္ဌ၊၂။၂၂၄။,"printed list of corrections, scan 30",Claude
+85,R3,7,book,(၂)ကြည့်။,(၃)ကြည့်။,"printed list of corrections, scan 30",Claude
+86,R3,7,book,မိလိန္ဒ။၃၃၂။,မိလိန္ဒ။၃၂၂။,"printed list of corrections, scan 30",Claude
+89,L2,4,book,ဟတ္ထဗန္ဓနာ-,ဟတ္ထိဗန္ဓနာ-,"printed list of corrections, scan 30",Claude
+89,L3,9,book,(၁),(န),"printed list of corrections, scan 30",Claude
+90,L1,3,misread,ဆေဇ္ဇဂါမိ,ဆေဇ္ဇဂါမီ,ီ in the scan,Claude
+90,L1,3,misread,ထိ-၌,ထီ-၌,inner stroke of ီ faint in the scan,Claude
+92,L1,8,book,အံ၊ဋီ၊၂။၂၀၃။,အံ၊ဋီ၊၁။၂၀၃။,"printed list of corrections, scan 30",Claude
+93,R3,5,book,အယံ ပန ဆေဒေါယေဝါတိ,အယံ ပန ဆေဒေယေဝါတိ,"printed list of corrections, scan 30",Claude
+94,R1,7,book,ဝိ၊ ဋ္ဌ၊ ၅။ ၃၀၂။,ဝိ၊ ၅။ ၃၀၂။,"printed list of corrections, scan 30",Claude
+95,R3,9,book,ဥဿာဟောဝ,သဥဿာဟောဝ,"printed list of corrections, scan 30",Claude
+99,L2,12,book,ရာဂံ ဆိန္ဒတီတိ,ရောဂံ ဆိန္ဒတီတိ,"printed list of corrections, scan 30",Claude
+100,R2,3,book,ယတ္ထ ဌိတံ,ယတ္ထဋ္ဌိတံ,"printed list of corrections, scan 30",Claude
+100,R2,11,book,ယတ္ထ ဌိတော,ယတ္ထဋ္ဌိတော,"printed list of corrections, scan 30",Claude
+101,L1,3,book,ပုထဝီ ဝုစ္စတိ ဇဂတီ။,ပထဝီ ဝုစ္စတိ ဇဂတီ။,"printed list of corrections, scan 30",Claude
+101,R1,4,book,“အန္တောပထဝိ”န္တိ။,“အန္တောပထဝိယ”န္တိ။,"printed list of corrections, scan 30",Claude
+101,R3,6,book,ဂေါပယတိ။,ဂေါပါယတိ။,"printed list of corrections, scan 30",Claude
+102,L1,9,book,ဝိ၊သင်္ဂဟ။၂၀၉။,ဝိ၊သင်္ဂဟ။၂၈၉။,"printed list of corrections, scan 30",Claude
+103,R3,4,book,အာဘောဂံ ကတွာ,အာဘောဂံ ဝါ ကတွာ,"printed list of corrections, scan 30",Claude
+103,R3,5,book,ဝါ နိဒ္ဒါယိတဗ္ဗံ,နိဒ္ဒါယိတဗ္ဗံ,"printed list of corrections, scan 30",Claude
+105,L1,1,book,တိဏာဒီဟိ,တိဏဒါနာဒီဟိ,"printed list of corrections, scan 30",Claude
+106,L1,1,book,ဘာဂေ ဇာတော,ကာလေ ဇာတော,"printed list of corrections, scan 30",Claude
+106,L1,6,misread,ဇဃောံ,ဇဃော,"over ဃ stands a short flat dash, not a round ံ as in ဇဃနံ on the same line; probably only a speck; second look (Gemini) agrees",Claude
+106,L2,5,misread,၂၊၃၅,၂။၃၅,after the ၊ stands a very short second stroke; perhaps a broken ။; second look (Gemini) agrees,Claude
+106,L3,7,book,တသ္မာ “ဇင်္ဂမာန”န္တိ။,တသ္မာ အာဟ“ဇင်္ဂမာန”န္တိ။,"printed list of corrections, scan 30",Claude
+107,R1,2,book,အနုပဒေသေ ဝါသီနဉ္စ,အနုပဒေသဝါသီနဉ္စ,"printed list of corrections, scan 30",Claude
+107,R2,4,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+113,L2,5,misread,ခေါ်သ ည်,ခေါ်သည်,only the space inside the word; the print has one word,Claude
+117,L1,3,book,ဇည⟨၂⟩-တပုဒ်,ဇည⟨၃⟩-တပုဒ်,"printed list of corrections, scan 30",Claude
+117,L2,1,book,ဇည⟨၃⟩-တပုဒ်,ဇည⟨၄⟩-တပုဒ်,"printed list of corrections, scan 30",Claude
+117,R3,2,book,အနုပလိတ္တော,အနူပလိတ္တော,"printed list of corrections, scan 30",Claude
+118,R2,9,misread,ဏ္ဟ,ဏ္ဌ,the scan has ဏ္ဌ,Claude
+120,R1,12,misread,ဏ္ဟာ,ဏ္ဌာ,the scan has ဏ္ဌ,Claude
+127,L2,10,book,ဇတုကဏ္ဏမာဏဝပုစ္ဆာ,ဇတုကဏ္ဏိမာဏဝပုစ္ဆာ,"printed list of corrections, scan 30",Claude
+132,L1,9,book,တိဿယဿ,တိသယဿ,"printed list of corrections, scan 30",Claude
+133,R2,9,book,ဇနကပစ္စယဘာဝေန။,ဇနကပစ္စယာဘာဝေန။,"printed list of corrections, scan 31",Claude
+134,L1,2,book,နိသိန္နောဝ ဣမံ ဂါထမာဟ။,နိသိန္နော ဣမံ ဂါထမာဟ။,"printed list of corrections, scan 31",Claude
+134,L2,7,book,ဇနကသမ္ဗန္ဓီဘူတဿ,ဇနကသမ္ဗန္ဓိဘူတဿ,"printed list of corrections, scan 31",Claude
+134,L2,9,book,ဒီပိတာ။,ဒီပိတော။,"printed list of corrections, scan 31",Claude
+134,R1,1,book,ပရိသုဒ္ဓိစိရတရပ္ပဗန္ဓာ ဟောန္တိ။,ပရိသုဒ္ဓိစိရတရပ္ပဗန္ဓာ ဟောတိ။,"printed list of corrections, scan 31",Claude
+134,R1,5,book,သမ္ဗန္ဓီဝိသေသဘူတတ္တာ။,သမ္ဗန္ဓိဝိသေသဘူတတ္တာ။,"printed list of corrections, scan 31",Claude
+135,L3,8,book,မ၊ဋ္ဌ၊၂။၁၂၇။,မ၊ဋ္ဌ၊၃။၁၂၇။,"printed list of corrections, scan 31",Claude
+135,R3,14,misread,အံ့,အံ,a speck of ink below,Claude
+138,L2,11,book,ဥတ္တရကုရူနံ,ဥတ္တရကုရုကာနံ,"printed list of corrections, scan 31",Claude
+139,L3,4,book,ဇနပဒကလျာဏီ တံ ဣစ္ဆာမိ,ဇနပဒကလျာဏီ၊ တံ ဣစ္ဆာမိ,"printed list of corrections, scan 31",Claude
+141,R2,15,misread,ဎု,ဍ္ဎု,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+143,R2,3,book,ထာဝရိယပ္ပတ္တော၊,"ထာဝရိယပ္ပတ္တော,","printed list of corrections, scan 31",Claude
+143,R2,8,book,ပတ္တော၊,"ပတ္တော,","printed list of corrections, scan 31",Claude
+148,R1,9,book,ထေရ၊ဋ္ဌ၊၇၅။,ထေရ၊ဋ္ဌ၊၂။၇၅။,"printed list of corrections, scan 31",Claude
+148,R3,12,book,ကာသိနံ,ကာသီနံ,"printed list of corrections, scan 31",Claude
+150,L3,8,book,ဇနကုဟနတ္ထံ ဇနလပနတ္ထံ။,"ဇနကုဟနတ္ထံ, န ဇနလပနတ္ထံ။","printed list of corrections, scan 31",Claude
+152,R3,6,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+154,L1,2,book,မဟာနိ၊ဋ္ဌ။၄၀၄။,မဟာနိ၊ဋ္ဌ။၄၁၄။,"printed list of corrections, scan 31",Claude
+156,R1,4,book,အံ၊ဋီ၊၁။၁၁၂။,အံ၊ဋီ၊၁။၁၀၂။,"printed list of corrections, scan 31",Claude
+157,L1,3,book,ဝိဇာနာတိ။,ဝိဇာနတိ။,"printed list of corrections, scan 31",Claude
+157,L1,9,book,ပဟုတကာမော။,ပဟူတကာမော။,"printed list of corrections, scan 31",Claude
+157,L3,4,book,မဟာသန္နိပတိ တဒါ။,မဟာသန္နိပတီ တဒါ။,"printed list of corrections, scan 31",Claude
+158,R1,7,misread,လှုံပ်,လှုပ်,"over လ stands a small upright tick, not a round ံ; probably only a speck; second look (Gemini) agrees",Claude
+158,R2,2,book,လစ္ဆသိ။,လစ္ဆတိ။,"printed list of corrections, scan 31",Claude
+160,R2,11,book,ပုထုဇ္ဇနာ။,ပုထုဇ္ဇာ။,"printed list of corrections, scan 31",Claude
+162,R2,4,book,ရူ။၃၁၁။,ရူ။၅၁၁။,"printed list of corrections, scan 31",Claude
+167,L3,8,book,ဇနိယတေ,ဇနီယတေ,"printed list of corrections, scan 31",Claude
+167,R1,10,book,၁။၃၀။,၁။၃၁။,"printed list of corrections, scan 31",Claude
+169,R2,6,book,ဇပ္ပန (၄) ကြည့်။,ဇပ္ပနာ (၂) ကြည့်။,"printed list of corrections, scan 31",Claude
+169,R2,7,book,[ဇလ္ပတိ,(ဇလ္ပတိ,"printed list of corrections, scan 31",Claude
+171,R3,6,misread,သြ,ဩ,same printed sign as ဩ on other pages; only our typing was wrong (သ + ြ),Claude
+173,R2,12,book,“သရဏဂမနေ ကဉ္စီ”တိ,“သရဏာဂမနေ ကဉ္စီ”တိ,"printed list of corrections, scan 31",Claude
+178,R1,6,book,အဟု ရာဇာ၊,အဟုံ ရာဇာ၊,"printed list of corrections, scan 31",Claude
+180,R3,5,book,ဇမ္ဗူ-,ဇမ္ဗု-,"printed list of corrections, scan 31",Claude
+180,R3,14,book,ဣဒံ တာဝ ဝိမာနံ,ဣဒံ တဝ ဝိမာနံ,"printed list of corrections, scan 32",Claude
+183,R2,7,book,တုယှံ ဒန္တော,တုယှံ ဒေန္တော,"printed list of corrections, scan 32",Claude
+186,L1,9,misread,ဇယသုမန ကုသုမကလာပ,ဇယသုမနကုသုမကလာပ,only the space inside the word; the print has one word,Claude
+188,R2,7,book,ဘဝါပဂမသင်္ခါတော,ဘာဝါပဂမသင်္ခါတော,"printed list of corrections, scan 32",Claude
+189,R2,3,misread,ဎာ,ဍ္ဎာ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+190,L1,2,misread,"မျက်မွဲ့,","မျက်မွဲ,","no dot below in the scan, only the ွ and the comma",Claude
+203,R3,9,book,နိလ္လူရော,နိလ္လုရော,"printed list of corrections, scan 32",Claude
+204,L1,1,misread,ဇလကဒ္ဒမမနု ပလိတ္တ,ဇလကဒ္ဒမမနုပလိတ္တ,only the space inside the word; the print has one word,Claude
+204,L3,11,misread,စျ,ဈ,same letter as on the pages around it: ဈ,Claude
+205,L1,1,book,ဇလဇကုသုမဝိစိတ္တာနိ,ဇလဇကုသုမဝိစိတ္တာနိ စ,"printed list of corrections, scan 32",Claude
+205,R3,1,book,နတ္တာ ဥတ္တမတ္တာ,နနာမတ္တာ ဥတ္တမတ္တာ,"printed list of corrections, scan 32",Claude
+206,R2,12,misread,၄၁င။,၄၁၀။,၀ with a gap at the right,Claude
+206,R3,10,book,ဘိင်္ကာရော,ဘိင်္ဂါရော,"printed list of corrections, scan 32",Claude
+207,R1,11,book,ဥတ္တမော ဇလနုတ္တမော။,ဥတ္တမောတိ ဇလနုတ္တမော။,"printed list of corrections, scan 32",Claude
+207,R2,4,misread,ဇသန္တီ,ဇလန္တီ,the letter is လ with a worn left edge: its middle stroke runs down to the right as in ဇလ of the same line,Claude
+207,R2,10,misread,၁၂င၊,၁၂၀၊,၀ with a gap at the right,Claude
+208,R1,7,book,ဩဟနတော ဝါ,ဩဟနနတော ဝါ,"printed list of corrections, scan 32",Claude
+208,R3,10,book,ဇလဘာရဘရိတာယ,ဇလဘာရဘရိတတာယ,"printed list of corrections, scan 32",Claude
+209,L2,6,misread,ပိ၊,ဝိ၊,the letter is ဝ with a tiny break at the top; ပ in ပုရတော of the same line is wide open,Claude
+210,L1,5,book,ကဏ္ဍကနာဠံ,ကဏ္ဋကနာဠံ,"printed list of corrections, scan 32",Claude
+211,L3,3,book,၃၁၂။,၃၂၁။,"printed list of corrections, scan 32",Claude
+211,L3,8,book,ယကာရဿ,ယကာရဿ စ,"printed list of corrections, scan 32",Claude
+211,R3,7,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+212,L1,9,book,တံ ပရိက္ခိပန္တေန,တံ ဂါမံ ပရိက္ခိပန္တေန,"printed list of corrections, scan 32",Claude
+213,L3,7,misread,တ္ထော,တ္ထာ,the scan has ဧတ္ထာတိ,Claude
+214,R1,7,book,ဇောတေန္တိ။,ဇောတန္တိ။,"printed list of corrections, scan 32",Claude
+215,R1,12,book,ဇာလိတိဒ္ဓိနာ။,ဇလိတိဒ္ဓိနာ။,"printed list of corrections, scan 32",Claude
+215,R3,7,book,မာနအဂ္ဂိဓူမရဟိတော။ မတိ၊၂။၁၀၂။,မာနအဂ္ဂိဓူမရဟိတေ။ ဝိမတိ။၂။ ၁၀၂။,"printed list of corrections, scan 32",Claude
+216,L1,8,book,ဟတ္ထိပါဒါဒီသု,ဟတ္ထပါဒါဒီသု,"printed list of corrections, scan 32",Claude
+216,R3,7,book,လောကာ,လောဏ-,"printed list of corrections, scan 32",Claude
+217,R1,10,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+219,L2,6,misread,စျာန်ရခါစ အာဒိကမ္မိကပုဂ္ဂိုလ်၏ စျာ,ဈာန်ရခါစ အာဒိကမ္မိကပုဂ္ဂိုလ်၏ ဈာ,same letter as on the pages around it: ဈ,Claude
+219,L3,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+221,R2,11,misread,၇▢။,၇၈။,၈ worn in the middle,Claude
+222,L2,14,book,ပဋိသံ၊ဋ္ဌ၊၂။၃၄၇။,ပဋိသံ၊ဋ္ဌ၊၂။၂၄၇။,"printed list of corrections, scan 32",Claude
+222,R3,5,misread,(တီ),(ထီ),ထီ in the scan,Claude
+223,L1,1,misread,ဘူခိ,ဘူမိ,"the letter is မ with the left stroke worn away: open at the top, not rounded like ခ",Claude
+226,L1,7,misread,ဇဝ ယောဂါ,ဇဝယောဂါ,only the space inside the word; the print has one word,Claude
+226,R1,6,book,အပ၊ဋ္ဌ၊၁။,အပ၊၁။,"printed list of corrections, scan 32",Claude
+227,R2,2,book,အတ္ထဉ္စ ဟောတိ,အတ္တဉ္ဇဟောတိ,"printed list of corrections, scan 32",Claude
+227,R3,5,book,တံ ဇဟတိ။,တံ ဝိဇဟတိ။,"printed list of corrections, scan 32",Claude
+228,L2,3,book,ဣတ္ထိံ ပဋိလာဘ,ဣတ္ထိပဋိလာဘ,"printed list of corrections, scan 32",Claude
+231,L1,1,misread,ဉံ,ဥံ,"the letter has the same shape as ဥ in +ဥံ] of 215:R3:8, not the wide ဉ of ဉာ at 343:R3:1",Claude
+231,R3,3,book,သမ္မုခိဘူတော,သမ္မုခီဘူတော,"printed list of corrections, scan 32",Claude
+232,L3,8,misread,ဉံ,ဥံ,the letter has the same shape as ဥ in +ဥံ] of 215:R3:8,Claude
+232,R3,5,misread,ဉံ,ဥံ,the letter has the same shape as ဥ in +ဥံ] of 215:R3:8,Claude
+234,R2,6,book,၁။၁၀၁။,၂။၁၀၁။,"printed list of corrections, scan 32",Claude
+242,R1,1,book,ပုဗ္ဗစရိယံ,ပုဗ္ဗစရိတံ,"printed list of corrections, scan 32",Claude
+244,R1,9,book,ပါစိတ်၊ယော။,စူဠဝါ၊ယော။,"printed list of corrections, scan 32",Claude
+247,L3,2,book,တိဏဝတ္ထုကော,တိဏဝတ္ထုတော,"printed list of corrections, scan 32",Claude
+254,L3,7,book,ဝေဒယတိ၊,ဝေဒိယတိ၊,"printed list of corrections, scan 32",Claude
+267,L3,13,misread,သန္ဒေ,သန္ဓေ,"the lower letter is ဓ with a break at the bottom: it is closed at the left, not open like ဒ in ဆိန္ဒသိ of 49:L3:1",Claude
+269,L2,15,book,၁၀၅။,၁၀၄။,"printed list of corrections, scan 32",Claude
+270,R2,2,misread,ပြုကတ်ဘော,ပြုတတ်ဘော,"the first letter is တ with a small break below, much smaller than the opening of က in ကို of the same line; ဘော is printed so, a mistake for သော",Claude
+271,R1,7,misread,ကရားမှန်,တရားမှန်,the letter is တ with a tiny break below; က in စကား of the line above is wide open,Claude
+273,L3,6,misread,ပဒံဝီသတိမေ,ပဒံ ဝီသတိမေ,only the space between two words,Claude
+273,R2,11,book,ယသ္မာ ဓမ္မဒေသနံ,ယသ္မာ သဒ္ဓမ္မဒေသနံ,"printed list of corrections, scan 33",Claude
+275,R1,9,misread,ဖြစ်ဒစခြင်း,ဖြစ်စေခြင်း,"the sign is ေ with the left edge worn: it is open at the right, as ဒ never is",Claude
+284,R1,1,book,သမာဒပေတိ။,သမာဒပေသိ။,"printed list of corrections, scan 33",Claude
+286,L3,10,book,ဧတ္ထ စ ပန ပုရိမေန,ဧတ္ထ စ ပုရိမေန,"printed list of corrections, scan 33",Claude
+286,R3,4,book,သံကိလေသေဟိ,သံကိလေသိကေဟိ,"printed list of corrections, scan 33",Claude
+287,L2,7,book,ပုညသင်္ခါတံ,ပုညဖလသင်္ခါတံ,"printed list of corrections, scan 33",Claude
+287,R2,4,book,ဇာတိဇရူပဂါမီ,ဇာတိဇရူပဂါမိ,"printed list of corrections, scan 33",Claude
+287,R2,8,book,ဖန္ဒမာနအဝေက္ခ-,ဖန္ဒမာနံ အဝေက္ခ-,"printed list of corrections, scan 33",Claude
+288,L2,7,misread,ဎ,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+289,L2,1,book,အရိယဇာတ်,အရိယာဇာတ်,"printed list of corrections, scan 33",Claude
+291,L1,6,book,ကမ္မဘာဝဿ ပကတူပစိတတ္တာ,ကမ္မဘဝဿ ကတူပစိတတ္တာ,"printed list of corrections, scan 33",Claude
+291,L1,11,book,ဝိဗာဓိယတိ,ဝိဗာဓီယတိ,"printed list of corrections, scan 33",Claude
+291,R3,12,book,ပံသုကသင်္ကန်းကို,ပံသုကူသင်္ကန်းကို,"printed list of corrections, scan 33",Claude
+294,L2,6,book,ဒဿနေ,ဒဿနေန,"printed list of corrections, scan 33",Claude
+297,R1,2,misread,ဝိမကိ,ဝိမတိ,the letter is တ with a very small break below; က in ကင်္ခါ of the same line is wide open,Claude
+299,R2,14,book,ဇာတိဋ္ဌာနံ။,ဇာတဋ္ဌာနံ။,"printed list of corrections, scan 33",Claude
+299,R3,11,misread,ဉ တွာ,ဉတွာ,only the space inside the word; the print has one word,Claude
+301,R3,7,book,အစရိန္တိ ယောဇနာ။,အစာရိန္တိ ယောဇနာ။,"printed list of corrections, scan 33",Claude
+302,R3,10,book,အဘိဇာတိမန္တံ၊,အဘိဇာတိဝန္တံ၊,"printed list of corrections, scan 33",Claude
+304,L2,3,book,စသည်တို့၏–အစဉ်–မပြတ်ဖြစ်ခြင်း။,စသည်တို့၏အစဉ်မပြတ်ဖြစ်ခြင်း။,"printed list of corrections, scan 33",Claude
+306,L3,9,book,မေဝ မနုဿေသု,မေဝံ မနုဿေသု,"printed list of corrections, scan 33",Claude
+311,R1,2,book,ဝေကန္တလောဟန္တိ,ဝေကန္တကလောဟန္တိ,"printed list of corrections, scan 33",Claude
+312,R2,2,misread,ပဋိစ္ဆံန္န,ပဋိစ္ဆန္န,"a speck of ink, no ံ",Claude
+313,R2,6,book,ရူပဓမ္မပုဉ္ဇေ,အရူပဓမ္မပုဉ္ဇေ,"printed list of corrections, scan 33",Claude
+313,R2,6,misread,ဝေသီ ▢ ရူပ,ဝေသီ ရူပ,a speck of ink,Claude
+313,R3,6,misread,ဎ (တိ) [ဇာတိ+ဝု,ဍ္ဎ (တိ) [ဇာတိ+ဝုဍ္,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+314,R1,10,book,အံ၊ဋ္ဌ၊၃။၂၉။,အံ၊ဋ္ဌ၊၁။၂၉။,"printed list of corrections, scan 33",Claude
+314,R2,11,book,“ဣတောစိတော သံသာရဏ”န္တိ ကတွာ,“ဣတောစိတော သံသရဏ”န္တိ ကတွာ,"printed list of corrections, scan 33",Claude
+317,R3,3,book,ဂဗ္ဘောက္ကန္တိကသမယေ,ဂဗ္ဘောက္ကန္တိသမယော,"printed list of corrections, scan 33",Claude
+319,R2,5,book,ဩက္ကာကေန,ရညာ ဩက္ကာကေန,"printed list of corrections, scan 33",Claude
+320,L1,4,book,အဿူနိ စ တေ ပဝတ္တံ၊,အဿူ စ တေ ပဝတ္တံ၊,"printed list of corrections, scan 33",Claude
+320,L1,12,book,သဒ္ဓိံ သင်္ဂဏှန္တော အာဟ။,သဒ္ဓိံ ဧကဇ္ဈံ သင်္ဂဏှန္တော အာဟ။,"printed list of corrections, scan 33",Claude
+327,R2,4,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+327,R2,10,book,ဝုဋ္ဌဟိတွာ အပရံ,ဝုဋ္ဌဟိတွာ,"printed list of corrections, scan 33",Claude
+328,L3,5,misread,က္မ ယေ,က္ၑ ယေ,"the letter below is ၑ, the same as on scan 606 (မောက္ၑေ); jai kṣaye",Claude
+334,L1,2,misread,ဉ တ္တန္တိ,ဉတ္တန္တိ,only the space inside the word; the print has one word,Claude
+334,R1,6,misread,ဉ တွာနာတိ,ဉတွာနာတိ,only the space inside the word; the print has one word,Claude
+343,R3,11,book,အဋ္ဋကရဏာဒိနာ,အဍ္ဍကရဏာဒိနာ,"printed list of corrections, scan 33",Claude
+347,R2,5,book,လိင်္ဂပဝတ္တိံ,လိင်္ဂပရိဝတ္တိံ,"printed list of corrections, scan 33",Claude
+353,L2,5,book,ဇနိဿ,ဇိဿ,"printed list of corrections, scan 33",Claude
+357,R3,7,book,စေတိယေသု,စေတိယေ,"printed list of corrections, scan 33",Claude
+363,L2,12,book,ဝါရုရိကော,ဝါဂုရိကော,"printed list of corrections, scan 34",Claude
+364,L1,10,book,တမ္ဗနခံ,တမ္ဗနခတံ,"printed list of corrections, scan 34",Claude
+365,L2,2,book,မဟာလိသုတ္တန္တ-,မဟာလိသုတ္တ-,"printed list of corrections, scan 34",Claude
+365,L3,15,book,သောကာ-,သောက-,"printed list of corrections, scan 34",Claude
+367,L2,4,misread,ဇိဂီ▢က,ဇိဂီသက,သ with a gap at the top,Claude
+368,L3,9,book,ယေ ဧတေသံ,ယေ တေသံ,"printed list of corrections, scan 34",Claude
+369,R1,5,book,ဩတ္တပ္ပနဝသေန,ဩတ္တပ္ပဝသေန,"printed list of corrections, scan 34",Claude
+370,L3,4,book,၂။၁၂၂။,၂။၁၁၂။,"printed list of corrections, scan 34",Claude
+370,R3,5,book,ပဋိကူလတိ,စိတ္တံ ပဋိကူလတိ,"printed list of corrections, scan 34",Claude
+376,L1,1,book,ဥဒရတော ပဋ္ဌာယ,ဥဒရတော ဥဋ္ဌာယ,"printed list of corrections, scan 34",Claude
+376,R1,6,book,ဣတိ ပိဏ္ဍပါတပဋိသေဝနေန,ဣမိနာ ပိဏ္ဍပါတပဋိသေဝနေန,"printed list of corrections, scan 34",Claude
+377,L3,5,book,ဇာ၊၂။၁၁၇။,ဇာ၊၂။၁၀၇။,"printed list of corrections, scan 34",Claude
+378,L2,6,book,ဇဇ္ဇရိဘူတေ,ဇဇ္ဇရီဘူတေ,"printed list of corrections, scan 34",Claude
+379,L2,10,book,ဒိသွာ သင်္ခါရာနံ,ဒိသွာ ဣဒံ သင်္ခါရာနံ,"printed list of corrections, scan 34",Claude
+379,R2,10,book,၅၂။,၁၅၂။,"printed list of corrections, scan 34",Claude
+379,R3,8,book,ဆဋ္ဋိတံ,ဆဍ္ဍိတံ,"printed list of corrections, scan 34",Claude
+380,L2,2,book,ယေန ဗျာဓိနာ,ယေ ဗျာဓိနာ,"printed list of corrections, scan 34",Claude
+380,R1,3,book,နာတီတိ,နာမီတိ,"printed list of corrections, scan 34",Claude
+381,L1,3,book,ယထာ ဇိဏ္ဏဃရံ,ယထာ ဟိ ဇိဏ္ဏဃရံ,"printed list of corrections, scan 34",Claude
+381,R2,11,book,ယာဝဇီဝ-,ယာဝဇီဝိ-,"printed list of corrections, scan 34",Claude
+381,R3,4,book,ဋ္ဌာနဉ္စ သုခုမ,ဋ္ဌာနဉ္စ ဆလ္လိ စ သုခုမ,"printed list of corrections, scan 34",Claude
+381,R3,4,book,ယာဝဇီဝကာနိ,ယာဝဇီဝိကာနိ,"printed list of corrections, scan 34",Claude
+382,L2,7,book,ဂစ္ဆေယျ။,ဂစ္ဆတိ။,"printed list of corrections, scan 34",Claude
+382,R1,8,book,အစ္ဆိန္န-,အန္တစ္ဆိန္န-,"printed list of corrections, scan 34",Claude
+382,R3,4,book,ပဏ္ဍုဘူတံ,"ပဏ္ဍုဘူတံ ပလာသံ,","printed list of corrections, scan 34",Claude
+387,L3,13,book,ကမ္မကဏ္ဍကော,ကာမကဏ္ဍကော,"printed list of corrections, scan 34",Claude
+388,R1,10,misread,ကိုံ,ကို,the dot above is a speck,Claude
+390,R2,3,book,၃။၂၁။,၃။၁၂။,"printed list of corrections, scan 34",Claude
+392,L1,1,misread,ဉ တွာ,ဉတွာ,only the space inside the word; the print has one word,Claude
+397,L2,12,book,ဗုဒ္ဓါနံ,ဝုဒ္ဓါနံ,"printed list of corrections, scan 34",Claude
+399,L2,6,misread,ဉံ,ဥံ,the letter has the same shape as ဥ in +ဥံ] of 215:R3:8,Claude
+402,R3,8,book,ဧကော နိသီဒတိ။,ဧကောဝ နိသီဒတိ။,"printed list of corrections, scan 34",Claude
+406,L2,12,book,ဇီဝိတိန္ဒြိယမ္ပေတံ,ဇိဝှိန္ဒြိယမ္ပေတံ,"printed list of corrections, scan 34",Claude
+416,L1,5,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+417,L1,5,book,ဇီယတိ⟨၁⟩ (၁၊ က) ကြည့်။,ဇီယတိ⟨၁⟩ (၁၊ခ) ကြည့်။,"printed list of corrections, scan 34",Claude
+417,L3,7,book,ဇီယတိ⟨၁⟩ (၁၊က) ကြည့်။,ဇီယတိ⟨၁⟩ (၁၊ခ) ကြည့်။,"printed list of corrections, scan 34",Claude
+418,L3,3,misread,ဏ္ဏပ,ဏ္ဋပ,the scan has ဝဏ္ဋ,Claude
+419,R2,9,book,ဇရာမရဏ-,ဇရာမရဏာ-,"printed list of corrections, scan 34",Claude
+423,L1,2,book,ဇီရတိ (၃) ကြည့်။,ဇီရတိ⟨၁⟩ (၃) ကြည့်။,"printed list of corrections, scan 34",Claude
+423,L2,6,book,ဇီရီယတိ၊,ဇရီယတိ၊,"printed list of corrections, scan 34",Claude
+429,L2,4,misread,လက်မခံပဲ့,လက်မခံပဲ,"below ပဲ is only a tiny slanting speck, not the round dot ့ of real ပဲ့ (compare 66:R2:2)",Claude
+432,R2,6,book,မ၊၂။၅၁-၅။,မ၊၂။၃၁-၅။,"printed list of corrections, scan 35",Claude
+434,L2,3,book,အယံ ကပ္ပဋကော,အယံ ကပ္ပိတကော,"printed list of corrections, scan 35",Claude
+436,L1,14,book,ဝိ၊ဋ္ဌ၊၂။၁၁၇။,ဝိ၊ဋ္ဌ၊၂။၁၇၇။,"printed list of corrections, scan 35",Claude
+437,L3,2,book,ဘိက္ခဝေသတာယ,ဘိက္ခုဝေသတာယ,"printed list of corrections, scan 35",Claude
+437,L3,6,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+438,L1,9,book,မ၊ဋီ၊၁။၈။,မ၊ဋီ၊၁။၈၂။,"printed list of corrections, scan 35",Claude
+438,L3,4,book,အံ၊ဋီ၊၃။၄၄။,အံ၊ဋီ၊၁။၄၄။,"printed list of corrections, scan 35",Claude
+438,L3,9,book,လူခဇီဝိကာ နာမ။,လူခဇီဝီ နာမ။,"printed list of corrections, scan 35",Claude
+438,R1,6,book,"နဒါဒိ ဇီဝါ, ဇီဝနီယာ၊ မဓုပိ။","နဒါဒိ။ ဇီဝါ, ဇီဝနီယာ, မဓုပိ။","printed list of corrections, scan 35",Claude
+439,L3,12,book,(၂) ဇီဝန္တ (၂) ကြည့်။,(၂) ဇီဝန္တ (၃) ကြည့်။,"printed list of corrections, scan 35",Claude
+440,L3,7,misread,ဎို,ဍ္ဎို,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+442,L2,3,book,ပါနိယမာဠကေ,ပါနီယမာဠကေ,"printed list of corrections, scan 35",Claude
+442,L2,3,book,ပါနိယ-,ပါနီယ-,"printed list of corrections, scan 35",Claude
+442,L3,8,book,ဒိဿမာနံ,ပထဝိယံ ဒိဿမာနံ,"printed list of corrections, scan 35",Claude
+445,R3,9,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+446,R1,13,misread,ဉ တွာ,ဉတွာ,only the space inside the word; the print has one word,Claude
+447,L3,6,book,မိစ္ဆာဇီဝံ,မိစ္ဆာ အာဇီဝံ,"printed list of corrections, scan 35",Claude
+448,L2,6,book,ဒီ၊ဋီ၊၁။၂၅၆။,ဒီ၊ဋီ၊၁။၂၅၉။,"printed list of corrections, scan 35",Claude
+448,L2,8,book,ပဋိလဘတိ။,ပဋိလဘိ။,"printed list of corrections, scan 35",Claude
+448,R1,5,book,ဣဒဉ္စိဒဉ္စ ကတွာ,ဣဒဉ္စိဒဉ္စ ကမ္မံ ကတွာ,"printed list of corrections, scan 35",Claude
+450,R3,1,book,မုတ္တ (ဝိသုဒ္ဓိ၊၁။၃)န္တိ,မုတ္တမ(ဝိသုဒ္ဓိ၊၁။၃)န္တိ,"printed list of corrections, scan 35",Claude
+454,R2,7,book,ပဋိသံ၊ဋ္ဌ၊၁။၂၀၉။,ပဋိသံ၊ဋ္ဌ၊၁။၂၈၉။,"printed list of corrections, scan 35",Claude
+456,L3,7,book,ဂိလာနော,ဘိက္ခု ဂိလာနော,"printed list of corrections, scan 35",Claude
+461,L2,7,misread,၁▢၄။,၁၀၄။,၀ with a gap at the right,Claude
+466,R3,4,book,ဥပနိက္ခိတဗ္ဗံ ဝါ,ဥပနိက္ခိပိတဗ္ဗံ ဝါ,"printed list of corrections, scan 35",Claude
+467,L1,1,misread,တာ•(ထီ),တာ(ထီ),a speck of ink,Claude
+468,L3,11,misread,၃▢၆။,၃၀၆။,၀ with a gap at the right,Claude
+471,L1,1,misread,ပရိယာဒံါယက,ပရိယာဒါယက,"a speck of ink, no ံ",Claude
+471,R3,10,book,"ပဝတ္တိ,","ပဝတ္တတိ,","printed list of corrections, scan 35",Claude
+472,L2,2,misread,ဇီဝိတိန္ဒြေဲနှင့်,ဇီဝိတိန္ဒြေနှင့်,"a small thin stroke stands above, shorter and thinner than a normal ဲ; it may be a speck or a damaged ဲ; the word needs no sign; second look (Gemini) agrees",Claude
+477,L1,12,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+477,L2,11,book,နယှတီတိ,နယှတိ ဗန္ဓတီတိ,"printed list of corrections, scan 35",Claude
+484,R1,6,misread,လက်ဝဲ့လက်,လက်ဝဲလက်,"below ဝဲ is only a tiny slanting speck, not the round dot ့ that stands under နှင့် in the same line",Claude
+485,R3,5,book,သုတ္တနိ၊ဋ္ဌ၊၁။၂၅၄။,သုတ္တနိ၊ဋ္ဌ၊၁။၁၅၄။,"printed list of corrections, scan 35",Claude
+487,R1,6,misread,ဉ တွာ,ဉတွာ,only the space inside the word; the print has one word,Claude
+489,R2,1,misread,ဎ+ဣဋ္ဌ။ အယဉ္စ ဝု,ဍ္ဎ+ဣဋ္ဌ။ အယဉ္စ ဝုဍ္,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+489,R2,2,misread,ဎော၊ အယမိမေသံ ဝိသေသေန ဝု,ဍ္ဎော၊ အယမိမေသံ ဝိသေသေန ဝုဍ္,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+489,R2,3,misread,ဎသဒ္ဒါ ဣဋ္ဌပစ္စယော၊ “ဝု,ဍ္ဎသဒ္ဒါ ဣဋ္ဌပစ္စယော၊ “ဝုဍ္,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+489,R2,4,misread,ဎ,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+489,R2,6,misread,ဎ,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+490,L2,9,book,သကမ္ပိ,သကမှိ,"printed list of corrections, scan 35",Claude
+492,R2,14,misread,ဏှေ,ဏ္ဌေ,the scan has ဂဏ္ဌေ,Claude
+496,R1,12,book,ပဗ္ဗဇေသိ,ပဗ္ဗာဇေသိ,"printed list of corrections, scan 35",Claude
+499,R3,11,book,ကာဠပက္ခူပေါသထာ,ကာဠပက္ခုပေါသထာ,"printed list of corrections, scan 35",Claude
+501,L1,8,book,ပဋိဂ္ဂဏှန္တော,ပရိဂ္ဂဏှန္တော,"printed list of corrections, scan 35",Claude
+506,L2,10,book,သာမိ အဟောသိ။,သာမီ အဟောသိ။,"printed list of corrections, scan 35",Claude
+512,R1,10,book,သကလဉ္စေဝ,သလာကဉ္စေဝ,"printed list of corrections, scan 35",Claude
+512,R2,10,book,ဇေဿန္တိ ဝိစရန္တံ။,ဇေဿန္တန္တိ ဝိစရန္တံ။,"printed list of corrections, scan 35",Claude
+512,R3,4,book,ရာဇရဟံ,ရာဇာရဟံ,"printed list of corrections, scan 35",Claude
+514,R2,4,book,ကာရယီ။,ကာရယိ။,"printed list of corrections, scan 35",Claude
+515,L1,1,misread,ဩသံဓိတာရက,ဩသဓိတာရက,"a speck of ink, no ံ",Claude
+520,R1,4,book,ဇောတိတပါလောတွေဝ,ဇောတိပါလော တွေဝ,"printed list of corrections, scan 35",Claude
+520,R1,6,book,ဒီနံ ဇောတိ,နံ ဇောတိ,"printed list of corrections, scan 36",Claude
+523,R2,10,book,အာကာသိ။,အကာသိ။,"printed list of corrections, scan 36",Claude
+524,L3,10,book,အာဝုဓာဒီနိ,အာဝုဓာနိ,"printed list of corrections, scan 36",Claude
+524,R3,8,misread,အဗိုင်း,အဝိုင်း,a closed round ring as in ဝ with only a small spot of ink inside at the top; ဗ has a top with two horns,Claude
+525,L3,5,misread,▢၁၀။,၃၁၀။,only the lower part of ၃ is printed,Claude
+527,L1,1,misread,သာံရတ္ထ,သာရတ္ထ,"a speck of ink, no ံ",Claude
+528,R1,14,book,၃၇၃။,၇၃၇။,"printed list of corrections, scan 36",Claude
+528,R2,1,misread,ဉ ကာရာဒေသ,ဉကာရာဒေသ,only the space inside the word; the print has one word,Claude
+528,R2,6,book,အဘိ၊ဋ္ဌ၊၁။၂၉၈။,အဘိ၊ဋ္ဌ၊၁။၂၉၆။,"printed list of corrections, scan 36",Claude
+528,R2,11,book,ဝိနိဝိဇ္ဈိတွာ။ ဝိမတိ၊၂။၁၈၄။,ဝိနိဝိဇ္ဈိတွာ။ ဝိမတိ၊၁။၁၈၄။,"printed list of corrections, scan 36",Claude
+529,L2,8,misread,ဎုံ,ဍ္ဎံ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+529,R3,11,book,၂၂၁။၁။,၂၂၁။,"printed list of corrections, scan 36",Claude
+537,L1,5,misread,နေဝသညာ နာသညာယတန,နေဝသညာနာသညာယတန,only the space inside the word; the print has one word,Claude
+544,R1,1,misread,တတြ စု ပန,တတြ စ ပန,"only a short stump stuck to စ, without the foot and the gap of a real ု; the text edition of M III has tatra ca pana",Claude
+546,R1,7,book,အဘိ၊ဋ္ဌ၊၁။၂၁၁။,အဘိ၊ဋ္ဌ၊၁။၂၁၀။,"printed list of corrections, scan 36",Claude
+550,L1,4,misread,ဈာန် သုံး ပါး အ ပေါင်း ဟု ဆို အပ် သော,ဈာန်သုံးပါးအပေါင်းဟု ဆိုအပ်သော,only the space inside the word; the print has one word,Claude
+551,L1,1,misread,(-ဒီ,(ဒီ,"only a spot of ink, no dash",Claude
+551,L1,3,book,၁၃၅။,၁၅၃။,"printed list of corrections, scan 36",Claude
+551,R1,8,misread,ကတိယာ,တတိယာ,တ with a break in the line,Claude
+552,L3,11,book,သံ၊ဋီ၊၂။၂၅၂။,သံ၊ဋီ၊၁။၂၅၂။,"printed list of corrections, scan 36",Claude
+552,R2,9,book,ဥပကာရဏာနိ,ဥပကာရကာနိ,"printed list of corrections, scan 36",Claude
+554,L1,5,book,ဈာနဘာဂိနောပိ,ဈာနလာဘိနောပိ,"printed list of corrections, scan 36",Claude
+554,L1,8,book,ဝိသုဒ္ဓိ၊၁။၁၇၀။,ဝိသုဒ္ဓိ၊ဋီ၊၁။၁၇၀။,"printed list of corrections, scan 36",Claude
+558,R2,11,book,ဒွိပဉ္စဝိညာဏ-,ဒွိပဉ္စဝိညာဏာ-,"printed list of corrections, scan 36",Claude
+562,L3,3,book,အဋ္ဌန္နံ ဝိမောက္ခာနဉ္စ,အဋ္ဌန္နံ လောကုတ္တရဝိမောက္ခာနဉ္စ,"printed list of corrections, scan 36",Claude
+562,R3,8,book,တဒဓိဝိမုတ္တတာတိ။,တဒဓိမုတ္တတာတိ။,"printed list of corrections, scan 36",Claude
+564,R1,4,book,ဈာနာနံ,ဈာနံ,"printed list of corrections, scan 36",Claude
+565,R2,9,book,ဈာနသမာဓီတိ ဝုတ္တံ။,ဈာနသမာဓီတိ ယုတ္တံ။,"printed list of corrections, scan 36",Claude
+569,L2,3,misread,ဈာန်ချင်တူ,ဈာန်ချင်းတူ,"a piece of the lower ring of း is there after င်, with room for the whole sign",Claude
+569,R3,7,book,ရတိယာ,ဈာနရတိယာ,"printed list of corrections, scan 36",Claude
+571,L1,1,book,အဿာဒနဝသေန,အဿာဒဝသေန,"printed list of corrections, scan 36",Claude
+571,R2,9,misread,အ▢ရမ္မဏာ,အာရမ္မဏာ,ာ hardly printed,Claude
+574,L1,13,book,နာဘိညာပညဉ္စ,နာဘိညာပညဉ္စေဝ,"printed list of corrections, scan 36",Claude
+578,L1,1,misread,စျာပယိဿတိ (ကြိ) [စျ,ဈာပယိဿတိ (ကြိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+578,L1,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,L1,4,misread,စျာပယိဿာမ (ကြိ) [စျ,ဈာပယိဿာမ (ကြိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+578,L1,5,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,L1,7,misread,စျာပယီ (ကြိ) [စျ,ဈာပယီ (ကြိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+578,L1,8,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,L1,9,misread,စျာပယေ (ကြိ) [စျ,ဈာပယေ (ကြိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+578,L1,12,misread,စျာပယတိ (၁၊ခ) ကြည့်။ (၂) စျာ,ဈာပယတိ (၁၊ခ) ကြည့်။ (၂) ဈာ,same letter as on the pages around it: ဈ,Claude
+578,L2,1,misread,စျာပိတ⟨၁⟩ (တိ) [စျ,ဈာပိတ⟨၁⟩ (တိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+578,L2,9,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,L2,10,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,L2,12,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,L3,5,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,L3,7,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,L3,10,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R1,3,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R1,5,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R1,10,misread,"စျာပိတကာလ, စျာ","ဈာပိတကာလ, ဈာ",same letter as on the pages around it: ဈ,Claude
+578,R2,1,misread,စျာပိတ⟨၂⟩ (ပု) [စျာ,ဈာပိတ⟨၂⟩ (ပု) [ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R2,3,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R2,5,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R2,6,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R2,7,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R2,9,misread,စျာပိတက (တိ) [စျာ,ဈာပိတက (တိ) [ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R2,11,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R3,1,misread,စျာပိတကာလ (ပု) [စျာ,ဈာပိတကာလ (ပု) [ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R3,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R3,6,misread,စျာပိတက္ခေတ္တ (န) [စျာ,ဈာပိတက္ခေတ္တ (န) [ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R3,8,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+578,R3,11,misread,စျာပိတဂါမ (ပု) [စျာ,ဈာပိတဂါမ (ပု) [ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L1,2,misread,စျာပိတဂါမေ ဌိတစျာ,ဈာပိတဂါမေ ဌိတဈာ,same letter as on the pages around it: ဈ,Claude
+579,L1,4,misread,စျာပိတဋ္ဌာန (န) [စျာ,ဈာပိတဋ္ဌာန (န) [ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L1,5,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L2,1,misread,စျာပိတတ္တ (န) [စျာ,ဈာပိတတ္တ (န) [ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L2,4,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L2,7,book,ဘဝါဒယော,ကမ္မဘဝါဒယော,"printed list of corrections, scan 36",Claude
+579,L2,8,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L2,10,misread,စျာပိတဘာဝ (ပု) [စျာ,ဈာပိတဘာဝ (ပု) [ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L2,13,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L3,1,misread,စျာပိတသုသာန (န) [စျာ,ဈာပိတသုသာန (န) [ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L3,5,misread,စျာပိတသုသာနေ စျာ,ဈာပိတသုသာနေ ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L3,7,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L3,8,misread,စျာပိယမာန (တိ) [စျ,ဈာပိယမာန (တိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+579,L3,10,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,L3,11,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,R1,1,misread,စျာပေတဗ္ဗ (န) [စျ,ဈာပေတဗ္ဗ (န) [ဈ,same letter as on the pages around it: ဈ,Claude
+579,R1,6,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,R1,8,misread,စျာပေတဗ္ဗံ သဗ္ဗသံကိလေသပက္ခံ စျာ,ဈာပေတဗ္ဗံ သဗ္ဗသံကိလေသပက္ခံ ဈာ,same letter as on the pages around it: ဈ,Claude
+579,R2,1,misread,စျာပေတဗ္ဗယုတ္တက (တိ) [စျာ,ဈာပေတဗ္ဗယုတ္တက (တိ) [ဈာ,same letter as on the pages around it: ဈ,Claude
+579,R2,4,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,R2,6,misread,စျာပေတဗ္ဗသင်္ခါရပရိက္ခယ (ပု) [စျာ,ဈာပေတဗ္ဗသင်္ခါရပရိက္ခယ (ပု) [ဈာ,same letter as on the pages around it: ဈ,Claude
+579,R2,9,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,R3,1,misread,စျာပေတိ (ကြိ) [စျ,ဈာပေတိ (ကြိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+579,R3,10,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,R3,13,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+579,R3,14,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L1,1,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L1,5,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L1,8,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L1,10,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L1,11,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L2,3,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L2,5,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L2,6,book,န အတ္တနံ။,န အတ္တာနံ။,"printed list of corrections, scan 36",Claude
+580,L2,8,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L2,12,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L2,13,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L3,3,misread,စျာပေတိ စျာ,ဈာပေတိ ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L3,4,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L3,6,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L3,7,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,L3,9,book,(ဝိ၊ဋ္ဌ၊၁။၁င၆),(ဝိ၊ဋ္ဌ၊၁။၁၁၆),"printed list of corrections, scan 36",Claude
+580,L3,9,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R1,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R1,3,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R1,10,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R1,11,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R2,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R2,3,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R2,4,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R2,7,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R2,8,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R2,11,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R2,12,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R3,1,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R3,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R3,3,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R3,4,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R3,6,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R3,8,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R3,10,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+580,R3,11,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,L1,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,L1,3,misread,စျာပေတုံ⟨၁⟩ (ကြိ၊ဝိ) [စျ,ဈာပေတုံ⟨၁⟩ (ကြိ၊ဝိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+581,L1,5,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,L1,9,misread,စျာပေတုံ⟨၂⟩ (ကာ၊ကြိ၊ဝိ) [စျာ,ဈာပေတုံ⟨၂⟩ (ကာ၊ကြိ၊ဝိ) [ဈာ,same letter as on the pages around it: ဈ,Claude
+581,L1,12,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,L2,1,misread,စျာပေတွာ (ကြိ၊ဝိ) [စျ,ဈာပေတွာ (ကြိ၊ဝိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+581,L2,7,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,L3,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,L3,3,book,ထေရ၊ဋ္ဌ၊၁။၁၇၄။,ထေရ၊ဋ္ဌ၊၁။၃၇၄။,"printed list of corrections, scan 36",Claude
+581,L3,7,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,R1,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,R2,6,misread,စျာပေထ (ကြိ) [စျ,ဈာပေထ (ကြိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+581,R2,7,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,R2,8,misread,စျာပေန္တ (တိ) [စျ,ဈာပေန္တ (တိ) [ဈ,same letter as on the pages around it: ဈ,Claude
+581,R3,2,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,R3,4,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,R3,6,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,R3,7,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+581,R3,9,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+582,L2,2,book,ဈာပေတိ (၂) ကြည့်။,ဈာပယတိ(၂)ကြည့်။,"printed list of corrections, scan 36",Claude
+582,L3,3,misread,ဉုံ,ဥံ,"there is no ု at all, only ဥ with ံ",Claude
+583,L1,9,misread,ဈာမသြဒန (ပု) [ဈာမ+သြဒန],ဈာမဩဒန (ပု) [ဈာမ+ဩဒန],"same printed sign as ဩ on other pages; only our typing is wrong (သ + ြ). Same change needed: 583:L1:12, 583:L2:11, 583:R1:3, 584:L3:3; also outside these entries 171:R3:6, 750:L2:10, 830:R2:2",Claude
+583,L1,12,misread,သြ,ဩ,same printed sign as ဩ on other pages; only our typing was wrong (သ + ြ),Claude
+583,L2,11,misread,သြ,ဩ,same printed sign as ဩ on other pages; only our typing was wrong (သ + ြ),Claude
+583,R1,3,misread,သြ,ဩ,same printed sign as ဩ on other pages; only our typing was wrong (သ + ြ),Claude
+583,R3,6,book,ဒဿေတိ။,ဒဿေသိ။,"printed list of corrections, scan 36",Claude
+584,L3,3,misread,သြ,ဩ,same printed sign as ဩ on other pages; only our typing was wrong (သ + ြ),Claude
+584,R2,2,misread,ဉ တွာ,ဉတွာ,only the space inside the word; the print has one word,Claude
+585,L2,9,misread,သွှေ,သွေ့,the scan has သွေ့,Claude
+586,L3,4,book,၁။▢၈။,၁။၇၈။,"printed list of corrections, scan 36",Claude
+586,R2,2,misread,မိူင်,မှိုင်,the scan has မှိုင်,Claude
+586,R2,5,book,အဝဈာယတိ,အက္ခစ္ဆိန္နော အဝဈာယတိ၊,"printed list of corrections, scan 36",Claude
+586,R2,8,misread,ဈာယန္တိ — ဓမ္မ၊,ဈာယန္တိ — ဓမ္မ။,two broken strokes: the foot of the first and the top of the second,Claude
+587,L1,9,book,နိဿာယ ဖလသမာပတ္တိံ,နိဿာယ အာလမ္ဗိတွာ ဖလသမာပတ္တိံ,"printed list of corrections, scan 36",Claude
+587,R3,2,book,နာမ ဈာယန,နာမ.... ဈာယန,"printed list of corrections, scan 36",Claude
+587,R3,7,book,စ ဈာယီ။,စ မဟာဈာယီ။,"printed list of corrections, scan 36",Claude
+588,L1,2,book,ဥဍ္ဎယှနဝေလာ,ဥဍ္ဍယှနဝေလာ,"printed list of corrections, scan 36",Claude
+588,L2,5,book,ဥဍ္ဎယှနဝေ-,ဥဍ္ဍယှနဝေ-,"printed list of corrections, scan 37",Claude
+590,L3,3,misread,(ဂ),(၈),"၈ and ဂ have the same shape in this print; sense 2 (ညီးတွား-ညီးညူ) is sense ၈ of ဈာယတိ, and sense ၆ has no ဂ. Not ၇",Claude
+592,L3,10,book,ဈာယီ (ထေရ,ဈာယိနော (ထေရ,"printed list of corrections, scan 37",Claude
+594,L3,12,book,ဉ ဿ အ။,ဉဿ အ။,"printed list of corrections, scan 37",Claude
+594,R3,8,book,ကာရ-,ကရ-,"printed list of corrections, scan 37",Claude
+595,L3,5,misread,ဉ ကာရော,ဉကာရော,only the space inside the word; the print has one word,Claude
+595,L3,7,misread,ဉ ကာရော,ဉကာရော,only the space inside the word; the print has one word,Claude
+595,L3,9,misread,ဉ ကာရော,ဉကာရော,only the space inside the word; the print has one word,Claude
+595,R2,1,book,၁၅၂။,၁၂၅။,"printed list of corrections, scan 37",Claude
+595,R2,2,misread,ဉ ကာရ (,ဉကာရ (,only the space inside the word; the print has one word,Claude
+595,R2,6,misread,ဉ ကာရာဒေသ,ဉကာရာဒေသ,only the space inside the word; the print has one word,Claude
+595,R2,6,misread,[ဉ ကာရ,[ဉကာရ,only the space inside the word; the print has one word,Claude
+596,L3,10,book,ပကာရတော .,ပကာရတော....,"printed list of corrections, scan 37",Claude
+597,R1,5,book,လမ္ပိ ဉတ္တိဩကာသမ္ပိ,လမ္ပိ ဉတ္တိခေတ္တမ္ပိ ဉတ္တိဩကာသမ္ပိ,"printed list of corrections, scan 37",Claude
+598,L1,10,book,ဉတ္တိကမ္မံ။,ဉတ္တိကမ္မံ နာမ။,"printed list of corrections, scan 37",Claude
+598,R3,11,book,၂၀၇။,၂၀၈။,"printed list of corrections, scan 37",Claude
+599,R3,5,book,ကမ္မာနံ နိဿရဏော,"ကမ္မာနံ ဝသေန နိဿာရဏာ,","printed list of corrections, scan 37",Claude
+600,R1,8,book,ဉတ္တိဋ္ဌပကေန,ဉတ္တိဋ္ဌပနကေန,"printed list of corrections, scan 37",Claude
+600,R2,11,book,ပဋိဿဝနဒုက္ကဋန္တိ။,ပဋိဿဝဒုက္ကဋန္တိ။,"printed list of corrections, scan 37",Claude
+602,L3,4,misread,ဎ,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+602,R2,4,book,ဉတ္တိဒေါသဉ္စ,ဉတ္တိဒေါသဉ္စေဝ,"printed list of corrections, scan 37",Claude
+603,L3,6,book,အနုဿာဝနာသမ္ပတ္တိ,အနုဿာဝနသမ္ပတ္တိ,"printed list of corrections, scan 37",Claude
+605,L2,5,book,တိ ဝ၊,တိ ဝါ၊,"printed list of corrections, scan 37",Claude
+605,L3,9,book,သမပညာယ,သမပညာသာယ,"printed list of corrections, scan 37",Claude
+616,R1,1,misread,သို့ ▢ ထင်,သို့ ထင်,a speck of ink,Claude
+618,R1,10,book,မ၊ဋီ၊၁။၁၂၈။,မ၊ဋီ၊၂။၁၂၈။,"printed list of corrections, scan 37",Claude
+626,R1,7,book,ဝိသုဒ္ဓိ၊ဋီ၊၂။၁၉၃။,ဝိသုဒ္ဓိ၊ဋီ၊၂။၃၉၃။,"printed list of corrections, scan 37",Claude
+626,R3,3,book,တတ္ထ သောဠသဝတ္ထုကံ ဥပ္ပဇ္ဇန္တီတိ,တတ္ထ သောဠသဝတ္ထုကံ... ဥပ္ပဇ္ဇန္တီတိ,"printed list of corrections, scan 37",Claude
+628,R2,7,book,ဉာဏင်္ဂေန,အဝယဝဘူတေန ဉာဏင်္ဂေန,"printed list of corrections, scan 37",Claude
+630,L1,7,book,သေသ-,သေသာ,"printed list of corrections, scan 37",Claude
+630,L3,2,book,အာဒိ သဗ္ဗံ ဉာဏ-,အာဒိ သဗ္ဗံ တတ္ထ ဉာဏ-,"printed list of corrections, scan 37",Claude
+632,L2,3,book,ဉာဏတုဏ္ဍဘေဒ-,ဉာဏတုဏ္ဍဘေဒံ,"printed list of corrections, scan 37",Claude
+633,R1,11,book,ဥဒါန၊ဋ္ဌ။၃၁၂။,ဥဒါန၊ဋ္ဌ။၃၀၂။,"printed list of corrections, scan 37",Claude
+636,L1,11,misread,ဥှေ,ဉှေ,ဥ was written for ဉ,Claude
+637,L1,8,misread,ဥှိ,ဉှိ,ဥ was written for ဉ,Claude
+642,L1,5,misread,နေ့လတို့ဖြင့်,"နေ,လတို့ဖြင့်","the scan has a comma between နေ and လ, not the dot ့: sun, moon",Claude
+643,L1,1,misread,"နိဝတ္တန, (န)",နိဝတ္တန (န),a speck of ink,Claude
+644,R2,6,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+645,R3,8,book,တဿ ဧဝ,တဿာ ဧဝ,"printed list of corrections, scan 37",Claude
+650,R3,3,book,တဿာ အနေန,တဿာနေန,"printed list of corrections, scan 37",Claude
+652,R2,4,misread,ဏ္ဟိ,ဏ္ဌိ,the scan has ဏ္ဌ,Claude
+652,R2,5,misread,ဏ္ဟိ,ဏ္ဌိ,the scan has ဏ္ဌ,Claude
+655,L1,1,misread,ထီ့,ထီ,a speck of ink,Claude
+655,L1,11,misread,ဎု,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+655,R2,3,book,ဉာဏမိဿကံ ကထံ,ဉာဏမိဿကကထံ,"printed list of corrections, scan 37",Claude
+658,R2,9,misread,နေမှု▢အိုမှု,နေမှု အိုမှု,a speck of ink,Claude
+660,L2,3,misread,ဉ တွာ,ဉတွာ,only the space inside the word; the print has one word,Claude
+662,R2,5,book,ပဋိသံ။၂၃၀။,ပဋိသံ။၂၃၁။,"printed list of corrections, scan 37",Claude
+663,R2,8,book,အဓိဂမနိယတော,အဓိဂမနီယတော,"printed list of corrections, scan 37",Claude
+664,R1,5,misread,ဎိ (ထီ) [ဉာဏ+ဝု,ဍ္ဎိ (ထီ) [ဉာဏ+ဝုဍ္,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+664,R1,7,misread,ဎိ,ဍ္ဎိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+665,R2,4,book,သံဝေဂဿ,သံဝိဂ္ဂဿ,"printed list of corrections, scan 37",Claude
+666,R2,3,book,ဗောဓိယာ,ဗောဓိမာ,"printed list of corrections, scan 37",Claude
+667,R1,10,book,ဗဟုဘာဝေ။,ဗဟုဘာဝေါ။,"printed list of corrections, scan 37",Claude
+667,R3,6,book,၇၁။ (,၃၉။ (,"printed list of corrections, scan 38",Claude
+671,R3,8,book,၁၃။,၁၁။,"printed list of corrections, scan 38",Claude
+672,R2,6,book,ဉာဏဒုက္ခာ-,အညာဏဒုက္ခာ-,"printed list of corrections, scan 38",Claude
+672,R2,10,book,ယထာသဘာဝတော,ယာထာဝသဘာဝတော,"printed list of corrections, scan 38",Claude
+674,L1,6,book,ဝိသုဒ္ဓိ,ဝိသုဒ္ဓ-,"printed list of corrections, scan 38",Claude
+674,R1,7,misread,အနုံပရိဝတ္တ,အနုပရိဝတ္တ,"a mark stands over န, but smaller and more ragged than a normal ံ; it may be a speck of ink; second look (Gemini) agrees",Claude
+677,L2,16,book,ဝိသုဒ္ဓိ၊ဋီ၊၂။၄၇၅။,ဝိသုဒ္ဓိ၊ဋီ၊၂။၄၇၂။,"printed list of corrections, scan 38",Claude
+678,R1,11,book,၁၄၄),၁၁၄),"printed list of corrections, scan 38",Claude
+680,R2,5,book,ဩတပ္ပေတိ။,ဩကပ္ပေတိ။,"printed list of corrections, scan 38",Claude
+683,L2,10,book,ဉာတကအဉာတကဘာဝ,ဉာတကအညာတကဘာဝ,"printed list of corrections, scan 38",Claude
+683,L2,10,book,+အဉာတ-,+အညာတ-,"printed list of corrections, scan 38",Claude
+683,L2,13,book,အဉာတကော”တိ ဉာတကအဉာတကဘာဝံ,အညာတကော”တိ ဉာတကအညာတကဘာဝံ,"printed list of corrections, scan 38",Claude
+683,R3,3,misread,တတ္ထံ,တတ္ထ,"the mark over တ္ထ is flat and touches the letter, unlike ံ in the same line; it may be a speck of ink; second look (Gemini) agrees",Claude
+684,L1,11,book,အာဒိတော,အာဒိကော,"printed list of corrections, scan 38",Claude
+684,L3,4,book,ဇာ၊ဋ္ဌ၊၃။၂၆၃။,ဇာ၊ဋ္ဌ၊၃။၂၃၉။,"printed list of corrections, scan 38",Claude
+684,R2,12,book,သက္ကုဏေယျဋ္ဌေန,သက္ကုဏေယျဋ္ဌော,"printed list of corrections, scan 38",Claude
+688,R1,12,book,သစ်၊၁။၃၅၃။,သစ်၊၂။၃၅၃။,"printed list of corrections, scan 38",Claude
+688,R3,3,book,အာဝါဟဝိဝါဟသမ္ဗန္ဓေန,အာဝါဟဝိဝါဟသမ္ဗဒ္ဓေန,"printed list of corrections, scan 38",Claude
+693,L1,6,misread,ဉ ကာရ-,ဉကာရ-,only the space inside the word; the print has one word,Claude
+693,L3,3,book,သပဓာန,သပဒါန,"printed list of corrections, scan 38",Claude
+695,R2,9,book,ပြိတ္တာ။ တတ္ထ,ပြိတ္တာ။ တေ စ တတ္ထ,"printed list of corrections, scan 38",Claude
+696,R2,9,book,ဝိပ္ပါဝါ-,ဝိပ္ပဝါ-,"printed list of corrections, scan 38",Claude
+696,R3,11,misread,၄င၄။,၄၀၄။,၀ with a gap at the right,Claude
+697,R1,1,book,[ဉာတိဘာဝ + အဇနန],[ဉာတိဘာဝ+အဇာနန],"printed list of corrections, scan 38",Claude
+697,R1,3,book,ဉာတိဘာဝါဇနနာဒီသု,ဉာတိဘာဝါဇာနာဒီသု,"printed list of corrections, scan 38",Claude
+697,R1,4,book,ဘိက္ခုနီဘာဝါဇနနာဒိဝသေနာပိ,ဘိက္ခုနီဘာဝါဇာနနာဒိဝသေနာပိ,"printed list of corrections, scan 38",Claude
+697,R1,7,book,ဉာတိဘိက္ခု,ဉာတိဘိက္ခူ,"printed list of corrections, scan 38",Claude
+698,R2,5,misread,ပိတိတော ပါ,ပိတိတော ဝါ,"a closed ring with a hairline break at the top, not the wide opening of ပ in ပိတိတော beside it",Claude
+699,L2,7,book,ဉာတိ။,ဉာတီ။,"printed list of corrections, scan 38",Claude
+699,R1,8,book,ယာစိတော,အာယာစိတော,"printed list of corrections, scan 38",Claude
+700,L1,7,misread,ဎန (န) [ဉာတိဝိတက္က+ဝ,ဍ္ဎန (န) [ဉာတိဝိတက္က+ဝဍ္,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+700,L1,9,misread,ဎ,ဍ္ဎ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+702,L1,1,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L1,5,misread,ညာတိသမာဂမဒိဝသ (ပု) [ညာ,ဉာတိသမာဂမဒိဝသ (ပု) [ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L1,8,book,ကပိလဝတ္ထုံ,ကပိလဝတ္ထုပုရံ,"printed list of corrections, scan 38",Claude
+702,L1,9,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L1,11,misread,ညာတိသမ္ပတ္တိ (ထီ) [ညာ,ဉာတိသမ္ပတ္တိ (ထီ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L1,12,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L2,1,misread,ညာတိသမ္ပဒါ (ထီ) [ညာ,ဉာတိသမ္ပဒါ (ထီ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L2,2,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L2,4,misread,ညာတိသမ္ပဒါတိ ညာ,ဉာတိသမ္ပဒါတိ ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L2,7,misread,ညာတိသမ္ပဒါဟေတု (ပု) [ညာ,ဉာတိသမ္ပဒါဟေတု (ပု) [ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L2,9,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L3,1,misread,ညာတိသဟဿ (န) [ညာ,ဉာတိသဟဿ (န) [ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L3,4,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L3,6,misread,ညာတိသာမဏေရ (ပု) [ညာ,ဉာတိသာမဏေရ (ပု) [ဉာ,same letter as on the pages around it: ဉ,Claude
+702,L3,8,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R1,4,misread,ညာတိသာလောဟိတ(ပု)[ညာ,ဉာတိသာလောဟိတ(ပု)[ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R1,6,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R1,9,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R2,3,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R2,6,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R2,8,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R2,9,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R2,11,misread,ညာယန္တိဝါတိ ညာ,ဉာယန္တိဝါတိ ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R2,13,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R3,1,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+702,R3,3,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L1,10,misread,ညာတိသာလောဟိတကရဏီယ (န) [ညာ,ဉာတိသာလောဟိတကရဏီယ (န) [ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L1,12,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L1,13,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L2,1,misread,ညာတိသာလောဟိတဘာဝ (ပု) [ညာ,ဉာတိသာလောဟိတဘာဝ (ပု) [ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L2,4,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L2,7,misread,ညာတိသာလောဟိတိတ္ထီ (ထီ) [ညာ,ဉာတိသာလောဟိတိတ္ထီ (ထီ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L2,9,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L3,1,misread,ညာတိသိနေဟ (ပု) [ညာ,ဉာတိသိနေဟ (ပု) [ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L3,3,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L3,6,misread,ညာတိသိနေဟယုတ္တ ( တိ ) [ညာ,ဉာတိသိနေဟယုတ္တ ( တိ ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+703,L3,8,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R1,1,misread,ညာတိသုဟဇ္ဇ (ပု) [ညာ,ဉာတိသုဟဇ္ဇ (ပု) [ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R1,3,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R1,7,misread,ညာတိသုဟဇ္ဇမဏ္ဍလ (န) [ညာ,ဉာတိသုဟဇ္ဇမဏ္ဍလ (န) [ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R1,9,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R2,1,misread,ညာတိသေဋ္ဌ (ပု) [ညာ,ဉာတိသေဋ္ဌ (ပု) [ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R2,4,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R2,5,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R2,7,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R3,1,misread,ညာတိဟေတု (ပု) [ညာ,ဉာတိဟေတု (ပု) [ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R3,2,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R3,3,misread,ညာတိပစ္စယာ ညာ,ဉာတိပစ္စယာ ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R3,6,misread,ညာတု (တိ) [ညာ + တု။ ဇာနာတီတိ ညာ,ဉာတု (တိ) [ဉာ + တု။ ဇာနာတီတိ ဉာ,same letter as on the pages around it: ဉ,Claude
+703,R3,9,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+704,L1,1,misread,ညာတုံ (ကြိ၊ဝိ) [ညာ,ဉာတုံ (ကြိ၊ဝိ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+704,L1,2,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+704,L3,1,misread,ညာတုကာမ (တိ) [ညာ,ဉာတုကာမ (တိ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+704,L3,3,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R1,1,misread,ညာတုကာမတာ (ထီ)[ညာ,ဉာတုကာမတာ (ထီ)[ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R1,5,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R1,10,misread,ညာတုဉ္ဆ (ပု) [ညာ,ဉာတုဉ္ဆ (ပု) [ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R2,1,misread,ညာတုဉ္ဆန (န) [ညာ,ဉာတုဉ္ဆန (န) [ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R2,5,misread,ညာတေယျ (တိ) [ညာ+တေယျ။ ညာတဗ္ဗံ ညာ,ဉာတေယျ (တိ) [ဉာ+တေယျ။ ဉာတဗ္ဗံ ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R2,8,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R2,10,misread,ညာတေယျန္တိ အာဒီသု ညာ,ဉာတေယျန္တိ အာဒီသု ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R3,1,misread,ညာပက (တိ) [ညာ+ဏာပေ+ဏွု။ ညာ,ဉာပက (တိ) [ဉာ+ဏာပေ+ဏွု။ ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R3,2,misread,ညာပေတီတိ ညာ,ဉာပေတီတိ ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R3,3,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+704,R3,5,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L1,6,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L1,7,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L1,8,misread,ညာပကကာရဏ (န) [ညာ,ဉာပကကာရဏ (န) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L1,10,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L1,11,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L2,1,misread,ညာပကကာရဏဝေဝစန (န) [ညာ,ဉာပကကာရဏဝေဝစန (န) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L2,4,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L2,6,misread,ညာပကညာပေတဗ္ဗတာ (ထီ) [ညာပက+ညာ,ဉာပကဉာပေတဗ္ဗတာ (ထီ) [ဉာပက+ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L2,8,misread,ညာပကညာ,ဉာပကဉာ,same letter as on the pages around it: ဉ,Claude
+705,L3,1,misread,ညာပကတ္ထ (တိ) [ညာ,ဉာပကတ္ထ (တိ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L3,3,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L3,4,misread,ညာပကနိဒဿန (န) [ညာ,ဉာပကနိဒဿန (န) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L3,6,book,နိဿဂ္ဂဝစနံ,နိဿက္ကဝစနံ,"printed list of corrections, scan 38",Claude
+705,L3,7,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L3,8,misread,ညာပကနိဒဿနန္တိ ညာ,ဉာပကနိဒဿနန္တိ ဉာ,same letter as on the pages around it: ဉ,Claude
+705,L3,10,misread,ညာပကနိမိတ္တဘာဝ ( ပု ) [ညာ,ဉာပကနိမိတ္တဘာဝ ( ပု ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R1,2,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R1,5,misread,ညာပကပုဂ္ဂလ (တိ) [ညာ,ဉာပကပုဂ္ဂလ (တိ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R1,8,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R1,10,misread,ညာပကဘာဝနိဒဿန (န) [ညာ,ဉာပကဘာဝနိဒဿန (န) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R1,12,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R2,1,misread,ညာပကလက္ခဏ (တိ) [ညာ,ဉာပကလက္ခဏ (တိ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R2,3,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R2,5,misread,ညာပကသာဓနီယ (တိ) [ညာ,ဉာပကသာဓနီယ (တိ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R2,7,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R3,1,misread,ညာပကဟေတု (ပု) [ညာပက + ဟေတု] ညာ,ဉာပကဟေတု (ပု) [ဉာပက + ဟေတု] ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R3,3,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R3,4,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R3,7,misread,ညာပကဟေတုဒဿန (န) [ညာ,ဉာပကဟေတုဒဿန (န) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R3,10,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R3,12,misread,ညာပန (န၊ထီ) [ညာ,ဉာပန (န၊ထီ) [ဉာ,same letter as on the pages around it: ဉ,Claude
+705,R3,14,misread,ညာ,ဉာ,same letter as on the pages around it: ဉ,Claude
+708,R3,4,misread,ဉ တွာ,ဉတွာ,only the space inside the word; the print has one word,Claude
+709,R1,6,book,အာရာ-,န အာရာ-,"printed list of corrections, scan 38",Claude
+709,R3,15,misread,ဉ တွာ,ဉတွာ,only the space inside the word; the print has one word,Claude
+710,L1,11,misread,ဧတဒဝေါ စ,ဧတဒဝေါစ,only the space inside the word; the print has one word,Claude
+711,L2,12,book,ပါကဋော ဘဝတိ။,ပါကဋာ ဘဝတိ။,"printed list of corrections, scan 38",Claude
+711,R1,4,book,ဝေဒါ ဝဒန္တိ,ဝေဒါတိ ဝဒန္တိ,"printed list of corrections, scan 38",Claude
+713,L2,4,book,အာသင်္ကရာကာရေန,အသင်္ကရာကာရေန,"printed list of corrections, scan 38",Claude
+714,L3,7,book,လိင်္ဂတ္ထေ,လိင်္ဂတ္တေ,"printed list of corrections, scan 38",Claude
+714,R3,2,misread,သိဆိုက်,သိထိုက်,no inner loop as in ဆ; it is a ထ whose left ring is broken at the left,Claude
+717,L1,1,misread,▢၆၄။,၁၆၄။,၁ with a blot,Claude
+719,L3,2,misread,ဘာ▢တေ,ဘာသတေ,သ with a gap at the top,Claude
+722,L1,10,misread,ပြုစုဘော်မူ,ပြုစုတော်မူ,"a broken တ: the left ring has ink where a ဘ is open, and only a thin gap low down",Claude
+723,L1,4,misread,ဘောင်ဖီလာ,တောင်ဖီလာ,a တ with a hairline break at the left; a ဘ is wide open there,Claude
+725,L1,9,book,ယင်း ဌ-,[ယင်း ဌ-,"printed list of corrections, scan 39",Claude
+732,R3,8,misread,ဌပယိ မှ,ဌပယိမှ,only the space inside the word; the print has one word,Claude
+733,L1,10,book,ဥဗ္ဘတ္တေတွာ,ဥဗ္ဗတ္တေတွာ,"printed list of corrections, scan 39",Claude
+733,L1,13,book,တာ သမ္မုခါ,တဝ သမ္မုခါ,"printed list of corrections, scan 39",Claude
+736,L3,5,misread,ဣကိ,ဣတိ,a တ with a hairline break at the bottom of the left ring; a က is wide open there,Claude
+737,L1,5,misread,ဌပိဘ,ဌပိတ,"a broken တ: ink where a ဘ is open. But L1:7 (the example) prints ဌပိဘကဉ္စနရူပကံ with a real ဘ, so a ဘ is not quite excluded here",Claude
+737,L2,1,book,ဌပိတကဏ္ဍက,ဌပိတကဏ္ဋက,"printed list of corrections, scan 39",Claude
+737,L2,1,book,ဌပိတ+ကဏ္ဍက,ဌပိတ+ကဏ္ဋက,"printed list of corrections, scan 39",Claude
+737,L2,4,book,ဌပိတကဏ္ဍကေသု,ဌပိတကဏ္ဋကေသု,"printed list of corrections, scan 39",Claude
+737,L3,5,misread,ဌပိဟ,ဌပိတ,"a တ with a small break at the top of the left ring; a ဟ is wide open there. No + is printed between ကရဉ္ဇ and ဗီဇ, only the line break",Claude
+737,R3,10,book,နိဂ္ဂတယုတ္တာနံ,နိဂ္ဂတသုတ္တာနံ,"printed list of corrections, scan 39",Claude
+743,L3,5,book,အက္ခိနိ။,အက္ခီနိ။,"printed list of corrections, scan 39",Claude
+743,R2,8,book,န ဟောန္တိ။,န ဟောန္တီ။,"printed list of corrections, scan 39",Claude
+744,R1,1,misread,ဎဘာ့,ဍ္ဎဘာ,the scan has ဘာဂေါ; the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+744,R2,4,misread,ဎန ပရိက,ဍ္ဎန ပရိကဍ္,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+745,R3,4,book,နှာရု,နှာရူ,"printed list of corrections, scan 39",Claude
+746,L1,7,book,လာဘမာနဿေဝ,လဘမာနဿေဝ,"printed list of corrections, scan 39",Claude
+747,L1,5,book,ပိဋ္ဌိကဏ္ဍကဋ္ဌီနိ,ပိဋ္ဌိကဏ္ဋကဋ္ဌီနိ,"printed list of corrections, scan 39",Claude
+747,R1,12,book,သံ၊ဋီ၊၂။၂၆၈။,သံ၊ဋီ၊၂။၁၆၈။,"printed list of corrections, scan 39",Claude
+748,L2,4,book,ပိဋ္ဌိကဏ္ဍကဋ္ဌာနေ,ပိဋ္ဌိကဏ္ဋကဋ္ဌာနေ,"printed list of corrections, scan 39",Claude
+748,R1,3,book,သမ္မာ ဌပီယတိ။,သမ္မာ ဌပိယတိ။,"printed list of corrections, scan 39",Claude
+748,R2,8,book,ဝီဟိ,ဝီဟီ,"printed list of corrections, scan 39",Claude
+750,L2,10,misread,သြ,ဩ,same printed sign as ဩ on other pages; only our typing was wrong (သ + ြ),Claude
+750,L3,9,misread,ခိုင်္ခံ့,ခိုင်ခံ့,"a full-size င with an ordinary ် stands before ခံ့, nothing is stacked. The same misreading is at 751:R3:6 (30.1 of this entry), where the scan also shows ခိုင်ခံ့",Claude
+751,R3,6,misread,ခိုင်္ခံ့,ခိုင်ခံ့,"a full-size င with an ordinary ်, nothing is stacked",Claude
+752,L3,3,book,သော ဧဝ ပုဂ္ဂလော,သော ဧဝ စ ပုဂ္ဂလော,"printed list of corrections, scan 39",Claude
+752,R1,9,book,မနသိကရိ-,မနသိ က-,"printed list of corrections, scan 39",Claude
+752,R2,2,misread,ထားဘတ်,ထားတတ်,a တ with a small break high at the left; a ဘ is open lower down and wider,Claude
+752,R3,3,misread,ခိုင်္ခံ့,ခိုင်ခံ့,"a full-size င with an ordinary ် stands before ခံ့, nothing is stacked",Claude
+757,L1,4,book,၃၂၁။,၃၁၂။,"printed list of corrections, scan 39",Claude
+757,L1,12,book,ဌာနိယာ,ဌာနီယာ,"printed list of corrections, scan 39",Claude
+757,L2,3,book,တိဋ္ဌန္တိ။,တိဋ္ဌန္တာ။,"printed list of corrections, scan 39",Claude
+758,L2,8,book,ကာယယန္တမှိ၊,ကာယယန္တမ္ပိ၊,"printed list of corrections, scan 39",Claude
+758,L2,11,book,၃။၃၅၃။,၁။၃၅၃။,"printed list of corrections, scan 39",Claude
+758,L3,3,misread,၁၃၆။,၁၄၆။,၄ in the scan,Claude
+758,L3,7,book,နိသဇ္ဇာဒိပရိက္ခေပေါ,နိသဇ္ဇာဒိပဋိက္ခေပေါ,"printed list of corrections, scan 39",Claude
+758,R3,6,book,ဒဋ္ဌု,ဒုဋ္ဌု,"printed list of corrections, scan 39",Claude
+759,L2,1,book,ကာရဏဉှိ ယသ္မာ ဖလံ,ကာရဏဉှိ ယသ္မာ တတ္ထ ဖလံ,"printed list of corrections, scan 39",Claude
+759,L2,5,book,၅၄၉။,၅၄၈။,"printed list of corrections, scan 39",Claude
+759,R1,6,book,(ဇာ၊၂။၂၁၅),(ဇာ၊၂။၂၀၅),"printed list of corrections, scan 39",Claude
+761,R3,1,book,သညာပနိ-,သညာပနီ-,"printed list of corrections, scan 39",Claude
+764,R1,8,book,အဘိ၊ဋ္ဌ။၃၈၃။,အဘိ၊ဋ္ဌ၊၂။၃၈၃။,"printed list of corrections, scan 39",Claude
+765,R1,5,book,၃၁၀။,၃၀၁။,"printed list of corrections, scan 39",Claude
+765,R3,5,book,၁၇၄။,၁၇၉။,"printed list of corrections, scan 39",Claude
+767,L1,4,book,ဟေတုပစ္စယာ,ဟေတူ ပစ္စယာ,"printed list of corrections, scan 39",Claude
+767,R3,3,book,တဿာ,တဿ,"printed list of corrections, scan 39",Claude
+768,L2,14,book,ဘာဝ-,သဝ-,"printed list of corrections, scan 40",Claude
+770,L1,4,book,မ။ဋ္ဌ၊၃။၃၂၇။,မ၊ဋီ၊၃။၃၂၇။,"printed list of corrections, scan 40",Claude
+770,R2,12,misread,ကတာ ပရာဓာ,ကတာပရာဓာ,only the space inside the word; the print has one word,Claude
+771,L2,7,book,ဥပန္နာနံ,ဥပ္ပန္နာနံ,"printed list of corrections, scan 40",Claude
+772,L2,7,book,ယ။ဋီ။၆၇၁။,ယ၊ဋီ၊၁။၆၇၁။,"printed list of corrections, scan 40",Claude
+772,L3,5,book,ကင်္ခါ၊ဋီ၊သစ်။၂၀။,ကင်္ခါ၊ဋီ၊သစ်။၂၀၀။,"printed list of corrections, scan 40",Claude
+772,R1,10,book,သင်္ဂဏှတော။,သင်္ဂဏှနတော။,"printed list of corrections, scan 40",Claude
+773,L1,9,book,ဏာဝါဒါ,ဏဝါဒါ,"printed list of corrections, scan 40 (the list has လက္ခဏဝါဒီ; the source has လက္ခဏဝါဒါ)",Claude
+773,L2,8,book,အဘိ၊ဋ္ဌ၊၂။၁၀၀။,အဘိ၊ဋ္ဌ၊၂။၁၄၁။,"printed list of corrections, scan 40",Claude
+773,R1,9,book,မနုဿေသု ဒေဝေသူတိ,မနုဿေသု စ ဒေဝေသူတိ,"printed list of corrections, scan 40",Claude
+773,R2,8,book,တထာကာရဏံ,တထာကရဏံ,"printed list of corrections, scan 40",Claude
+775,R2,10,book,ဒုမ္မင်္ကူနံ,ဒုမ္မင်္ကူနံ ပုဂ္ဂလာနံ,"printed list of corrections, scan 40",Claude
+777,L3,2,misread,ပြဘတ်,ပြတတ်,"a broken တ: the left ring has ink where a ဘ is open, and only a small gap low down",Claude
+777,L3,7,book,အဝဋ္ဌာနာဘာဝပရိဒီပနံ,အဝဋ္ဌာနာဘာဝဒီပနံ,"printed list of corrections, scan 40",Claude
+788,R1,15,book,၄၂-၇-၈။,၄၂၇-၈။,"printed list of corrections, scan 40",Claude
+790,L3,5,misread,တဉှ,တဉ္စ,"below ဉ stands a small စ (oval with an upright bar), the same as in ပါသဉ္စ 814:R2:8; not ှ. The sub-commentary has tañca kho vātamukhe",Claude
+791,L1,1,misread,ဌိတပုရိသံ,ဌိတပုရိသ,"a speck of ink, no ံ",Claude
+792,R3,4,book,မရိယဝတ္တီ(ဇာ,ဌိတမရိယဝတ္တီ(ဇာ,"printed list of corrections, scan 40",Claude
+793,R3,5,misread,စျာ,ဈာ,same letter as on the pages around it: ဈ,Claude
+802,L1,9,misread,ဝုတ္တံဌိတိဘာဂိနီ,ဝုတ္တံ ဌိတိဘာဂိနီ,only the space between two words,Claude
+804,L1,2,misread,ဎော,ဍ္ဎော,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+804,L1,7,misread,ဎော။ ဇာ၊၁။၆၇။ ဒယှတီတိ ဒ,ဍ္ဎော။ ဇာ၊၁။၆၇။ ဒယှတီတိ ဒဍ္,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+806,L1,5,misread,၃၂၄။,၃၂၀။,"၀ with a gap at the right, no ၄",Claude
+816,L1,10,misread,ကာရိယီဘမျိုး,ကာရိယီတမျိုး,"worn တ: the break in the ring is very small, about a third of the opening of a ဘ on this page",Claude
+816,R2,7,misread,ဏ္ဟာနံ။ တဏ္ဟဟတိ။ ရူ။၄၉။ သဏ္ဟိ,ဏ္ဌာနံ။ တဏ္ဌဟတိ။ ရူ။၄၉။ သဏ္ဌိ,the scan has ဏ္ဌ,Claude
+823,R2,6,misread,စဘုဗ္ဗိဓ,စတုဗ္ဗိဓ,"worn တ: the break in the ring is small, about half the opening of a ဘ; the print is thin here",Claude
+824,R3,7,misread,တင့်ဘယ်,တင့်တယ်,worn တ: the break is clearly smaller than the opening of ဘ in ဘိတ in the same line; not quite certain,Claude
+830,R2,2,misread,သြ,ဩ,same printed sign as ဩ on other pages; only our typing was wrong (သ + ြ),Claude
+832,L1,8,misread,ဇီဝိဘ,ဇီဝိတ,"worn တ: the break in the ring is very small, about a third of the opening of a ဘ",Claude
+838,R1,3,misread,စီခြယ် အပ်သော,စီခြယ်အပ်သော,only the space inside the word; the print has one word,Claude
+841,L2,3,misread,ဆာံဓိက,ဆာဓိက,"a speck of ink, no ံ",Claude
+842,L2,10,misread,ဆိန္နာံ,ဆိန္နာ,"a flat speck of ink close above န္န, no ံ (ံ in the same line is a round dot, higher up)",Claude
+843,L1,1,misread,ဇနနံယနံ (န့),ဇနနယန (န),"specks of ink, no ံ (the dots are heavier than ံ; the bracket has ဇန+နယန)",Claude
