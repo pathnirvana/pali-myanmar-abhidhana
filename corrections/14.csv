@@ -1,13 +1,16 @@
 scan_page,strip,line,kind,old,new,reason,who
 35,R3,4,misread,ပညာ--တို့၌,ပညာ-တို့၌,one dash with a break in the ink; both bits together are as long as the dash before ပညာ,Claude
 59,R3,11,misread,▢မ္မ၊ဋ္ဌ,ဓမ္မ၊ဋ္ဌ,"broken letter, legible in the scan",Claude
+97,R1,5,misread,သ+ဉံ,သ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 99,L2,6,misread,ဋိဝါဟန (တိ),ပဋိဝါဟန (တိ),the first letter is lost at the edge of the scan; the etymology and the order of the headwords give it,Claude
 104,L3,4,misread,▢ဋိဝိဇ္ဈနက,ပဋိဝိဇ္ဈနက,the first letter is lost at the edge of the scan; the etymology and the order of the headwords give it,Claude
 104,L3,8,misread,▢ဋိဝိဇ္ဈနကပုဂ္ဂလ,ပဋိဝိဇ္ဈနကပုဂ္ဂလ,the first letter is lost at the edge of the scan; the etymology and the order of the headwords give it,Claude
+128,L1,8,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 162,L3,11,misread,▢▢ရီ၊ဋ္ဌ,ထေရီ၊ဋ္ဌ,"faint letters, legible in the scan",Claude
 219,L2,9,misread,▢ဋိဟရဏက,ပဋိဟရဏက,the first letter is lost at the edge of the scan; the etymology and the order of the headwords give it,Claude
 219,L3,1,misread,▢ဋိဟရဏကပက္ခ,ပဋိဟရဏကပက္ခ,the first letter is lost at the edge of the scan; the etymology and the order of the headwords give it,Claude
 219,L3,8,misread,▢ဋိဟရဏကမ္မ,ပဋိဟရဏကမ္မ,the first letter is lost at the edge of the scan; the etymology and the order of the headwords give it,Claude
+223,L2,6,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 291,L3,4,misread,▢ဌမာဟာရကထာ,ပဌမာဟာရကထာ,the first letter is lost at the edge of the scan; the etymology and the order of the headwords give it,Claude
 291,L3,9,misread,▢▢မာဟာရဒါယက,ပဌမာဟာရဒါယက,the first letter is lost at the edge of the scan; the etymology and the order of the headwords give it,Claude
 297,L3,9,misread,ရှိခိုး--မှုကို,ရှိခိုး-မှုကို,"one thin dash, broken in the middle; it is as long as the single dashes in the same line",Claude
@@ -23,15 +26,22 @@ scan_page,strip,line,kind,old,new,reason,who
 382,R3,11,misread,ပ▢ၑ္ဌပဒံ,ပၖၑ္ဌပဒံ,"the vowel sign was corrected on the plate, blotted but legible",Claude
 391,R3,4,misread,အယမေဂ,အယမေဝ,broken letter: ဝ with gaps in the print,Claude
 395,L2,3,misread,စဟင်,စတင်,"broken တ: the ring has only a small gap at the top, much smaller than in the true ဟ on the same page",Claude
+396,L2,7,misread,တ+ဉံ,တ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 437,R2,6,misread,ပတိ▢ပလာသော,ပတိတပလာသော,"faint letter, legible in the scan",Claude
 439,L3,2,misread,ဘူ▢ိယံ,ဘူမိယံ,faint letter; the word is certain,Claude
+445,R1,1,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
 450,L1,3,misread,ဝါင်္ထေ,ဝါရ်္ထေ,"the sign over ထ is the reph, same shape as in ဥပသရ်္ဂသျ 459:L1:4, not the kinzi. သွာထေ on the same line is printed without any reph (book slip for သွာရ်္ထေ). The kind of part should be Sanskrit",Claude
 450,R3,9,misread,+ဂစန,+ဝစန,broken ဝ: a round ring with one small gap at the lower right; a real ဂ has two feet and a wide opening,Claude
 458,R2,6,misread,စ▢ထောမ,စ။ထောမ,blotted full stop before the name of the source,Claude
+486,L1,8,misread,နဝဎု,နဝဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude
+536,L2,6,misread,ဒဝဎု,ဒဝဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude
 565,R3,5,misread,ပြဒက္▢ိဏ,ပြဒက္ခိဏ,"blotted letter, legible in the scan",Claude
 565,R3,10,misread,ကြီးပွါ▢,ကြီးပွါး,sign cut at the edge of the scan,Claude
 595,L3,7,misread,ဝဇိရ၊▢,ဝဇိရ။,a pen mark after the full stop,Claude
+605,R3,4,misread,အဎု,အဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude
 636,R2,6,misread,ပဉမ,ပဥမ,"the print uses one shape for ဉ and ဥ; here it is the vowel ဥ (pauma), as our text has at the other places of this Prakrit word",Claude
 658,R2,6,misread,က▢ဋ္ဌ▢▢,ကမ္မဋ္ဌာန်း,faint letters; the rests fit only this word,Claude
 668,L2,4,misread,၁စနာလင်္ကာရ,ဝစနာလင်္ကာရ,"broken ဝ: the ring is larger and its gap at the left narrower than in ၁, with cut-off ends",Claude
 679,L3,10,misread,ပန္ထာဒေ▢▢▢၊,ပန္ထာဒေၐး၊,"blotted, legible in the scan",Claude
+757,R3,11,misread,အဍ္ဎု,အဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+783,L1,3,misread,နိကဎု,နိကဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude

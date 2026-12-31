@@ -1,0 +1,78 @@
+scan_page,strip,line,kind,old,new,reason,who
+35,L1,3,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+35,R3,9,misread,ပဍ္ဎု,ပဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+51,R2,6,misread,ယ+ဉံ,ယ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+71,R2,11,misread,ဝဍ္ဎေု,ဝဍ္ဎေ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+79,L3,6,misread,ပေ+ဉံ,ပေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+79,R1,1,misread,ရ+ဉံ,ရ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+93,R1,4,misread,ဝဍ္ဎို,ဝဍ္ဎိ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+104,R2,1,misread,ဝဍ္ဎို,ဝဍ္ဎိ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+133,R1,3,misread,ဝဍ္ဎို,ဝဍ္ဎိ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+216,R2,4,misread,အဎု,အဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude
+251,L1,10,misread,ဇိ+ဉံ,ဇိ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+252,R2,8,misread,နာ+ဉံ,နာ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+253,L3,10,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+306,L2,9,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+306,L3,1,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+306,L3,2,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+306,L3,3,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+312,L3,4,misread,ပေ+ဉံ,ပေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+317,R1,2,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+318,L1,3,misread,အဍ္ဎု,အဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+326,L1,4,misread,ဏှာ+ဉံ,ဏှာ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+355,R1,3,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+366,R2,5,misread,ဇ+ဉံ,ဇ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+379,R1,5,misread,ပဍ္ဎု,ပဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+391,R1,4,misread,ဝဍ္ဎီု,ဝဍ္ဎီ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+404,R3,6,misread,အဍ္ဎု,အဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+404,R3,10,misread,အဍ္ဎု,အဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+411,R2,3,misread,ဒဍ္ဎုံ,ဒဍ္ဎံ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+427,R2,1,misread,ဝုဍ္ဎု,ဝုဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+430,R3,4,misread,ဝဍ္ဎို,ဝဍ္ဎိ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+434,L3,8,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+449,L1,11,misread,ဝဍ္ဎို,ဝဍ္ဎိ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+460,R2,4,misread,ဒဍ္ဎုဂ,ဒဍ္ဎဂ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+460,R2,4,misread,ဒဍ္ဎု+,ဒဍ္ဎ+,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+460,R2,6,misread,ဒဍ္ဎု,ဒဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+470,L3,1,misread,ယ+ဉံ,ယ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+470,R1,7,misread,ဝ+ဉံ,ဝ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+476,R2,1,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+547,L3,8,misread,ဝဍ္ဎို,ဝဍ္ဎိ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+555,R1,3,misread,ဉံ၊ ဉံ-ကို,ဥံ၊ ဥံ-ကို,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+558,R1,2,misread,အဍ္ဎု,အဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+560,L1,2,misread,ဝုဍ္ဎု,ဝုဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+562,L3,5,misread,ဉံ],ဥံ],the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+569,L1,9,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+569,L2,10,misread,ဝုဍ္ဎို,ဝုဍ္ဎိ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+576,L2,3,misread,အဍ္ဎု,အဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+601,L2,8,misread,ဒဍ္ဎု,ဒဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+610,L2,8,misread,အ+ဉံ,အ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+629,R1,5,misread,ဒဍ္ဎုံ,ဒဍ္ဎံ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+635,L3,3,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+650,R2,7,misread,ဉံ,ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+657,L2,8,misread,ယ+ဉံ၊ ဉံ-ကို,ယ+ဥံ၊ ဥံ-ကို,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+669,R2,11,misread,ပယ်ာပ္တိ,ပရ်္ယာပ္တိ,"The mark over ယ is the small repha (ry), not the asat: paryāpti. The next line ဝျပ္ကတ is as printed (probably meant ဝျာပၖတ), no change there.",Claude
+671,R3,4,misread,ဝုဍ္ဎု,ဝုဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+674,L1,7,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+685,L2,8,misread,ဉံ,ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+694,R1,2,misread,ယဍ္ဎု,ယဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+703,L3,7,misread,ရ+ဉံ,ရ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+704,L1,4,misread,ကဍ္ဎို,ကဍ္ဎိ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+706,R3,3,misread,ဝဍ္ဎို,ဝဍ္ဎိ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+710,L2,9,misread,ဌာ+ဉံ,ဌာ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+710,R1,5,misread,အဍ္ဎု,အဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+719,R3,7,misread,)+ဉံ,)+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+753,R2,4,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+759,L3,9,misread,တု+ဉံ,တု+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+788,L3,7,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+821,R1,3,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+866,R3,1,misread,ယ+ဉံ,ယ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+890,R3,4,misread,အနံု့,အနုံ့,The print shows the normal အနုံ့. Our text has the anusvara and ု in the wrong code order.,Claude
+892,L1,7,misread,နံု,နုံ,the two vowel signs stood in the wrong order; the print shows the normal ုံ,Claude
+892,L3,8,misread,အနံု,အနုံ,the two vowel signs stood in the wrong order; the print shows the normal ုံ,Claude
+892,R3,10,misread,အဍ္ဎု,အဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+894,L2,10,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+901,R2,4,misread,ပေ+ဉံ,ပေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+910,R2,1,misread,နိက္ကဎိုတွာ,နိက္ကဍ္ဎိတွာ,The printed sign is the stack ဍ္ဎ (same shape as in ဝဍ္ဎ on page 35); its tail was read as ု.,Claude
+938,R2,6,misread,ယ+ဉံ,ယ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+938,R3,4,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude

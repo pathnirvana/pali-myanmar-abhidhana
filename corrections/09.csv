@@ -34,7 +34,7 @@ scan_page,strip,line,kind,old,new,reason,who
 110,L1,3,misread,ဉံ,ဥံ,ဉ was written for ဥ,Claude
 110,L3,7,book,(န),(တိ),"printed list of corrections (page 58, column ပ, line 27)",Claude
 116,L1,3,misread,စပက,စၑက,"the letter has a dot inside: ၑ, not ပ",Claude
-118,L3,9,misread,ဎု,ဍ္ဎု,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+118,L3,9,misread,ဎု,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
 123,R2,3,misread,တၖၐ္ဏါ,တၖၑ္ဏါ,"the letter is ပ-shaped with a dot: ၑ, not ၐ; a hyphen at the line end stands before သံ, so သံ is separate",Claude
 128,R3,1,misread,ဂုဏ္ဍိတ,ဂုဏ္ဌိတ,"the lower letter is ဌ, as in the etymology",Claude
 128,R3,2,misread,ဂုဏ္ဍိတ,ဂုဏ္ဌိတ,"the lower letter is the same ဌ as in 128:R3:6 and unlike ဍ in ပဏ္ဍိတ; the headword at 128:R3:1 has the same misreading (ဂုဏ္ဍိတ, print ဂုဏ္ဌိတ)",Claude
@@ -108,7 +108,7 @@ scan_page,strip,line,kind,old,new,reason,who
 369,L3,5,misread,ဏ္ဍိ,ဏ္ဌိ,the scan has သဏ္ဌိ,Claude
 375,L2,7,misread,ရွှံမုန်းသော,ရွံမုန်းသော,plain triangle without the long foot to the left that ွှ has in ရွှေ,Claude
 382,L1,2,misread,မိမ္ဗဒုတွစော်,မိမၖဒုတွစော်,"below မ stands the sign ၖ, same shape as in ဝၖဏ (324:R3:2), not ္ဗ",Claude
-387,R2,10,misread,ဎို,ဍ္ဎို,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+387,R2,10,misread,ဎို,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
 388,R2,6,misread,စျာ,ဈာ,same letter as in ဈာန် on other pages; only our typing was different,Claude
 392,L2,1,misread,တာရကိဘ,တာရကိတ,တ with a small break in the left ring; broken in the print: the gap is too small for the letter we read; compared with the same letters near by,Claude
 392,L3,1,misread,တာရင်္ကိဘ,တာရင်္ကိတ,တ with a small break in the left ring; broken in the print: the gap is too small for the letter we read; compared with the same letters near by,Claude
@@ -142,7 +142,7 @@ scan_page,strip,line,kind,old,new,reason,who
 471,R2,3,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
 471,R2,7,misread,ဎ,ဍ္ဎ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
 479,R2,7,book,ဝိနာသော၊,ဝိနာသော,"printed list of corrections (page 427, column ဒု, line 16)",Claude
-488,L3,7,misread,ဎို,ဍ္ဎို,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
+488,L3,7,misread,ဎို,ဍ္ဎိ,"the joined letter ဍ္ဎ was read as ဎ, ဎု or ဃု",Claude
 499,R2,10,misread,ဝိမွမေဒိနီ,ဝိၑွမေဒိနီ,"the letter is an open ပ shape with a free dot (ၑ), unlike the မ of မေ beside it; not ၐ, which has the ဂ shape (Viśva would need ၐ)",Claude
 505,R1,5,misread,ဏု,ဏ္ဋ,the scan has ကဏ္ဋကေန,Claude
 510,R1,4,misread,သာရှဲသည်၏,သာရှိသည်၏,"the sign above is the lower half of a broken ring (ိ), not the slanting stroke ဲ",Claude

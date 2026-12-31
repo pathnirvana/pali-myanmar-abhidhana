@@ -1,4 +1,5 @@
 scan_page,strip,line,kind,old,new,reason,who
+160,R3,8,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 162,R1,10,misread,နတ္▢ိ,နတ္ထိ,"broken letter, legible in the scan",Claude
 205,L3,6,misread,ဒီဃ်နာဒ,ဒီရ်္ဃနာဒ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
 205,L3,7,misread,ဒီဃ်ရာဝ,ဒီရ်္ဃရာဝ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
@@ -10,6 +11,7 @@ scan_page,strip,line,kind,old,new,reason,who
 223,R3,1,misread,နိဒေါ်ဇ,နိရ်္ဒေါၐ,"The mark sits over ဒ (the repha ရ်္) and the last letter is ၐ with its inner dot, not ဇ.",Claude
 223,R3,4,book,ဒေါသာဒေါသာ,ဒေါသဒေါသာ,"printed list of corrections (page 186, column ဒု, line 21)",Claude
 234,L2,4,misread,သုတ္ဘနိ,သုတ္တနိ,name of the book; looked at in the scan,Claude
+240,L3,3,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 240,L3,7,misread,နိင်္ဒုးခ,နိရ်္ဒုးခ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
 242,R2,7,misread,နိင်္ဒေၐ,နိရ်္ဒေၐ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
 246,L1,9,book,ဣဒါနိ တမတံ,ဣဒါနိ တမတ္ထံ,"printed list of corrections (page 209, column ပ, line 9)",Claude
@@ -20,10 +22,13 @@ scan_page,strip,line,kind,old,new,reason,who
 262,R1,6,misread,▢-ပါး,၂-ပါး,"only the stem of the digit is printed, as in other broken ၂",Claude
 284,R1,8,misread,▢ုတ္တာ,ဝုတ္တာ,broken letter; the source has vuttā,Claude
 287,L3,11,book,နှစ်ဦးသာတို့၏,နှစ်ဦးသားတို့၏,"printed list of corrections (page 250, column ပ, line 29)",Claude
+298,L3,1,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 330,L1,9,book,ဘိက္ခူတိ,ဘိက္ခုတိ,"printed list of corrections (page 293, column ပ, line 9)",Claude
+349,R2,7,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 356,L3,10,misread,ဖလိ▢နာ,ဖလိနော,broken vowel sign; the source has phalino,Claude
 361,L3,8,misread,၂၅▢,၂၅၈,smudged digit; the quotation stands on page 258 of the source,Claude
 365,R2,5,book,ဝိပကိဏ္ဏ,ဝိပ္ပကိဏ္ဏ,"printed list of corrections (page 328, column ဒု, line 12)",Claude
+372,R2,8,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 375,L3,5,misread,နိင်္ဝနမာတြ,နိရ်္ဝနမာတြ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
 376,R2,1,misread,၈▢,၈၂,only the stem of the digit is printed; the word stands on page 82 of the source,Claude
 377,R1,9,misread,နိင်္ဝတ္တ,နိရ်္ဝတ္တ,"the sign over the letter is the Sanskrit r (reph), which has the same shape as kinzi or a killer; only our typing was different",Claude
@@ -57,6 +62,9 @@ scan_page,strip,line,kind,old,new,reason,who
 562,R2,2,misread,ဘ်သ,ရ်္ဘသ,Reph on bha (nirbhasthana as printed).,Claude
 562,R3,5,misread,ဘ်ယ,ရ်္ဘယ,Reph on bha.,Claude
 563,L3,4,misread,ကျိူးပဲ့,ကျိုးပဲ့,"Only one tall stroke after the medial ya, as in မျိုး; the blot at its foot is ink, not a second stroke of ူ.",Claude
+568,L2,2,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+568,R3,8,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+569,L1,1,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 589,R3,7,misread,ဝိပဿနာ▢က္ခိက,ဝိပဿနာပက္ခိက,broken letter; the source has vipassanāpakkhika,Claude
 599,R3,8,misread,မြုပ် - ၏,မြှပ် - ၏,"Under မ is the ha-hto with no tall u stroke (compare မြှုပ် and မြုပ် on page 600). So the print says မြှပ်, itself a slip for မြှုပ်.",Claude
 603,R3,2,misread,တမာသာ▢,တမာသား,broken sign at the end of the line,Claude
@@ -105,6 +113,7 @@ scan_page,strip,line,kind,old,new,reason,who
 958,L2,1,misread,နိဂိ,နိၐိ,The Ga has a clear dot inside (sha). The last letter လ္ဖ is as printed; လ္ပ is meant.,Claude
 959,R3,8,misread,သမ္ပာဒန▢ဿုက္က,သမ္ပာဒနဥဿုက္က,broken letter; the source has sampādanaussukka,Claude
 973,R1,1,misread,အမူ,အမှု,"Heavy ink, but the shape under Ma flares on both sides like ha-hto with u (as in မှု at 1010:R3:8), not like the two strokes of long u.",Claude
+989,R2,6,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 992,R3,10,misread,▢။ ▢၃၉,၂။ ၂၃၉,"only the stems of the digits are printed; the quotation stands in volume 2, page 239",Claude
 1000,L2,6,misread,▢။ ၁၄၃,၂။ ၁၄၃,"only the stem of the digit is printed; the quotation stands in volume 2, page 143",Claude
 1006,L1,5,misread,▢င်္ဂဟ,သင်္ဂဟ,the first letter is not printed; name of the book,Claude

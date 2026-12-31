@@ -131,6 +131,7 @@ Values of `check`:
 - Volume 14 part 1: printed page 427 is missing in the scan. The end of 14-426-10, about 8 headwords and the beginning of 14-428-01 are lost.
 - Volume 14 part 1: scan page 448 is a second scan of printed page 399 and is left out. The book itself prints two entries twice: 14-452-05 and 14-452-06 stand again as 14-453-01 and 14-453-02. Both are kept.
 - Volume 14 part 1: in about 50 entries a bracket has no partner. In two of them, 14-547-05 and 14-717-07, the etymology therefore stands in the body, as a note. In a headword the second spelling in brackets can stand before the syllable it replaces: ပထ(ဝိ)ဝီ is ပထဝီ or ပထဝိ.
+- Volume 14 part 2: in about 70 entries a bracket has no partner in the print. In 14b-332-05 the book prints the meanings (၃) and (၄) with their examples twice; both are kept.
 - The Burmese text has no such check. It was compared with the scan only in samples and at unusual spellings.
 - Whether a short word is Burmese or Pāḷi was decided by a program, which is sometimes wrong.
 - Kind, sense number and limits of the blocks were set by a program. In 45 entries they were wrong and were put right by hand, mostly where the book puts a long remark between meanings and examples. There may be more. The text itself is complete.

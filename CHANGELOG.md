@@ -15,3 +15,5 @@
 - `docs/glossary.csv`: terms of volumes 8 to 10 added.
 - Volume 12: dictionary entries (6,866), corrections, notes and doubts, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
 - Volume 14 part 1: dictionary entries (5,627), corrections, notes and doubts, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
+- Volume 14 part 2: dictionary entries (6,866), corrections and notes, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
+- Volumes 8, 9, 12 and 14 part 1: two misreadings put right in 26 entries: the joined letter ဍ္ဎ read with an extra ု, and the ending ဥံ read as ဉံ. Two notes in volume 8 that wrongly gave the first as printed were taken out. Some names of Sanskrit books in volume 14 part 1 are now citations, and its English has "(they)" instead of "[they]". The ids of the entries did not change.

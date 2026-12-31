@@ -282,7 +282,6 @@ scan_page,strip,line,printed,probably_meant,note,who
 436,L3,1,ဇာ ၁။၃၂၃,ဇာ၊၁။၃၂၃,only an empty space is printed where ၊ should be,Claude
 436,R3,9,မဟာနိ။ဋ္ဌ။၂၂၉။ သီ၊ဋီ။,မဟာနိ၊ဋ္ဌ။၂၂၉။ သီ၊ဋီ၊,။ is clearly printed after မဟာနိ and after ဋီ; ၊ is meant in both,Claude
 439,R2,2,အဂန္ဒိကပုပ္ဖံ,အဂန္ဓိကပုပ္ဖံ,ဒ printed for ဓ,Claude
-440,L3,7,ဝုဍ္ဎို,ဝုဍ္ဎိ,an ု too much in the print; the source has vuḍḍhi,Claude
 442,R3,9,သက်ရှိလောက,သက်ရှိလောက၊,no sign is printed at the line end; ၊ between the two glosses was probably lost there,Claude
 444,L1,11,ဒီ၊ဋီ။၁။,ဒီ၊ဋီ၊၁။,။ and not ၊ is clearly printed,Claude
 444,R2,3,တျမှံ,တုမှံ,the sign ျ is clear; တုမှံ is meant,Claude
@@ -366,7 +365,6 @@ scan_page,strip,line,printed,probably_meant,note,who
 508,L3,9,သဉ္စာတပ္ပသာဒေါ,သဉ္ဇာတပ္ပသာဒေါ,စ printed for ဇ,Claude
 511,R3,3,ကောသလမင်းကြီ ၏,ကောသလမင်းကြီး၏,"an empty space stands where း should be, no trace of ink",Claude
 512,L2,3,ထေရီ၊၃၈၁,ထေရီ။၃၈၁,one clear stroke,Claude
-512,L3,9,ဝုဍ္ဎု,ဝုဍ္ဎ,an ု too much,Claude
 513,L2,10,ထွန်းကာမျှ,ထွန်းပြကာမျှ,no ပြ in the print; the next entry has ထွန်းပြကာ,Claude
 514,L1,6,သစ်။၂,သစ်၊၂,two clear strokes before the volume,Claude
 515,L2,10,ဣတိဝုတ်၊၂၆၈,ဣတိဝုတ်။၂၆၈,one clear stroke,Claude

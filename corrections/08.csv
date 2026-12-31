@@ -20,6 +20,7 @@ scan_page,strip,line,kind,old,new,reason,who
 54,R2,1,misread,ဉံ,ဥံ,the letter has the same shape as ဥ in +ဥံ] of 215:R3:8,Claude
 55,L2,14,book,(-အံ၊၁။,(-အံ၊ဋ္ဌ၊၁။,"printed list of corrections, scan 29",Claude
 55,R1,4,book,ဏာပေ+သိ],ဏာပေ+ဤ],"printed list of corrections, scan 29",Claude
+56,L1,8,misread,ဒိ+ဉံ,ဒိ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 56,L2,4,book,လှီးဖြတ် - တတ်,လှီးဖြတ် - အပ်,"printed list of corrections, scan 29",Claude
 57,L1,9,book,ရုံးဖြတ်ခြင်းငှါ။,ရုန်းဖြတ်ခြင်းငှါ။,"printed list of corrections, scan 29",Claude
 57,L2,1,book,ဆိန္ဒိတု (ဝိ၊၃။၂၉၈)န္တိ ခါရေန ဆိန္ဒိတုံ။,ဆိန္ဒိတု(ဝိ၊၃။၂၉၈)န္တိ ခုရေန ဆိန္ဒိတုံ။,"printed list of corrections, scan 29",Claude
@@ -252,7 +253,7 @@ scan_page,strip,line,kind,old,new,reason,who
 438,L3,9,book,လူခဇီဝိကာ နာမ။,လူခဇီဝီ နာမ။,"printed list of corrections, scan 35",Claude
 438,R1,6,book,"နဒါဒိ ဇီဝါ, ဇီဝနီယာ၊ မဓုပိ။","နဒါဒိ။ ဇီဝါ, ဇီဝနီယာ, မဓုပိ။","printed list of corrections, scan 35",Claude
 439,L3,12,book,(၂) ဇီဝန္တ (၂) ကြည့်။,(၂) ဇီဝန္တ (၃) ကြည့်။,"printed list of corrections, scan 35",Claude
-440,L3,7,misread,ဎို,ဍ္ဎို,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
+440,L3,7,misread,ဎို,ဍ္ဎိ,the joined letter ဍ္ဎ was read as ဎ or ဎု,Claude
 442,L2,3,book,ပါနိယမာဠကေ,ပါနီယမာဠကေ,"printed list of corrections, scan 35",Claude
 442,L2,3,book,ပါနိယ-,ပါနီယ-,"printed list of corrections, scan 35",Claude
 442,L3,8,book,ဒိဿမာနံ,ပထဝိယံ ဒိဿမာနံ,"printed list of corrections, scan 35",Claude
@@ -288,6 +289,8 @@ scan_page,strip,line,kind,old,new,reason,who
 499,R3,11,book,ကာဠပက္ခူပေါသထာ,ကာဠပက္ခုပေါသထာ,"printed list of corrections, scan 35",Claude
 501,L1,8,book,ပဋိဂ္ဂဏှန္တော,ပရိဂ္ဂဏှန္တော,"printed list of corrections, scan 35",Claude
 506,L2,10,book,သာမိ အဟောသိ။,သာမီ အဟောသိ။,"printed list of corrections, scan 35",Claude
+509,R2,15,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
+512,L3,9,misread,ဝုဍ္ဎု,ဝုဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
 512,R1,10,book,သကလဉ္စေဝ,သလာကဉ္စေဝ,"printed list of corrections, scan 35",Claude
 512,R2,10,book,ဇေဿန္တိ ဝိစရန္တံ။,ဇေဿန္တန္တိ ဝိစရန္တံ။,"printed list of corrections, scan 35",Claude
 512,R3,4,book,ရာဇရဟံ,ရာဇာရဟံ,"printed list of corrections, scan 35",Claude
