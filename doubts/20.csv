@@ -1,0 +1,5 @@
+scan_page,strip,line,our_text,other_reading,reason,who
+226,L2,3,"သဖြင့်,ယူခြင်း",သဖြင့်ယူခြင်း,"a small thin mark that slants the other way than the usual comma; probably a speck, not a comma",Claude
+471,L2,4,ဘာဝေါတို,ဘာဝေါတိ,"a straight stroke goes down through တိ; it is not the usual hooked ု, so probably တိ with a stray stroke",Claude
+695,R1,2,ဝေါ▢=,ဝေါဿ=,"A sign of two joined loops, like a small ဿ; the Sanskrit word meant may be voḍhṛ (carrier).",Claude
+918,L3,3,သမောတ္▢ကံ,သမောတ္ထကံ,"The lower letter is not clear; the quoted text (Apadāna 1, p. 213) has samotthataṃ.",Claude

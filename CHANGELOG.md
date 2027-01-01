@@ -23,4 +23,5 @@
 
 ## 1 January 2027
 - Volume 19: dictionary entries (9,097), corrections, notes and doubts, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
+- Volume 20: dictionary entries (7,270), corrections, notes and doubts, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
 - Volumes 12 and 14 parts 2 and 3: two misreadings put right, 26 corrections in all: the letter ဈ read as စျ, and the joined letter မ္ဘ read as မ္တ. The ids of the entries did not change.

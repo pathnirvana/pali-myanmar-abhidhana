@@ -1,0 +1,48 @@
+scan_page,strip,line,kind,old,new,reason,who
+40,R3,4,misread,ကာမာဒိဝိသံသဂ္ဂ▢ေတ▢ ဥပ▢ဇ▢နကသုခံ,ကာမာဒိဝိသံသဂ္ဂဟေတု ဥပ္ပဇ္ဇနကသုခံ,"printed over with a stamp; the remaining ink and the quoted text (Dīgha ṭīkā 2, p. 212) give this reading",Claude
+74,L3,10,misread,စျာန,ဈာန,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+127,L1,11,misread,သန္ထမ္တတိ,သန္ထမ္ဘတိ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+127,L2,3,misread,သန္ထမ္တတိ,သန္ထမ္ဘတိ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+184,R1,8,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+217,R2,7,misread,ဂါဝုတဎ,ဂါဝုတဍ္ဎ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+244,L1,1,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+255,R1,6,misread,သမာရမ္တ,သမာရမ္ဘ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+255,R2,4,misread,ရမ္တတရ,ရမ္ဘတရ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+332,L3,11,misread,ပုဂ္ဂိလ်▢ူ၍,ပုဂ္ဂိလ်ဟူ၍,broken letter in the print; the remaining ink and the sense give ဟ,Claude
+355,R1,7,misread,သံဝဎန,သံဝဍ္ဎန,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+358,R1,5,misread,ရမ္တ,ရမ္ဘ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+463,L1,9,misread,စရစျာန်,စရဈာန်,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+498,L1,11,misread,ဝဎိတ,ဝဍ္ဎိတ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+502,R2,5,misread,ဝိ▢ဘိ၊,ဝိမတိ၊,"broken letter in the print; the remaining ink and the place of the quotation (Vimativinodanī 2, p. 283) give မတိ",Claude
+515,R1,10,misread,ဒုဗ္ဗလပ▢္တပုဋေ,ဒုဗ္ဗလပတ္တပုဋေ,"broken letter in the print; the remaining ink and the quoted text (Dīgha aṭṭhakathā 2, p. 3) give တ္တ",Claude
+515,R3,7,misread,ဝေဂဝဎန ,ဝေဂဝဍ္ဎန ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+515,R3,7,misread,+ ဝဎန,+ ဝဍ္ဎန,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+515,R3,9,misread,ဝေဂဝဎနေ,ဝေဂဝဍ္ဎနေ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+528,R3,5,misread,ဒေါင်းရွှေ,ဒေါင်းရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+528,R3,7,misread,ဒေါင်းရွှေ,ဒေါင်းရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+529,L1,11,misread,ဒေါင်းရွှေ,ဒေါင်းရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+529,L2,1,misread,သစ်ရွှေ,သစ်ရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+530,R1,7,misread,ဒေါင်းရွှေ,ဒေါင်းရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+530,R1,8,misread,နှီးရွှေ,နှီးရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+530,R1,9,misread,နှီးရွှေ,နှီးရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+531,L1,8,misread,နှီးရွှေ,နှီးရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+531,L1,8,misread,ဒေါင်းရွှေ,ဒေါင်းရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+531,L2,2,misread,နှီးရွှေ,နှီးရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+531,L2,2,misread,ဒေါင်းရွှေ,ဒေါင်းရွေ,"the scan has ရွေ ""to plane"", without the sign ှ",Claude
+578,L3,4,misread,စျာန်,ဈာန်,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+647,R2,2,misread,ဧသက္ခဖလ,သေက္ခဖလ,"the first sign in the scan is the vowel sign ေ, not ဧ (compare ဧသ at 46:R3:8, which has another shape)",Claude
+677,L2,12,misread,ဒေါင်းရွှေ,ဒေါင်းရွေ,"595:L1:7 and 595:L2:3 (ရွေ) are right; here our text has a ှ that is not printed. Same misreading ရွှေ for printed ရွေ at 528:R3:5, 528:R3:7, 529:L1:11, 529:L2:1, 530:R1:7, 530:R1:8, 530:R1:9, 531:L1:8 (twice), 531:L2:2 (twice)",Claude
+723,L2,3,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+727,R3,10,misread,ကထာ ၊ (ထီ),ကထာ (ထီ),"only a speck stands after the headword, no ၊",Claude
+737,R2,7,misread,၁၆▢။,၁၆၈။,broken letter in the print; the remaining ink and the number of the rule (Kaccāyana 168) give ၈,Claude
+741,L3,3,misread,အ-ကား ဝ,အ-ကား ၀,the print uses one shape for the letter ဝ and the digit ၀; (သုည) “zero” after it shows that the digit is meant,Claude
+747,L3,4,misread,ဝဎိတံ,ဝဍ္ဎိတံ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+757,L1,1,misread,သင်္ကဎထ,သင်္ကဍ္ဎထ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+757,L1,2,misread,သင်္ကဎိတ,သင်္ကဍ္ဎိတ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+772,R1,6,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+778,L3,2,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+792,L2,10,misread,ဉံ ],ဥံ ],the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+813,L1,1,misread,တု▢ာနမုပရိ,တုလာနမုပရိ,broken letter in the print; the remaining ink and the quoted text (Pācityādiyojanā p. 9) give လ,Claude
+823,L2,6,misread,သံဃာ့ရိယ,သံဃာရိယ,"the mark under ာ is a small pointed speck joined to the letter, not the round dot of ့ (compare 822:R2:6). The word is the Prakrit form, as -ပြာ shows, so the kind of the part should be Pāḷi/Prakrit, not Burmese",Claude
+826,L2,4,misread,ယထာဝုဎံ,ယထာဝုဍ္ဎံ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words with it.",Claude
+941,R2,9,misread,နိစ္စာဘိန်ဝေသံ,နိစ္စာဘိနိဝေသံ,"the sign over န is a ring with a small break, as the ိ near by; the sign ် is wide open to the right. The words with သံဝေဒေသိ။ on the next line are a Pāḷi example before the citation, a part of its own; a space between သံ and သံဝေဒေသိ",Claude
