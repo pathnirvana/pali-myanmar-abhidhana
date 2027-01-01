@@ -1,0 +1,114 @@
+scan_page,strip,line,kind,old,new,reason,who
+22,L2,4,misread,ဝစနဝေါ -,ဝစနဝေါ-,A space typed before the hyphen at the end of the line.,Claude
+53,R2,1,misread,မ္တ,မ္ဘ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+54,L2,6,misread,မ္တဝ,မ္ဘဝ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+54,R2,3,misread,မ္တာ,မ္ဘာ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+54,R2,4,misread,မ္တဝ,မ္ဘဝ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+100,R2,13,misread,▢,,A stray empty frame; nothing of sense is printed there.,Claude
+107,L2,2,misread,ဏပဥှ,ဏပဉှ,the print uses one shape for ဉ and ဥ; the word is pañha,Claude
+107,L2,3,misread,ပဥှ,ပဉှ,the print uses one shape for ဉ and ဥ; the word is pañha,Claude
+107,L2,5,misread, မိလိန္ဒပဥှ, မိလိန္ဒပဉှ,the print uses one shape for ဉ and ဥ; the word is pañha,Claude
+107,L2,5,misread,-မိလိန္ဒပဥှ,-မိလိန္ဒပဉှ,the print uses one shape for ဉ and ဥ; the word is pañha,Claude
+107,L2,6,misread,-ပဥှ,-ပဉှ,the print uses one shape for ဉ and ဥ; the word is pañha,Claude
+110,R1,7,misread,ဂပဥှ,ဂပဉှ,the print uses one shape for ဉ and ဥ; the word is pañha,Claude
+110,R1,7,misread, ပဥှ, ပဉှ,the print uses one shape for ဉ and ဥ; the word is pañha,Claude
+110,R1,9,misread,ဒပဥှ,ဒပဉှ,the print uses one shape for ဉ and ဥ; the word is pañha,Claude
+110,R1,10,misread,-ပဥှ,-ပဉှ,the print uses one shape for ဉ and ဥ; the word is pañha,Claude
+145,L1,5,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+145,L1,10,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+145,L1,11,misread,ယ+ဉံ,ယ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+146,R3,8,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+149,R2,4,misread,နတ့်,နတ်,"The mark under တ is only a tiny speck, much smaller than a real dot below.",Claude
+153,R1,8,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+157,R1,5,misread,ဒဎော,ဒဍ္ဎော,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+157,R1,10,misread,ဒဎော,ဒဍ္ဎော,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+169,R1,4,misread,မာန်၊,ဓာန်၊,"The print is broken or faint here: the top of ဓ is lost, so it looks like မ.",Claude
+185,R3,10,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+199,L3,6,misread,ေ▢ ဘော,တေ ဘော,broken letter in the print; the remaining ink and the quoted text (Mahāniddesa p. 4) give တေ,Claude
+214,L2,9,misread,ဝိက္ကေတ▢ဘဏ္ဍ,ဝိက္ကေတဗ္ဗဘဏ္ဍ,broken letter in the print; the remaining ink and the meaning of the entry give ဗ္ဗ,Claude
+215,L1,1,misread,(▢),(တိ),"broken letter in the print; the remaining ink and the meaning (-တတ်သော, an adjective) give တိ; the second word with this spelling is the noun",Claude
+215,L2,5,misread,ပစ္စနီက▢မ္မာနံ,ပစ္စနီကဓမ္မာနံ,broken letter in the print; the remaining ink and the quotation give ဓ,Claude
+216,L3,3,misread,သမု▢ေဒမရိယာဒါ,သမုစ္ဆေဒမရိယာဒါ,broken letter in the print; the remaining ink and the quoted commentary give စ္ဆ,Claude
+225,L1,5,misread,▢ိဿမထာ,ဝိဿမထာ,broken letter in the print; the remaining ink and the quoted word give ဝ,Claude
+237,R1,5,misread,ပ▢တံ,ဝီတံ,"broken letter in the print; the remaining ink and the quoted text (Jātaka commentary 3, p. 89: vītaṃ vigataṃ mataṃ) give ဝီ",Claude
+248,R3,7,misread,နိရုဋ္ဌော,နိရုဠှော,The sign in the scan is ဠှ.,Claude
+265,R3,11,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+283,R1,11,misread,▢ီ ၊၁,ဒီ ၊၁,broken letter in the print; the remaining ink and the page number give the sign ဒီ,Claude
+283,R3,5,misread,၂၄▢,၂၄၅,"broken letter in the print; the remaining ink and the place of the quotation (Mūlaṭīkā 3, p. 245) give ၅",Claude
+288,R3,2,misread,လင္တံ့,လတ္တံ့,"A တ with a gap in its stroke, not င.",Claude
+289,L3,10,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+289,L3,11,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+291,R3,1,misread,▢မ်းမိုး,လွှမ်းမိုး,broken letter in the print; the remaining ink and the same phrase three lines before give လွှ,Claude
+294,R2,2,misread,ဝဎနော,ဝဍ္ဎနော,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+311,R1,1,misread,အဒ္ဓမာဂ▢ီ.၊,အဒ္ဓမာဂဓီ.၊,broken letter in the print; the remaining ink and the name of the language give ဓ,Claude
+316,R1,4,misread,ဖြ▢်,ဖြစ်,broken letter in the print; the remaining ink and the word give စ,Claude
+324,R3,5,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+326,L2,6,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+375,R2,8,misread,ဖြဘ်,ဖြတ်,"A broken တ, not ဘ.",Claude
+377,R3,9,misread,၂။၂၈▢,၂။၂၈။,the last sign is a broken ။; the quotation stands on p. 28,Claude
+377,R3,10,misread,ဝိသုဒ္ဓိ၊▢။,ဝိသုဒ္ဓိ၊၁။,"broken letter in the print; the remaining ink and the place of the quotation (vol. 1, p. 276) give ၁",Claude
+380,R2,10,misread,)▢,)တိ,broken letter in the print; the remaining ink and the form of such quotations give တိ,Claude
+393,R2,8,misread,ှဥပပဇ္ဇန္တ,ျဥပပဇ္ဇန္တ,"The stray sign before the word is ျ, not ှ.",Claude
+440,L3,7,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+440,R2,3,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+440,R2,6,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+440,R2,7,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+452,R1,10,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+484,L1,10,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+519,R1,1,misread,ဝိနယဂရုက,,"This is the running head at the top of the column, not part of the text.",Claude
+548,L1,6,misread,မဟာရာဇ▢,"မဟာရာဇ,",broken letter in the print; the remaining ink and the quoted text give a comma,Claude
+555,L1,7,misread,ဉံ ],ဥံ ],the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+564,L2,8,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+566,R1,10,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+566,R2,8,misread,▢အာရောပိတံ,အာရောပိတံ,only a speck of ink before the word; the quoted text has pāḷiyaṃ āropitaṃ,Claude
+568,L1,2,misread,ဝိနိ▢္ဆတုံ,ဝိနိစ္ဆိတုံ,broken letter in the print; the remaining ink and the headword ဝိနိစ္ဆိတုံ on page 565 give this form,Claude
+568,L2,2,misread,စျေ,ဈေ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+580,L2,2,misread,အောက်ပုဒ့်,အောက်ပုဒ်,"The mark under ဒ is a speck, much smaller than a real dot.",Claude
+594,R2,4,misread,ဂန္▢ာ,ဂန္တွာ,broken letter in the print; the remaining ink and the word give တွ,Claude
+607,L1,6,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+647,L3,10,misread,ဝိ့ပဿနာ,ဝိပဿနာ,"The mark is a flat speck, not a dot.",Claude
+652,L3,5,misread,တဖ▢်,တဖန်,broken letter in the print; the remaining ink and the word give န,Claude
+652,R3,3,misread,(၁▢),(၁၃),"broken letter in the print; the remaining ink and the counting (၁၂, …, ၁၄) give ၃",Claude
+684,L3,11,misread,▢၊ ဋီ,မ၊ ဋီ,"broken letter in the print; the remaining ink and the quoted text (Majjhima ṭīkā 2, p. 323) give မ",Claude
+728,R1,7,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+734,L3,10,misread,အနိက္ကဎနီယော,အနိက္ကဍ္ဎနီယော,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+739,R1,5,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+767,R1,2,misread,အ▢ံခါ,အခါ,အခါ with two specks of ink above it,Claude
+777,R3,10,misread,⟨▢⟩,⟨၁⟩,"broken letter in the print; the remaining ink and the entry ဝိဘူတ⟨၁⟩, which has the meaning (၃), give ၁",Claude
+794,R3,9,misread,ဝိမၐြ,ဝိမဂြ,The letter in the scan is a plain ဂ; the book prints ဂ for Sanskrit ś everywhere.,Claude
+798,L2,3,misread,ဝဎန္တိ,ဝဍ္ဎန္တိ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+802,R3,11,misread,၃▢၉,၃၂၉,broken letter in the print; the remaining ink and the place of the quotation (p. 329) give ၂,Claude
+820,R3,6,misread,"ရာ▢,","ရာဂ,",broken letter in the print; the remaining ink and the same list two lines before give ဂ,Claude
+824,R2,5,misread,၂▢၅,၂၁၅,thin but readable ၁,Claude
+833,R3,3,misread,(ဂ),(၁),The sign is ၁ with a broken lower edge; the same number stands in 833:R3:8.,Claude
+834,L1,5,misread,ဝဎတိ,ဝဍ္ဎတိ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+834,L1,6,misread,ဝဎတိ,ဝဍ္ဎတိ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+834,R2,5,misread,ဝဎတိ,ဝဍ္ဎတိ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+834,R2,7,misread,မာရည်း,ဓာရည်း,"The print is broken or faint here: the top of ဓ is lost, so it looks like မ.",Claude
+834,R2,10,misread,နာမမာတ်,နာမဓာတ်,"The print is broken: the top of ဓ is lost, so it looks like မ (looked at again, enlarged).",Claude
+842,R1,8,misread,ကဎန္တာပိ,ကဍ္ဎန္တာပိ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+844,L2,5,misread,ဂမီ,ဂဓီ,"The print is broken or faint here: the top of ဓ is lost, so it looks like မ.",Claude
+844,L3,9,misread,သမုဒယေ▢,သမုဒယော,broken letter in the print; the remaining ink and the quoted text give ာ,Claude
+844,R3,9,misread,၃▢၇,၃၁၇,broken letter in the print; the remaining ink and the place of the verse (p. 317) give ၁,Claude
+848,L3,10,misread,⟨▢⟩,⟨၁⟩,broken letter in the print; the remaining ink and the next entry with the number ၂ give ၁,Claude
+848,L3,10,misread,+ ▢ +,+ ယ +,broken letter in the print; the remaining ink and the make-up of the word give ယ,Claude
+848,R3,8,misread,ဟော▢်း,ဟောင်း,broken letter in the print; the remaining ink and the word give င,Claude
+848,R3,9,misread,ဘ▢▢,ဘာသာ,broken letter in the print; the remaining ink and the next line (ဋီ) give ဘာသာ,Claude
+848,R3,10,misread,▢ု,ဟု,broken letter in the print; the remaining ink and the sentence give ဟ,Claude
+849,L2,9,misread,ဝဎမာန,ဝဍ္ဎမာန,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+850,L1,3,misread,အာဂန္▢ာ,အာဂန္တွာ,broken letter in the print; the remaining ink and the word give တွ,Claude
+863,L3,9,misread,ငာရား,တရား,"A တ with a broken stroke, not ငာ.",Claude
+863,R2,11,misread,၃၀▢,၃၀၁,broken letter in the print; the remaining ink and the place of the quotation (p. 301) give ၁,Claude
+868,R3,7,misread,ကမာန်,ကဓာန်,"The print is broken or faint here: the top of ဓ is lost, so it looks like မ.",Claude
+878,L3,4,misread,နိရုဍ္ဎော,နိရုဠှော,The sign in the scan is ဠှ.,Claude
+885,L3,10,misread,ဝိဃန္တိ,ဝိဍ္ဎန္တိ,"The sign in the scan is the ligature ဍ္ဎ, as in the other words of the page.",Claude
+891,L1,9,misread,နိသိန္န▢,နိသိန္နာ,broken letter in the print; the remaining ink and the quoted text (Vimānavatthu) give ာ,Claude
+891,L3,4,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+895,L3,7,misread,ဝိရောမိ,ဝိရောဓိ,"The print is broken or faint here: the top of ဓ is lost, so it looks like မ.",Claude
+896,L3,3,misread,ဝိရောမိ,ဝိရောဓိ,"The print is broken or faint here: the top of ဓ is lost, so it looks like မ.",Claude
+896,L3,11,misread,ဝိရောမိ,ဝိရောဓိ,"The print is broken or faint here: the top of ဓ is lost, so it looks like မ.",Claude
+896,R3,7,misread,ဝိရောမိ,ဝိရောဓိ,"The print is broken or faint here: the top of ဓ is lost, so it looks like မ.",Claude
+899,R1,5,misread,⟨▢⟩,⟨၁⟩,broken letter in the print; the remaining ink and the next entry with the number ၂ give ၁,Claude
+915,R3,5,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+916,L3,6,misread,အာဂန္▢ာ,အာဂန္တွာ,broken letter in the print; the remaining ink and the word give တွ,Claude
+951,R2,11,misread,+ ဉံ,+ ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude

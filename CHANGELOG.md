@@ -17,3 +17,10 @@
 - Volume 14 part 1: dictionary entries (5,627), corrections, notes and doubts, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
 - Volume 14 part 2: dictionary entries (6,866), corrections and notes, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
 - Volumes 8, 9, 12 and 14 part 1: two misreadings put right in 26 entries: the joined letter ဍ္ဎ read with an extra ု, and the ending ဥံ read as ဉံ. Two notes in volume 8 that wrongly gave the first as printed were taken out. Some names of Sanskrit books in volume 14 part 1 are now citations, and its English has "(they)" instead of "[they]". The ids of the entries did not change.
+- Volume 14 part 3: dictionary entries (9,815), corrections, notes and one doubt, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
+- Volumes 12 and 14 part 1: more places where the joined letter ဍ္ဎ was read as ဎ put right. The ids of the entries did not change.
+- Volumes 8, 9, 10, 12 and 14 parts 1 and 2: "see the word below" (or "above") is now "see the words below" in 17 places where the book has the plural. In volume 14 part 1, eight references that a space had cut in two are whole again in the English.
+
+## 1 January 2027
+- Volume 19: dictionary entries (9,097), corrections, notes and doubts, not proofread by a person; English translation of all entries, AI draft, not reviewed by a person. Terms added to `docs/glossary.csv`.
+- Volumes 12 and 14 parts 2 and 3: two misreadings put right, 26 corrections in all: the letter ဈ read as စျ, and the joined letter မ္ဘ read as မ္တ. The ids of the entries did not change.

@@ -664,7 +664,7 @@ burmese,english,kind,note,entries_in_07,entries_in_08,entries_in_09
 အလှူ့ဒါယကာ,donor,person,,0,0,0
 ဆုံးမ,admonish,other,"for √dam ""train, tame"" too: ဆုံးမ-ယဉ်ကျေးစေ ""admonish / tame""",29,12,13
 ယဉ်ကျေးစေ,tame,other,"ယဉ်ကျေးသော tame, well trained",0,0,0
-နှိပ်ကွပ်,subdue,other,,2,0,3
+နှိပ်ကွပ်,subdue,other,"beside နှိမ်နင်း ""suppress""",2,0,3
 ပဲ့ပြင်,correct,other,,2,1,0
 သွန်သင်,instruct,other,,1,0,1
 မကောင်းသဖြင့်,badly,phrase,"gloss of the prefix du-: ""badly done""; ဆင်းရဲသဖြင့် ""with hardship""",0,0,1
@@ -737,7 +737,7 @@ burmese,english,kind,note,entries_in_07,entries_in_08,entries_in_09
 စုဆောင်း,gather up,other,,2,1,0
 မြှုပ်နှံ,bury,other,,2,0,0
 ဥစ္စာအိုး,pot of treasure,thing,"ရွှေအိုး ""pot of gold""",0,0,0
-ဆုတ်နစ်,decline,other,,5,4,20
+ဆုတ်နစ်,decline,other,"for nivatti, vinivatti beside ပြန်လည် ""turn back"": ""recede""",5,4,20
 ဝဋ်ဆင်းရဲ,suffering of the round,doctrine,vaṭṭadukkha,7,10,11
 ထုတ်ဆောင်,bring out,other,"ဆောင်ယူ ""carry / fetch""; ဆောင်နှင်း ""lead""",7,7,4
 အပ်နှင်း,hand over,other,for niyyāteti,0,1,1
@@ -755,7 +755,7 @@ burmese,english,kind,note,entries_in_07,entries_in_08,entries_in_09
 ထွက်မြောက်ကြောင်း,that by which one escapes,doctrine,"for niyyānika ""that leads out""",4,0,2
 လွတ်မြောက်ရာ,place of release,doctrine,,1,1,0
 ချုပ်ငြိမ်း,cease,doctrine,"ချုပ်ငြိမ်းခြင်း ""cessation"" (nirodha); ချုပ်ငြိမ်းရာ ""where … ceases""",11,10,8
-ငြိမ်းအေး,"be cooled, at peace",doctrine,"ငြိမ်းအေးခြင်း ""extinguishing / peace"" (nibbāna, nibbuti); ငြိမ်းအေးရာ ""where … is at peace""; of a fire ""go out""",20,4,14
+ငြိမ်းအေး,"be cooled, at peace",doctrine,"ငြိမ်းအေးခြင်း ""extinguishing / peace"" (nibbāna, nibbuti); ငြိမ်းအေးရာ ""where … is at peace""; of a fire ""go out""; for passaddhi, passambhati ""calm, be calmed""",20,4,14
 နိရောဓသမာပတ်,attainment of cessation (nirodhasamāpatti),doctrine,,4,2,2
 နိရောဓသစ္စာ,truth of cessation (nirodhasacca),doctrine,,3,1,1
 ဂေါတြဘူ,change-of-lineage (gotrabhū),doctrine,,1,2,0
@@ -1015,3 +1015,280 @@ burmese,english,kind,note,entries_in_07,entries_in_08,entries_in_09
 သုံးဆောင်-ခံစား,partake of / enjoy,phrase,paribhuñjati; ခံစား alone is experience,6,1,17
 သရဇ္ဈာယ်,chant,phrase,,5,8,7
 ရတ္တိစ္ဆေဒ,the interruption of a night (ratticcheda),term,a night that does not count in probation or penance,1,0,0
+ကြည်လင်,clear,phrase,"of the mind ""serene, clear""; ကြည်လင်စေ ""make clear, make serene""",24,6,25
+ကြည်ညို,have confidence,phrase,"for pasanna, pasīdati, pasāda; ကြည်ညိုခြင်း ""confidence""; together with ကြည်လင် ""serene / confident""",21,9,13
+သဒ္ဓါတရား,faith,phrase,"saddhā; keep apart from ကြည်ညိုခြင်း ""confidence"" (pasāda)",9,2,4
+ပုတ်ခတ်,strike,phrase,"for paharati; with ရိုက်နှက် ""beat / strike""",5,11,10
+ရိုက်နှက်,beat,phrase,,3,3,9
+ရိုက်ပုတ်,hit,phrase,"with ရိုက်နှက် ""beat / hit""",2,1,13
+တိုက်ခိုက်,attack,phrase,"of fighters; of things ""strike against""",3,2,6
+တိုက်ခတ်,blow,phrase,"of wind ""blow, blow against""",0,2,1
+ထိခိုက်,knock against,phrase,"of a sense-object on its organ (ghaṭṭana) ""impinge on""",12,16,2
+ပစ်ချ,throw down,phrase,,8,3,3
+ပစ်ခတ်,shoot at,phrase,,0,1,0
+ပစ်ပေါက်,throw at,phrase,,0,1,1
+စစ်ထိုး,fight a battle,phrase,,1,0,4
+ယုတ်ညံ့,inferior,phrase,"of persons ""low, inferior""",18,15,3
+ယုတ်မာ,vile,phrase,"for pāpa with မကောင်း ""bad / vile""",4,5,3
+မကောင်းမှု,evil,phrase,"for pāpa as a noun, ""evil deed""; မကောင်းမှုအကုသိုလ် ""evil, the unwholesome""",15,6,11
+ကောင်းမှု,good deed,phrase,"for puñña; ကောင်းမှုကုသိုလ် ""merit"" (""merit, the wholesome"" only where both words are explained); ကောင်းမှုကံ ""good kamma""",25,16,51
+ဖုံးလွှမ်း,cover over,phrase,"ခြုံ with it ""wrap, put on (an upper garment)""",80,11,28
+ခြုံ,wrap,phrase,"for pārupati: ""wrap oneself in, put on the upper robe""; but လုံခြုံ ""secure""",12,5,11
+မွေးမြူ,nurture,phrase,"for poseti; of animals ""keep, rear""",0,17,6
+ကျွေးမွေးပြုစု,feed and look after,phrase,,0,2,0
+စောင့်စည်း,restrain,phrase,"for saṃvara; စောင့်စည်းခြင်း ""restraint""",33,9,5
+စောင့်ထိန်း,keep,phrase,"of virtue and rules ""keep, observe""",2,2,1
+ကာကွယ်,protect,phrase,,5,3,20
+ပိတ်ဆို့,close up,phrase,"for pidahati; ""block up"" of a path or hole",18,10,23
+ပိတ်ကာ,shut off,phrase,"with ပိတ်ဆို့ ""close up / shut off""",0,0,1
+ပိတ်ပင်,bar,phrase,"with တားမြစ် ""forbid / bar""",5,4,4
+ဖူးမြော်,behold,phrase,"with reverence, a revered person or shrine; also spelt ဖူးမျှော်",0,1,0
+ကြည့်ရှု,look at,phrase,"for pekkhati, passati; with ရှုမြင် ""look at / see""",15,17,2
+ရှုမြင်,see,phrase,for passati,0,12,24
+ကင်းဆိတ်,be secluded,phrase,"for viveka, paviveka ""seclusion""; from faults ""be free from""",9,0,8
+ဆိတ်ငြိမ်,quiet,phrase,"of a place ""secluded, quiet""; as a state ""seclusion""",7,2,1
+အေးငြိမ်း,become calm,phrase,"with ငြိမ်းအေး ""stilled / calmed""",2,0,0
+ချုပ်ငြိမ်းကင်းပျောက်,cease and vanish,phrase,,0,0,0
+ပယ်စွန့်,abandon,phrase,"for pahāna, pajahati; ပယ်ခြင်း ""abandoning""",11,72,4
+ကျောက်ကုန်း,back,phrase,the back of the body (piṭṭhi),2,2,1
+ရွာသွန်း,rain down,phrase,"for pavassati; ""pour down""",12,1,2
+လည်စေ,cause to turn,phrase,"for pavatteti of a wheel ""set turning""",12,22,0
+မျောစေ,cause to float away,phrase,"for pavāheti; မျော ""drift, be carried away by the stream""",0,1,0
+မျှော,set adrift,phrase,"""send floating downstream""; but မျှော် ""look out for""",5,5,1
+ဆေးကြောသုတ်သင်,wash and clean,phrase,,0,2,0
+စိစစ်,examine,phrase,"for pavicinati ""examine""; စိစစ်ခြင်း ""examination""",29,8,3
+ပွတ်တိုက်,rub,phrase,"""polish"" of metal",2,5,2
+ပြုံးရယ်,smile,phrase,"""smile or laugh"" only if both are meant",0,0,0
+ဖိတ်မံ,invite,phrase,"pavāreti as a rite of bhikkhus: ပဝါရဏာပြု ""perform the invitation (pavāraṇā)""; ပယ်ခြင်းပဝါရဏာ, ""refusal""",0,0,0
+ဖိတ်ကြား,invite,phrase,"ဖိတ်မံ-ဖိတ်ကြား ""invite / ask""",1,2,0
+ဖြန့်ခင်း,spread out,phrase,,2,1,2
+ခင်းကျင်း,lay out,phrase,,0,0,0
+ဆန့်တန်း,stretch out,phrase,for pasāreti,0,1,1
+မျှတစေ,sustain,phrase,"for yāpeti ""keep going, sustain oneself""",0,0,0
+နှစ်သက်,take delight,phrase,"where the Burmese has ပီတိ: ""delight (pīti)""",85,28,119
+ရွှင်လန်း,be cheerful,phrase,"for pāmojja, pahaṭṭha; နှစ်သက်ရွှင်လန်း ""be delighted and cheerful""",6,3,10
+ရှေးရှု,directed towards,phrase,"""face towards""",11,16,1
+အင်းပျဉ်,bench,phrase,"for pīṭha; ""stool"" only for a small one",7,5,4
+ကြိတ်ချေ,crush,phrase,"ကြိတ် ""grind""",12,2,0
+ပုပ်သော,rotten,phrase,"of blood and water ""putrid""",0,0,0
+ခြေဖမိုး,upper side of the foot,phrase,,0,0,0
+ခြေနင်း,footwear,phrase,"for pādukā ""sandal, wooden sandal""",0,1,4
+အစွန်း,edge,phrase,"of doctrine ""extreme"" (anta)",19,7,9
+တမလွန်ဘဝ,the next existence,phrase,"တမလွန်လောက ""the next world""",1,1,0
+ကြီးထွား,grow big,phrase,"ကြီးပွား ""grow, prosper""",0,2,11
+နံပါး,side,phrase,"for passa ""side, flank""",3,1,8
+စေလွှတ်,send,phrase,"for peseti; အစေအပါး ""servant""",7,4,6
+ရှေး၌ဖြစ်သော,former,phrase,"for pubba, porāṇa: ""former, of old""; ရှေးဖြစ်သော the same",0,1,0
+ရှေးဘဝ,former existence,phrase,"ရှေးဘဝတို့၌နေဘူးသော ခန္ဓာအစဉ် ""the succession of aggregates [in which one] lived in former existences"" (pubbenivāsa)",3,7,2
+ရှေ့သွား,forerunner,phrase,"for pubbaṅgama, purecārika ""going in front, forerunner""",14,8,6
+ရှေ့အဘို့၌ဖြစ်သော,belonging to the preliminary part,phrase,"for pubbabhāgiya; of place ""in front""",0,0,0
+အရှေ့အရပ်,the east,phrase,,3,0,0
+ပြန့်ပြော,wide,phrase,"for puthu, puthula",2,3,1
+သီးခြား,separate,phrase,"for puthu, visuṃ",8,7,8
+ပုံလိင်,masculine gender,grammar,"ဣတ္ထိလိင် feminine, နပုလ္လိင် neuter",0,0,0
+ပခုံး,shoulder,phrase,also spelt ပုခုံး,1,3,1
+ပြည့်သော,full,phrase,"for puṇṇa, pūra; ပြည့်စေ ""fill, fulfil""",9,10,33
+ပိတ်ချင်း,long pepper,phrase,pipphalī,0,0,1
+ငါးဖယ်,featherback (a fish),phrase,,0,0,0
+သွေးပုပ်,putrid blood,phrase,,0,0,0
+ပုလဲ,pearl,phrase,,1,5,4
+ညှဉ်းဆဲ,oppress,phrase,"for pīḷeti; နှိပ်စက် ""torment""; ဖိနှိပ် ""press down""",23,17,23
+ဖျစ်ညှစ်,squeeze,phrase,for pīḷeti of a thing,0,0,0
+သောက်ရည်,drinking water,phrase,"သောက်အပ်သော ""that is to be drunk, drinkable; drunk""",0,0,0
+ထင်ရှား,manifest,phrase,"for pākaṭa ""manifest, evident, well known""",46,69,74
+အပြားအားဖြင့်,in various ways,phrase,"for pa- ""by kinds, in various ways""; at a prefix pa- where nothing is counted ""in particular""",19,3,11
+အလိုရှိအပ်,wished for,phrase,,1,2,2
+ချစ်အပ်သော,dear,phrase,"for piya ""dear, loved""; ချစ်ခြင်း ""love, affection"" (pema)",0,1,0
+မေးမြန်း,question,phrase,"for pucchati ""ask / question""",15,11,7
+ဟောကြား,teach,phrase,"of the Buddha; ပြောကြား ""tell, declare""",53,33,1
+မောင်းနှင်,drive,phrase,for pājeti,5,0,0
+အထုပ်,bundle,phrase,"for puṭa ""bag, packet, bundle""",1,0,0
+ကျော့ကွင်း,snare,phrase,"for pāsa ""snare, noose""",1,3,3
+သားကောင်,game animal,phrase,"for miga where wild animals in general are meant ""beast, game""",11,1,6
+ဘဝသစ်,new existence,phrase,"for punabbhava ""renewed existence""",0,3,0
+နောက်တဖန်,again,phrase,"တစ်ဖန် ""again""",2,2,1
+ပါဒကဖြစ်,be the basis,phrase,"ပါဒကဈာန် ""the jhāna that is the basis""",0,0,0
+ဘဒ္ဒကမ္ဘာ,Bhadda aeon,doctrine,bhaddakappa,1,2,8
+ဝိမောက္ခ,liberation (vimokkha),doctrine,,1,8,6
+ထောင့်ကွင်း,square brackets,grammar,"the brackets of the etymology: ထောင့်ကွင်းကြည့် ""see the square brackets [the etymology]""",0,2,0
+ဘိနပ်,shoe,thing,"with ခြေနင်း ""sandal""",10,0,8
+အလိုရမက်,wish and desire,phrase,"အလိုဆိုး ""evil wish""",0,0,0
+တီးခတ်,play,phrase,"of instruments; တီး ""sound, play"", ရိုက်တီး ""beat, drum on"", (ခရာ) ထိုး / မှုတ် ""blow""; of a bell ""ring, strike""",0,1,1
+ပိတ်,close,phrase,"for pidahati; ပိတ်-ပိတ်ကာ-ပိတ်ပင်-ပိတ်ဆို့ ""close / shut off / bar / block up""",46,24,74
+မြေဘုတ်ဘီလူး,earth-goblin yakkha,other,paṃsupisācaka,0,2,1
+ပုရောဟိတ်,royal chaplain (purohita),person,,1,10,6
+သက္ကာယဒိဋ္ဌိ,personality view (sakkāyadiṭṭhi),doctrine,,0,1,1
+ပုန်းညက်,ponnyet tree (Alexandrian laurel),plant,,0,1,1
+ပင်လယ်ကသစ်,coral tree,plant,,0,1,3
+စောင်း,harp,thing,vīṇā,9,14,25
+လျှော်,bark fibre,thing,"လျှော်တေ ""bark-fibre cloth""; ပိုက်ဆံလျှော် ""hemp""",11,1,20
+ညောင်ကြတ်,wave-leaved fig (tree),nature,"the tree of pippala, pilakkha as this dictionary has it",0,0,0
+သျှိသျှား,emblic myrobalan,nature,another name of ဆီးဖြူ,0,0,1
+သေတင်းကုပ်,tavern,other,,0,0,0
+မိတ်ဆွေယုတ်,bad friend,person,,0,0,0
+ကင်း,be free from,phrase,"also ""be without""; X ကင်းသော ""free from X, without X""",106,124,105
+ကင်းပျောက်,pass away,phrase,"of passion, fear, illness ""pass away, be gone""; keep apart from ပျောက် ""disappear""",6,1,5
+ကင်းကွာ,be parted,phrase,"""parted from, rid of""",10,11,4
+ကင်းလွတ်,be free and released,phrase,"alone ""be free from""; beside ကင်း or လွတ် ""released from""",11,2,9
+ကင်းဝေး,be far removed,phrase,,3,0,1
+ကွေကွင်း,be separated,phrase,"for vippayoga, vinābhāva",0,4,0
+ကွဲကွာ,be split apart,phrase,"of persons ""be parted""",4,1,0
+ကွယ်ပျောက်,vanish,phrase,also ပျောက်ကွယ်,6,3,5
+ဖဲခွါ,withdraw,phrase,"""withdraw, move away from""",1,2,3
+ဖျက်ဆီး,destroy,phrase,,44,42,32
+ပျက်စီး,be ruined,phrase,"noun ""ruin""; of the sankhāras ""perish""",31,106,24
+ဆုံးရှုံးပျက်စီး,be lost and ruined,phrase,,0,0,0
+ဖျောက်ဖျက်,do away with,phrase,,1,0,3
+ပြိုကွဲ,fall apart,phrase,,1,0,1
+ခွဲခြမ်း,divide,phrase,"with ဝေဖန် / ဝေဘန် ""analyse / divide""",14,10,2
+ဝေဘန်,analyse,phrase,older spelling of ဝေဖန်,12,16,1
+ခွဲခြမ်းစိတ်ဖြာ,divide in detail,phrase,,3,0,0
+စီရင်,arrange,phrase,"of a case or dispute ""judge""; in medicine and cooking ""prepare""",28,14,38
+ဆုံးဖြတ်,decide,phrase,"noun ""decision""; of a case ""decide, settle""",24,20,44
+အဆုံးအဖြတ်,decision,term,vinicchaya,3,3,19
+ဖြေရှင်း,clear up,phrase,"of a charge or a dispute; of a tangle ""untangle""",0,2,3
+စစ်ဆေး,examine closely,phrase,"of a judge ""investigate the case""; keep apart from စိစစ် ""examine""",1,0,1
+စုံစမ်း,inquire into,phrase,,2,2,2
+ကြံဆ,conceive,phrase,"""conceive, suppose""",6,4,4
+တွေးတော,ponder doubtfully,phrase,"beside ယုံမှား ""doubt / wonder""; alone ""speculate""",1,9,3
+ယုံမှားတွေးတော,doubt and wonder,phrase,vicikicchā,1,2,0
+သံသယဖြစ်,be in doubt,phrase,,0,2,2
+စဉ်းစား,consider,phrase,,100,12,2
+ကျယ်ပြန့်,wide,phrase,"""wide, extensive""",2,3,9
+ပျံ့နှံ့,spread about,phrase,,13,3,4
+ပြန့်ပွါး,spread and grow,phrase,,0,0,2
+ပြန့်ကြဲ,be scattered about,phrase,,0,0,0
+ဖရိုဖရဲ,in disarray,phrase,"ဖရိုဖရဲကြဲ ""scatter in disarray""",2,1,0
+ပျံ့လွင့်,be distracted,phrase,"of the mind (vikkhepa); of things ""be blown about""",12,1,3
+ဖွင့်လှစ်,uncover,phrase,"""open, uncover""",1,1,0
+ဖွင့်ပြ,explain,phrase,"""disclose"" of something hidden (vivarati)",3,10,6
+ထင်စွာပြု,make evident,phrase,,3,0,0
+ထင်စွာပြ,show clearly,phrase,,13,3,7
+အကျယ်ချဲ့,explain at length,phrase,"""expand, explain at length""",3,0,2
+အကျယ်ဖွင့်,explain in detail,phrase,,0,1,1
+အထူးထူး,of various kinds,phrase,"adverb ""in various ways""",7,4,10
+အပြားပြား,of many sorts,phrase,"adverb ""in many ways""; beside အထူးထူး ""various / manifold""",1,3,4
+အမျိုးမျိုး,of different kinds,phrase,,23,11,15
+အထွေထွေ,diverse,phrase,"adverb ""diversely""",0,0,1
+အဖုံဖုံ,manifold,phrase,,0,3,2
+အယူဝါဒ,doctrine,term,,6,8,26
+ပယ်ခွါ,remove,phrase,,12,3,5
+ပစ်ပယ်,cast away,phrase,,1,7,1
+ကြဉ်ရှောင်,avoid,phrase,"""abstain"" for viramati, virati; with ရှောင်ကြဉ် ""abstain, avoid""",3,0,0
+ကြဉ်,shun,phrase,"beside ရှောင် ""avoid / shun""",20,18,17
+ဆန့်ကျင်,be opposed to,phrase,"ဆန့်ကျင်ဘက် ""opposite""; of persons ""opponent""",18,25,52
+တုန်လှုပ်,tremble,phrase,"""tremble, shake""",82,10,37
+ချောက်ချား,be startled,phrase,,15,1,4
+နှိပ်စက်,torment,phrase,"""oppress"" of things and states",41,48,71
+နှိမ်နင်း,subdue,phrase,,4,3,7
+ငြင်းခုံ,dispute,phrase,,2,2,1
+ခိုက်ရန်ဖြစ်,quarrel,phrase,,5,2,0
+စွဲလမ်း,cling,phrase,,8,2,19
+မက်မော,be infatuated,phrase,,2,2,6
+တပ်မက်,lust after,phrase,"noun ""lust, passion"" (rāga); တပ်မက်ကင်း ""free from passion""",20,7,43
+တပ်နှစ်သက်,be attached and delight,phrase,,2,0,0
+လုယက်,rob,phrase,,9,6,9
+ချွတ်ယွင်း,be faulty,phrase,"of an act ""fail""; မချွတ်ယွင်း ""unfailing""",0,6,25
+လွဲမှား,be mistaken,phrase,,2,0,2
+လွဲချော်,go wrong,phrase,"""go wrong, miss""",0,0,0
+မှားယွင်း,be wrong,phrase,,5,3,3
+ချီးမွမ်း,praise,phrase,,5,18,70
+ချီးကျူး,extol,phrase,,2,4,21
+ကြိုးစား,strive hard,phrase,"အားထုတ် ""strive""; where several stand together ""strive / make an effort / exert oneself""",5,7,2
+လုံ့လပြု,make an effort,phrase,,0,4,1
+ကြိုးပမ်း,exert oneself,phrase,,0,1,0
+လုံးပမ်း,endeavour,phrase,,0,0,0
+ပြုပြင်,put in order,phrase,,25,23,14
+အံ့ဩ,be amazed,phrase,,8,8,0
+အံ့ဩဖွယ်,amazing,phrase,,7,1,0
+ပို့ချ,teach the text,phrase,"for vāceti; alone ""teach""",2,1,8
+သင်ပြ,instruct,phrase,,3,12,7
+သင်ယူ,learn,phrase,,4,5,7
+တန်ဆာဆင်,adorn,phrase,,6,0,7
+ခန့်ခွဲ,manage,phrase,,0,0,1
+စီမံ,prepare,phrase,"""plan, prepare""",8,1,5
+အစီအရင်,arrangement,phrase,"vidhāna; of a rite ""procedure""",5,4,14
+လိမ္မာ,clever,phrase,"with ကျွမ်းကျင် ""clever / skilled""",2,12,6
+ကျွမ်းကျင်,skilled,phrase,,16,19,13
+လွန်မြောက်,pass beyond,phrase,,5,6,62
+ကျော်လွန်,go beyond,phrase,,4,7,44
+လွတ်မြောက်,be liberated,phrase,"vimutti ""liberation""; of persons from danger ""be freed, escape""",12,9,10
+ပင်ပန်း,be weary,phrase,"noun ""weariness, hardship""",29,15,17
+စူးဝင်,pierce into,phrase,,0,2,8
+ထိုးဖောက်,pierce,phrase,,1,2,5
+ထိုးဆွ,prick,phrase,,4,5,35
+ထုတ်ချင်း,right through,phrase,,0,0,0
+စည်ပင်,flourish,phrase,,2,3,0
+ကြီးပွါး,prosper,phrase,"of plants ""grow""",4,6,7
+ဖောက်ခွဲ,break open,phrase,,3,8,3
+ကွဲပြား,differ,phrase,,15,16,3
+ရောပြွမ်း,be mingled,phrase,,9,7,5
+ရောနှော,mix,phrase,,11,19,15
+ပြောင်းလဲ,change,phrase,,10,8,28
+နောင်တပူပန်,feel remorse,phrase,"vippaṭisāra, kukkucca; နှလုံးမသာယာ beside it ""be uneasy at heart""",1,0,0
+ဖီလာ,athwart,phrase,"ဖီလာဖြစ် ""be contrary""",2,1,18
+ကန့်လန့်,across,phrase,"ကန့်လန့်ဖြစ် ""be obstructive""",4,1,18
+ဖြတ်တောက်,cut off,phrase,,1,5,6
+တောင့်တင်း,stiff,phrase,,10,0,20
+ခိုင်မာ,firm,phrase,,1,1,20
+မြည်တွန်,cry out,phrase,"of birds ""call""",0,0,2
+ကြွေးကြော်,shout,phrase,,3,6,8
+ယောင်ယမ်း,babble,phrase,vippalapati,0,1,0
+ထိမ်းမြား,marry,phrase,"လက်ထပ်ထိမ်းမြား ""wed / marry""; vivāha ""marriage""",0,1,0
+ကြေမွ,be crushed,phrase,,0,0,0
+ခါတွက်,shake off,phrase,,0,0,0
+မြှေးရှက်,entangle,phrase,"""entwine""",6,8,6
+ယိုစီး,flow out,phrase,,0,1,3
+မိုးလင်း,dawn,phrase,,0,0,0
+လေသာတံခါး,window,term,vātapāna,0,0,0
+လျှပ်စစ်,lightning,term,vijju,2,1,0
+လျှပ်စစ်နွယ်,streak of lightning,term,vijjulatā,0,1,0
+တွဲပုံ,construe,phrase,"""to be construed with …""; of prefixes that stand together ""combined""",0,1,0
+ပြဓာန်း,be principal,phrase,,4,8,31
+အသီးအခြား,separate,phrase,,0,3,1
+ဆင်းရဲ,suffering,phrase,"adjective ""poor"" of persons",59,55,64
+စမ္ပယ်,jasmine,term,also စံပယ်,0,1,8
+ကွေးကောက်,be crooked,phrase,,0,0,0
+ဆဋ္ဌသံဂါယနာမူ,Sixth Council edition,phrase,,0,1,0
+ဝဋ်မှကင်း,free from the round,phrase,vivaṭṭa,0,0,0
+အထူးသိ,know distinctly,phrase,vijānāti,2,1,3
+အကျိုးပေး,give result,phrase,"vipaccati, vipāka",3,1,2
+ကျက်ရင့်,mature,phrase,,0,0,0
+သာသနာသက္ကရာဇ်,Sāsana era,term,year of the dispensation,0,0,5
+သင်္ခါရုပေက္ခာဉာဏ်,knowledge of equanimity towards formations,doctrine,saṅkhārupekkhāñāṇa,0,4,0
+ဥဒယဗ္ဗယဉာဏ်,knowledge of rise and fall,doctrine,,1,2,1
+နိဗ္ဗိဒါဉာဏ်,knowledge of disenchantment,doctrine,,0,3,0
+သမ္မသနဉာဏ်,knowledge of comprehension,doctrine,,0,2,3
+အာဒီနဝဉာဏ်,knowledge of danger,doctrine,,0,3,0
+ဘယဉာဏ်,knowledge of fear,doctrine,,0,3,0
+ဘင်္ဂဉာဏ်,knowledge of dissolution,doctrine,,0,2,0
+သုညတဝိမောက္ခ,emptiness liberation (suññata-vimokkha),doctrine,,0,0,0
+အနိမိတ္တဝိမောက္ခ,signless liberation (animitta-vimokkha),doctrine,,0,0,0
+အပ္ပဏိဟိတဝိမောက္ခ,desireless liberation (appaṇihita-vimokkha),doctrine,,0,0,0
+သဿတဒိဋ္ဌိ,eternity view (sassatadiṭṭhi),doctrine,"သဿတဝါဒ ""doctrine of eternity""",1,0,0
+ဥစ္ဆေဒဒိဋ္ဌိ,annihilation view (ucchedadiṭṭhi),doctrine,"ဥစ္ဆေဒဝါဒ ""doctrine of annihilation""",1,0,0
+တင်လဲ,treacle,term,"phāṇita; of palmyra fruit ""syrup""",2,2,7
+ကတိကဝတ်,agreement (katikavatta),term,of a monastery,1,0,0
+ဝါယောဓာတ်,wind element,doctrine,vāyodhātu,6,0,3
+ဝါယောကသိုဏ်း,wind kasiṇa,doctrine,,0,0,0
+ထောက်ကန်,support,phrase,"of the wind element (vitthambhana) ""support, prop up""",0,0,6
+ကဏ္ဍ,section,term,of a book,8,2,16
+ဝိစ္ဆိဒ္ဒက,cut-apart foul object (vicchiddaka-asubha),doctrine,,0,0,0
+အောင်,conquer,phrase,"with နိုင် လွှမ်းမိုး နှိမ်နင်း: conquer / master / overwhelm / subdue; noun ""victory""",69,159,104
+ဝိညာဏဋ္ဌိတိ,station of consciousness (viññāṇaṭṭhiti),doctrine,,1,0,1
+ဖလဋ္ဌာန်,one established in fruition (phalaṭṭha),doctrine,"မဂ္ဂဋ္ဌာန် ""one established in the path""",0,0,1
+နှိမ်နင်း နှိပ်ကွပ်,subdue and suppress,phrase,"side by side: နှိမ်နင်း ""subdue"", နှိပ်ကွပ် ""suppress""",0,0,0
+ဥဘတောဝိဘင်း,the twofold Vibhaṅga (ubhatovibhaṅga),books,,0,0,0
+ဝိနည်းဓိုရ်,expert in the Vinaya (vinayadhara),vinaya,,3,0,3
+ဝိနီလကအသုဘ,livid foul object (vinīlaka-asubha),doctrine,,0,0,0
+တဒင်္ဂဝိမုတ္တိ,liberation by substitution of opposites (tadaṅgavimutti),doctrine,"တဒင်္ဂပဟာန် ""abandoning by substitution of opposites""",0,0,1
+ဝိက္ခမ္ဘနဝိမုတ္တိ,liberation by suppression (vikkhambhanavimutti),doctrine,"ဝိက္ခမ္ဘနပဟာန် ""abandoning by suppression""",0,0,1
+သမုစ္ဆေဒဝိမုတ္တိ,liberation by cutting off (samucchedavimutti),doctrine,"သမုစ္ဆေဒပဟာန် ""abandoning by cutting off""",0,0,0
+ပဋိပဿဒ္ဓိဝိမုတ္တိ,liberation by calming (paṭipassaddhivimutti),doctrine,,0,0,0
+နိဿရဏဝိမုတ္တိ,liberation as escape (nissaraṇavimutti),doctrine,,0,0,0
+အဓိကရုဏ်း,legal question,term,adhikaraṇa,1,1,4
+ဝိဝါဒါဓိကရုဏ်း,legal question arising from a dispute,term,vivādādhikaraṇa,0,0,0
+ဖလသမာပတ်,attainment of fruition,term,phalasamāpatti,4,2,6
+နှလုံးသွင်း,attend to; pay attention,term,"not ""take to heart"", except where that is the sense",20,16,21
+ကရိုဏ်း,instrument of articulation,grammar,karaṇa; ဌာန် is the place (ṭhāna),0,8,9
+ပစ္စဝေက္ခဏာဉာဏ်,reviewing knowledge,doctrine,paccavekkhaṇāñāṇa,6,4,0

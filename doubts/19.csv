@@ -1,0 +1,9 @@
+scan_page,strip,line,our_text,other_reading,reason,who
+100,R2,13,လုံ့လပြု-▢,,"After the dash stands only the left frame of ြ, without a letter; the next line goes on with ကြိုးစား-. Perhaps the printer began ကြိုး twice.",Claude
+155,L2,11,ဝါတ▢ော,ဝါတရော / ဝါတဧော,A broken letter like ရ with a cut tail; the Sanskrit word meant is probably ဝါဟတေ.,Claude
+219,L3,3,ဝိပ္ကမ္ဘိတု▢,ဝိပ္ကမ္ဘိတုမ်,Only two short arcs are left of the last letter.,Claude
+315,R1,9,၁။၁▢,၁။၁၂,"The place of the quotation is p. 12, but the ink left looks like a part of ၀.",Claude
+351,R1,11,အပြစ်,အဖြစ်,"The letter inside ြ is broken: only its left curve is left, which fits ပ and ဖ. The meaning (ending tta) needs အဖြစ်; အပြစ် is in the line before.",Claude
+387,L3,2,ဝဂ်.,"ဝဂ်,",Only a small dot at the foot of the line; it may be a comma that lost its tail.,Claude
+894,L1,3,-,=,Only a tiny faint mark after ဆန့်ကျင်ခြင်း; it may be a hyphen or the remains of =.,Claude
+898,L1,6,ဝိရောဓ်နီ,ဝိရောဓိနီ,"The sign over ဓ is open at the right: the killer, or ိ with the right side lost.",Claude
