@@ -2,6 +2,8 @@ scan_page,strip,line,kind,old,new,reason,who
 35,L1,3,misread,ဝဍ္ဎု,ဝဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
 35,R3,9,misread,ပဍ္ဎု,ပဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
 51,R2,6,misread,ယ+ဉံ,ယ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+66,L1,7,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+66,L1,8,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
 71,R2,11,misread,ဝဍ္ဎေု,ဝဍ္ဎေ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
 79,L3,6,misread,ပေ+ဉံ,ပေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 79,R1,1,misread,ရ+ဉံ,ရ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
@@ -12,6 +14,8 @@ scan_page,strip,line,kind,old,new,reason,who
 251,L1,10,misread,ဇိ+ဉံ,ဇိ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 252,R2,8,misread,နာ+ဉံ,နာ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
 253,L3,10,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+294,L3,2,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+294,L3,9,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
 306,L2,9,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
 306,L3,1,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
 306,L3,2,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude

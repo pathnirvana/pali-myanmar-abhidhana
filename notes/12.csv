@@ -435,7 +435,6 @@ scan_page,strip,line,printed,probably_meant,note,who
 574,R3,9,ချိတ်အိတ်,ချိပ်အိတ်,တ is clearly printed.,Claude
 577,R2,6,ဖြစ်စော,ဖြစ်သော,စ is clearly printed.,Claude
 578,L2,1,နိမိတ္တကမ္မကတာ,နိမိတ္တကမ္မကထာ,Headword clearly has တ; the etymology has ထ.,Claude
-580,L3,2,ထမ္တ,ထမ္ဘ,Small letter under မ is တ.,Claude
 580,R1,4,ထေရ၊ ဌ,ထေရ၊ ဋ္ဌ,Plain ဌ printed; the stacked ဋ္ဌ elsewhere has a clearly different shape.,Claude
 580,R1,5,ဓမ္မ၊ ဌ,ဓမ္မ၊ ဋ္ဌ,Plain ဌ printed; the stacked ဋ္ဌ elsewhere has a clearly different shape.,Claude
 581,R3,6,အမှ့တ်,အမှတ်,The dot below is printed.,Claude

@@ -1,0 +1,62 @@
+scan_page,strip,line,kind,old,new,reason,who
+65,R1,9,misread,ယ+ဉံ,ယ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+66,L2,2,misread,+ဉံ,+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+130,L3,1,misread,ပဝါရဏုက္ကဎန,ပဝါရဏုက္ကဍ္ဎန,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+130,L3,1,misread,[ပဝါရဏ+ဥက္ကဎန],[ပဝါရဏ+ဥက္ကဍ္ဎန],"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+130,L3,7,misread,ပဝါရဏုက္ကဎနံ,ပဝါရဏုက္ကဍ္ဎနံ,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+143,R1,6,misread,ပဋ္ဌာန▢,ပဋ္ဌာန],the right edge of the page is cut off in the scan; the sign is supplied from the context,Claude
+143,R3,1,misread,ပဋိသံ▢,ပဋိသံ၊,the right edge of the page is cut off in the scan; the sign is supplied from the context,Claude
+143,R3,2,misread,အံ▢,အံ၊,the right edge of the page is cut off in the scan; the sign is supplied from the context,Claude
+143,R3,3,misread,ဋ္ဌ▢,ဋ္ဌ။,the right edge of the page is cut off in the scan; the sign is supplied from the context,Claude
+143,R3,9,misread,ပဝိစယ▢,ပဝိစယ-,the right edge of the page is cut off in the scan; the sign is supplied from the context,Claude
+143,R3,10,misread,၂၈၁▢,၂၈၁။,the right edge of the page is cut off in the scan; the sign is supplied from the context,Claude
+145,R2,3,misread,ယ+ဉံ,ယ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+255,L3,6,misread,ဟာ+ဉံ,ဟာ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+268,L3,2,misread,မ္တဝ,မ္ဘဝ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+363,R2,9,misread,ရိမဎေန,ရိမဍ္ဎေန,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+373,L1,8,misread,ကဎိတွာ။,ကဍ္ဎိတွာ။,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+382,R2,7,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+384,R2,1,misread,ဒါ+ဉံ,ဒါ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+418,R1,5,misread,ဝဎေသုံ။,ဝဍ္ဎေသုံ။,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+469,L1,7,misread,ဏေ+ဉံ,ဏေ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+480,L3,8,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+487,R1,1,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+500,R3,8,misread,ဝဎနတော,ဝဍ္ဎနတော,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+507,L3,2,misread,အဇ္ဇျာ,အဇ္ဈာ,"Stack is jha, the same shape as in ajjhasaya on p.35.",Claude
+507,L3,9,misread,အဇ္ဇျာသယ,အဇ္ဈာသယ,Second place of the same report; also jha.,Claude
+531,R1,7,misread,ပါဝါရိကသူဋ္ဌေး,ပါဝါရိကသူဌေး,"Print has a plain ဌ, the same as in သူဌေး earlier in the line.",Claude
+531,R2,9,misread,သ+ဉံ,သ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+531,R3,5,misread,သ+ဉံ,သ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+540,L1,6,misread,ဎိတွာ,ဍ္ဎိတွာ,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+543,R1,8,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+550,R1,2,misread,ဝဎု,ဝဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude
+552,L1,9,misread,ဝဎကီဝိဇ္ဇာ။,ဝဍ္ဎကီဝိဇ္ဇာ။,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+554,R3,5,misread,နိဂဏ္ဟ,နိဂဏ္ဌ,"Subscript is ttha, the same shape as in Nigantha on p.53.",Claude
+559,R1,3,misread,ဏာ+ဉံ,ဏာ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+628,L2,2,misread,မ္တိ,မ္ဘိ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+645,R3,2,misread,ကဲ့ရှဲ့,ကဲ့ရဲ့,No ha-hto hook under ra (compare rhi at 598:R3:2).,Claude
+686,R1,8,misread,) စျေ,) ဈေ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+686,R1,8,misread,မ်စျေ,မ်ဈေ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+686,R1,8,misread,၊ စျေ,၊ ဈေ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+712,L1,11,misread,မ္တဝ,မ္ဘဝ,"The sign in the scan is မ္ဘ, the same as in အာရမ္ဘ; the long leg of the letter before it makes the lower letter look like တ.",Claude
+719,L2,1,misread,ပုဂွလ,ပုဂ္ဂလ,"the print shows the stack ဂ္ဂ, as in the etymology after it",Claude
+743,L2,1,misread,ပုစ္ဆိတပဉုက,ပုစ္ဆိတပဉှက,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+743,L2,1,misread,ပုစ္ဆတပဉု+,ပုစ္ဆတပဉှ+,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+743,L2,3,misread,ပဉု,ပဉှ,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+743,L2,5,misread,ပဉုဗျာ,ပဉှဗျာ,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+743,L2,5,misread,[ပုစ္ဆိတပဉု,[ပုစ္ဆိတပဉှ,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+743,L2,8,misread,ပဉု,ပဉှ,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+743,L3,1,misread,ပဉုဝိ,ပဉှဝိ,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+743,L3,1,misread,ပဉု+,ပဉှ+,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+743,L3,3,misread,ပဉု,ပဉှ,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+743,R3,6,misread,ပဉုံ,ပဉှံ,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+744,L1,1,misread,ပဉု (,ပဉှ (,"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+744,L1,1,misread,ပဉု],ပဉှ],"the sign under ဉ is ှ (ñh), the same as in ပဉှံ on page 742, not ု",Claude
+759,R3,4,misread,နိဗ္ဗ▢▢,နိဗ္ဗတ္တ],the right edge of the page is cut off in the scan; the sign is supplied from the context,Claude
+785,L2,5,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+858,R2,4,misread,ဥပဎု,ဥပဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude
+862,L3,6,misread,ဥပဎု,ဥပဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude
+972,R2,7,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+972,R2,8,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+972,R2,9,misread,စျာ,ဈာ,"The sign in the scan is ဈ, the same as in every ဈာန; our text had typed it as စ + ျ.",Claude
+1047,R3,4,misread,ဝဎမောဒနံ။,ဝဍ္ဎမောဒနံ။,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude

@@ -19,7 +19,10 @@ scan_page,strip,line,kind,old,new,reason,who
 301,R3,10,misread,ဆောက်ဘည်ခြင်း,ဆောက်တည်ခြင်း,broken တ: the left ring is broken in two places; က် and ည် beside it are broken too,Claude
 303,R2,9,misread,ဥပသဂ်ေ,ဥပသရ်္ဂေ,"the sign over ဂ is the blotted Sanskrit r sign, not ်; ဃေား ကိး is right; the part is Sanskrit",Claude
 311,L3,9,misread,အကပ္ပကတ္တာ,အတပ္ပကတ္တာ,broken letter: the loop of တ has a small gap at the foot; the ဋီကာ quoted has အတပ္ပကတ္တာ,Claude
+320,L3,10,misread,ဝဎနဟာပနံ,ဝဍ္ဎနဟာပနံ,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
 320,R1,5,misread,တ▢တီယာ ပြက▢တိး,တၖတီယာ ပြကၖတိး,"the vowel sign was corrected on the plate, blotted but legible",Claude
+329,L2,8,misread,"ဝဎမာနော,","ဝဍ္ဎမာနော,","the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+347,R1,3,misread,ဥပဎရတ္တစီဝရေ,ဥပဍ္ဎရတ္တစီဝရေ,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
 353,R1,9,misread,ရီ▢တ္ပါ,ရီၑတ္ပါ,blotted letter; the same verse stands clearly at 346:R1:7-8,Claude
 354,L3,9,misread,ဏ္ဍုရောဂ (ပု),ပဏ္ဍုရောဂ (ပု),the first letter is lost at the edge of the scan; the etymology and the order of the headwords give it,Claude
 382,R3,3,misread,မင်းကစ်ပါး,မင်းတစ်ပါး,"broken တ: the left ring has gaps at top and foot, while a true က is whole at the top",Claude
@@ -27,6 +30,9 @@ scan_page,strip,line,kind,old,new,reason,who
 391,R3,4,misread,အယမေဂ,အယမေဝ,broken letter: ဝ with gaps in the print,Claude
 395,L2,3,misread,စဟင်,စတင်,"broken တ: the ring has only a small gap at the top, much smaller than in the true ဟ on the same page",Claude
 396,L2,7,misread,တ+ဉံ,တ+ဥံ,the print uses one shape for ဉ and ဥ; the ending is ဥံ (uṃ),Claude
+404,L3,12,misread,ဝဎေတွာ,ဝဍ္ဎေတွာ,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+425,R3,8,misread,ဝုဎိဝိသေသာ-,ဝုဍ္ဎိဝိသေသာ-,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+430,L1,7,misread,ကဎန္တဿ,ကဍ္ဎန္တဿ,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
 437,R2,6,misread,ပတိ▢ပလာသော,ပတိတပလာသော,"faint letter, legible in the scan",Claude
 439,L3,2,misread,ဘူ▢ိယံ,ဘူမိယံ,faint letter; the word is certain,Claude
 445,R1,1,misread,ကဍ္ဎု,ကဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
@@ -39,9 +45,14 @@ scan_page,strip,line,kind,old,new,reason,who
 565,R3,10,misread,ကြီးပွါ▢,ကြီးပွါး,sign cut at the edge of the scan,Claude
 595,L3,7,misread,ဝဇိရ၊▢,ဝဇိရ။,a pen mark after the full stop,Claude
 605,R3,4,misread,အဎု,အဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude
+629,L2,8,misread,အဝဎနကပက္ခေ,အဝဍ္ဎနကပက္ခေ,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
 636,R2,6,misread,ပဉမ,ပဥမ,"the print uses one shape for ဉ and ဥ; here it is the vowel ဥ (pauma), as our text has at the other places of this Prakrit word",Claude
 658,R2,6,misread,က▢ဋ္ဌ▢▢,ကမ္မဋ္ဌာန်း,faint letters; the rests fit only this word,Claude
 668,L2,4,misread,၁စနာလင်္ကာရ,ဝစနာလင်္ကာရ,"broken ဝ: the ring is larger and its gap at the left narrower than in ၁, with cut-off ends",Claude
+673,R3,10,misread,နိက္ကဎိယမာနေန။,နိက္ကဍ္ဎိယမာနေန။,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
 679,L3,10,misread,ပန္ထာဒေ▢▢▢၊,ပန္ထာဒေၐး၊,"blotted, legible in the scan",Claude
+715,R1,6,misread,ဝဎိ-,ဝဍ္ဎိ-,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
 757,R3,11,misread,အဍ္ဎု,အဍ္ဎ,the tail of the printed stack ဍ္ဎ was read as ု; the same letter as in the other words with ဍ္ဎ,Claude
 783,L1,3,misread,နိကဎု,နိကဍ္ဎ,the printed stack ဍ္ဎ was read as ဎ and its tail as ု,Claude
+799,R1,5,misread,ပညာဓနဝဎတ္တေပိ,ပညာဓနဝဍ္ဎတ္တေပိ,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
+800,R1,1,misread,ဝဎိတံ,ဝဍ္ဎိတံ,"the printed letter is the stack ဍ္ဎ, the same as in the other words with ဍ္ဎ; it was read as a plain ဎ",Claude
