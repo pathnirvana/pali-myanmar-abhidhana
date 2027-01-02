@@ -1,0 +1,320 @@
+scan_page,strip,line,printed,probably_meant,note,who
+30,L1,2,လက်ချေ,လက်ခြေ,Scan agrees with our text. “Hands and feet” is meant; ျ is printed for ြ.,Claude
+31,R1,10,ဣတိဝုတ်၊ ဌ။,ဣတိဝုတ်၊ ဋ္ဌ။,Single ဌ is printed.,Claude
+32,R3,8,အကြာင်း,အကြောင်း,Scan agrees with our text. The vowel sign ေ is missing.,Claude
+35,R1,1,သံသံဋ္ဌဝိဟာရဝတ္ထု,သံသဋ္ဌဝိဟာရဝတ္ထု,Clearly printed this way; the word division beside it has the right form.,Claude
+40,L2,5,ဆု၍,ဆုံ၍,Scan agrees with our text. The dot above is not printed; ပေါင်းဆုံ၍ is meant.,Claude
+42,L1,2,တစ်ပါင်း,တစ်ပေါင်း,Scan agrees with our text. The vowel sign ေ is missing.,Claude
+43,R1,2,ရွေလျား,ရွေ့လျား,Scan agrees with our text. The dot below is not printed.,Claude
+45,R2,3,ယုံးမှား,ယုံမှား,Scan agrees with our text. The sign း after ယုံ is clearly printed; not wanted.,Claude
+46,L3,4,ယုံးမှား,ယုံမှား,Scan agrees with our text. The sign း after ယုံ is clearly printed; not wanted.,Claude
+47,L3,1,သံယတ္ထ,သံသယတ္ထ,Scan agrees with our text. One သ is not printed in the word division; the headword has it.,Claude
+47,R1,2,ယုံးမှား,ယုံမှား,Scan agrees with our text. The sign း after ယုံ is clearly printed; not wanted.,Claude
+48,L3,10,သံသယပတိရူပကဒီပန,သံသယပတိရူပကပရိဒီပန,Scan agrees with our text. The headword referred to has ပရိဒီပန; ပရိ is not printed here.,Claude
+51,R3,7,တုတ်ခြင်း,ထုတ်ချင်း,Scan agrees with our text. The first letter is a clear တ. “Right through” is meant; the same meaning on the next page has ထုတ်ခြင်း.,Claude
+52,L1,10,ထုတ်ခြင်း,ထုတ်ချင်း,Scan agrees with our text. The sign ြ is clear. “Right through” is meant.,Claude
+52,R3,1,ဒွရ,ဒွါရ,Scan agrees with our text. The vowel sign ါ is not printed; the headword referred to has ဒွါရ.,Claude
+53,L1,9,ထုတ်ခြင်း,ထုတ်ချင်း,Scan agrees with our text. The sign ြ is clear. “Right through” is meant.,Claude
+56,L2,4,y&▢ဒ်,ပရိသဒ်,Printed in Latin letters: the keys of a Burmese font that was not set. The keys and the sense (Pāḷi ပရိသာ) give ပရိသဒ်.,Claude
+56,L2,7,o H w d-,သံသတိ-,Printed in Latin letters: the keys of a Burmese font that was not set. The keys give သံတိ; the entry သံသတိ stands on the same page.,Claude
+56,L3,2,နစ်မြုတ်ခြင်း,နစ်မြုပ်ခြင်း,Scan agrees with our text. တ် is clearly printed for ပ်.,Claude
+57,R1,6,သိမ်းဆည်-,သိမ်းဆည်း-,Scan agrees with our text. The sign း is not printed.,Claude
+57,R3,9,တိုဖြင့်,တို့ဖြင့်,Scan agrees with our text. The dot below is not printed; compare တို့၏ in the same line.,Claude
+60,L3,7,ကိုယ်နှင့်,ကိုယ်ဝန်နှင့်,Scan agrees with our text. ဝန် is probably left out (gabbha is ကိုယ်ဝန် in the first meaning); not certain.,Claude
+61,L3,6,သံသာရာဟူသော,သံသရာဟူသော,Scan agrees with our text. ာ after သ is clearly printed; the Burmese word is သံသရာ.,Claude
+62,L3,12,သံသာရာ,သံသရာ,Scan agrees with our text. ာ after သ is clearly printed; the Burmese word is သံသရာ.,Claude
+63,R1,4,သံသာရာ၏,သံသရာ၏,Scan agrees with our text. ာ after သ is clearly printed; the Burmese word is သံသရာ.,Claude
+65,R2,8,သံသာရာ၌,သံသရာ၌,Scan agrees with our text. ာ after သ is clearly printed; the Burmese word is သံသရာ.,Claude
+66,L3,10,ပယ်လယ်,ပင်လယ်,Scan agrees with our text. ယ် is clearly printed for င်.,Claude
+71,R3,10,သၖဟ,သၖတ,"Scan agrees with our text. The last letter is a clear ဟ, different from the တ of ကၖတ in the same line.",Claude
+74,R3,9,ငုတ်,ငုပ်,"Scan agrees with our text. တ် is clear, different from the ပ် in မြုပ် beside it; “dive” is meant.",Claude
+82,R3,6,သုဓ်သင်,သုတ်သင်,Scan agrees with our text. ဓ် is clearly printed; elsewhere in this volume သုတ်သင်.,Claude
+84,L3,10,ဣဟိဝုတ်,ဣတိဝုတ်,ဟ is clearly printed.,Claude
+86,L3,9,အန္တံ,အန္တု,Scan agrees with our text. The dot above is clear and there is no ု. The same again in 21-060-04 and 21-063-06; other entries have အန္တု.,Claude
+88,R1,4,အန္တံ,အန္တု,"printed so; the other entries have အန္တု, and the same slip stands at 86:L3:9",Claude
+91,R1,3,ဟရီယတိ၊ ရဣ = ဟြိရတိ,= ဟရီယတိ၊ ဟီရဣ = ဟီရတိ,"Scan agrees with our text. The pairs are damaged in print: no = before ဟရီယတိ, and the first letter of ဟီရဣ is missing (21-058-05 has ဟီရဣ). In the line before, ဟရိဇဣ is printed, probably for ဟရိဇ္ဇဣ.",Claude
+91,R2,8,အန္တံ,အန္တု,"printed so; the other entries have အန္တု, and the same slip stands at 86:L3:9",Claude
+92,L3,1,သအန္ထက,သအန္တက,Clearly printed this way; the word division beside it has the right form.,Claude
+99,R2,4,နှင့်ကတွဖြစ်,နှင့်တကွဖြစ်,Scan agrees with our text. The two letters are printed in the wrong order.,Claude
+103,L2,6,သကအတ္ထ,သကအတ္တ,"Scan agrees with our text. ထ is clear under တ, in the headword and again in the word division (အတ္ထ). The meaning, the Sanskrit and the quotation have atta.",Claude
+105,R1,10,ကြမ်းထမ်း,ကြမ်းတမ်း,Scan agrees with our text. ထ is clearly printed for တ.,Claude
+106,R2,5,သကစိန္တနိယတ္ထေရအပါဒါန,သကစိန္တနိယတ္ထေရအပဒါန,Scan agrees with our text. ါ after ပ is clearly printed; the word division beside it has the right form.,Claude
+107,R2,2,၀ ဇ္ဉာတိ-သံ။,သွဇ္ဉာတိ-သံ။,"Scan agrees with our text. A round sign, a gap and ဇ္ဉာတိ are printed; သ is missing and its ွ stands on the line.",Claude
+110,L2,7,ခရီ၊,ခရီး၊,Scan agrees with our text. The sign း is not printed.,Claude
+111,L2,2,သကဋသတဟဿ,သကဋသတသဟဿ,Clearly printed this way; the word division beside it has the right form.,Claude
+116,L2,1,သကဒါမိဖလသမင်္ဂီ,သကဒါဂါမိဖလသမင်္ဂီ,Clearly printed this way; the word division beside it has the right form.,Claude
+122,R2,2,နှင့်ကတွဖြစ်,နှင့်တကွဖြစ်,Clearly printed this way.,Claude
+122,R3,6,.အောက်ပုဒ်,အောက်ပုဒ်,A dot is printed before the word.,Claude
+131,L3,8,အာလုံး,အားလုံး,Scan agrees with our text. The sign း after အာ is not printed.,Claude
+135,R2,5,စက္ကပါဠပထဝီ,စက္ကဝါဠပထဝီ,ပ is clearly printed for ဝ.,Claude
+135,R2,7,စကြဠာ,စကြဝဠာ,Scan agrees with our text. ဝ is not printed.,Claude
+137,R3,9,နေေသော,နေသော,Scan agrees with our text. The sign ေ is printed twice before သ.,Claude
+140,L1,5,သကလဗာရဏသိဝါသီ,သကလဗာရာဏသိဝါသီ,The sign ာ after ရ is not printed.,Claude
+140,R1,7,စုံသေော,စုံသော,Scan agrees with our text. The sign ေ is printed twice before သ.,Claude
+141,L2,3,ဘရုရဋ္ဌဲဝါသီ,ဘရုရဋ္ဌဝါသီ,printed so; the headword has no ဲ,Claude
+141,L3,9,သကလဘူတုပါဒါနရူပ,သကလဘူတုပါဒါရူပ,Scan agrees with our text. န is clear in the headword and in the word division (next line: ဥပါဒါနရူပ). The quotation and the meaning have upādārūpa.,Claude
+141,R1,1,ဥပါဒရုပ်,ဥပါဒါရုပ်,Scan agrees with our text. ါ after ဒ is not printed.,Claude
+144,R2,13,ဆီးမီး,ဆီမီး,Scan agrees with our text. The sign း after ဆီ is clearly printed; “lamp” is meant.,Claude
+146,R3,3,ဝဋ်ဆင်းမှ,ဝဋ်ဆင်းရဲမှ,Scan agrees with our text. ရဲ is not printed.,Claude
+146,R3,9,ဝဋ်ဆင်း၏,ဝဋ်ဆင်းရဲ၏,Scan agrees with our text. ရဲ is not printed.,Claude
+147,L1,2,နေတ္ဘိ,နေတ္တိ,The lower letter is a clear ဘ.,Claude
+149,L3,7,ဟရား,တရား,Scan agrees with our text. The first letter is a clear ဟ.,Claude
+150,L3,11,အလုံစုံသော,အလုံးစုံသော,Scan agrees with our text. The sign း is not printed.,Claude
+153,R2,5,အလုံစုံသော,အလုံးစုံသော,Scan agrees with our text. The sign း is not printed.,Claude
+154,R1,7,သသနာတော်,သာသနာတော်,Scan agrees with our text. ာ after the first သ is not printed.,Claude
+154,R2,5,သကလာသာသနသင်္ဂဟဏ,သကလသာသနသင်္ဂဟဏ,ာ after လ is clearly printed.,Claude
+159,L1,5,သကဝါဒသမုဿပန,သကဝါဒသမုဿာပန,Scan agrees with our text. ာ after ဿ is not printed; the headword referred to has it.,Claude
+160,R3,7,ပြလုပ်ခြင်း,ပြုလုပ်ခြင်း,Scan agrees with our text. The sign ု is not printed.,Claude
+161,R1,11,ဘုံ့- ဗိ့မာန်,ဘုံ- ဗိမာန်,"Scan agrees with our text. Both dots below are printed, thick and clear; they have no sense here.",Claude
+166,L3,8,သကလသီသ,သကသီသ,"Scan agrees with our text. လ is clear in the headword and in the word division (သကလ + သီသ). The meaning, the quotation and the place in the alphabet ask for သကသီသ.",Claude
+166,R3,11,ကဠယမုဋ္ဌိ,ကဠာယမုဋ္ဌိ,Scan agrees with our text. ာ after ဠ is not printed.,Claude
+170,L3,3,ဆည်းပူ-,ဆည်းပူး-,Clearly printed this way.,Claude
+173,L3,7,၄-ဇာတ်,၆-ဇာတ်,"Scan agrees with our text. The figure is a clear ၄, the same as in ၄-ဝဂ် before it. Jātaka 36 is the sixth of the fourth vagga.",Claude
+177,L2,4,ထေရီအပါဒါန,ထေရီအပဒါန,Scan agrees with our text. ါ after ပ is clearly printed.,Claude
+180,R3,2,ရိုရိုသေ,ရိုရိုသေသေ,Clearly printed this way.,Claude
+182,R2,7,ရိုရိုသေစွာ,ရိုသေစွာ,Scan agrees with our text. ရို is printed twice.,Claude
+184,L1,6,ရှိေသော,ရှိသော,Scan agrees with our text. The sign ေ is printed twice before သ.,Claude
+184,R3,5,သက္ကဘာသာ,သက္ကတဘာသာ,Scan agrees with our text. တ is not printed in the word division; the headword has it.,Claude
+189,L2,2,u ma&w ▢/,ကာရေတိ။,"Printed in Latin letters: the keys of a Burmese font that was not set. The keys give ကာရေတိ။; the quoted text (Dīgha ṭīkā 2, p. 79) has kāretvā.",Claude
+189,L3,3,သိကြား,သကြား,Scan agrees with our text. ိ is clearly printed; “sugar” is meant.,Claude
+193,R1,10,ခန္ဓငါးပါး,ခန္ဓာငါးပါး,Scan agrees with our text. ာ after ဓ is not printed.,Claude
+196,L2,1,သက္ကာဒိဋ္ဌိပဟီနတ္တ,သက္ကာယဒိဋ္ဌိပဟီနတ္တ,Clearly printed this way; the word division beside it has the right form.,Claude
+196,L2,2,သက္ကာယဋ္ဌိကို,သက္ကာယဒိဋ္ဌိကို,ဒိ is not printed.,Claude
+196,R1,7,သက္ကာယဒိဋ္ဌိမုခ-ကြည့်။,သက္ကာယဒိဋ္ဌိပမုခ-ကြည့်။,"Clearly printed this way, so the entry sends to itself; the entry သက္ကာယဒိဋ္ဌိပမုခ with the same meaning is probably meant.",Claude
+197,L2,8,ခန္ဓာငါးပါ- ၏,ခန္ဓာငါးပါး-၏,The sign း is not printed.,Claude
+200,L2,9,ရိုသေစ္ပာ,ရိုသေစွာ,"The sign below စ is a clear ပ, open at the top; ကောင်းစွာ in the same line has the round ွ.",Claude
+202,L1,8,စီရင်အပ်သေ,စီရင်အပ်သော,Clearly printed this way.,Claude
+202,L2,9,ပြုပြုစီရင်,ပြုပြင်စီရင်,ပြု is clearly printed twice.,Claude
+202,R1,7,သက္ကာ,သက္ကာရ,ရ is not printed; the headword has it.,Claude
+202,R3,1,[ သက္ကာ,[ သက္ကာရ,ရ is not printed; the headword has it.,Claude
+205,L2,4,ကမစ္စည်း,ကပစ္စည်း,မ is printed for ပ: the suffix က.,Claude
+206,L2,2,နောက်၌ ဣ,နောက်၌ ကုက်,"ဣ is clearly printed; the bracket explains ကု with the indicatory letter က, so ကုက် is probably meant (not certain).",Claude
+207,L3,5,ထားသွေး,ဓားသွေး,ထ is clearly printed.,Claude
+208,R3,2,ကျောက်စစ်ခဲထုတ်။,ကျောက်စစ်ခဲထုပ်။,တ် is clearly printed; အထုပ် in the same line has ပ်.,Claude
+210,L2,3,ဿတိ။,ဿသိ။,တိ is clearly printed; the headword is သက္ခသိ.,Claude
+215,L1,4,သာကီဝင်းမျိုး,သာကီဝင်မင်းမျိုး,Clearly printed this way; မင်း is left out.,Claude
+215,R2,7,သာကီဝင်းမင်း,သာကီဝင်မင်း,း after ဝင် is clearly printed.,Claude
+217,L2,4,သာကီဝဲင်မင်း,သာကီဝင်မင်း,The sign ဲ is clearly printed.,Claude
+223,L3,3,လူရှင်,"လူ, ရှင်",No comma is printed.,Claude
+229,R2,2,ဖြစ်တတ်သော,ဖြစ်စေတတ်သော,စေ is not printed; the next entry has ဖြစ်စေတတ်သော.,Claude
+230,L1,9,ဖြစ်သောသော,ဖြစ်သော,သော is printed twice.,Claude
+233,R2,8,ထွင်စွာပြခြင်း,ထင်စွာပြခြင်း,The sign ွ below ထ is clearly printed.,Claude
+253,L3,5,သင်္ကာရာဘာဝ +,[ သင်္ကာရာဘာဝ +,The opening bracket of the word division is not printed.,Claude
+258,R1,4,သံဟကာရ,သံကာရ,ဟ is clearly printed.,Claude
+259,L3,5,သင်္ကရဋ္ဌာန,သင်္ကာရဋ္ဌာန,ာ is not printed; the word division beside it has သင်္ကာရ.,Claude
+260,R2,3,သင်္ကာယတိ,သင်္ကာသယတိ,သ is not printed; the root beside it is ကာသု.,Claude
+261,L2,8,သင်္ကသေဿန္တိ,သင်္ကာသေဿန္တိ,ာ is not printed; the root beside it is ကာသု.,Claude
+264,L2,2,ချွန်-,ချွန်း-,"printed so; probably ချွန်း “hook” is meant, as in the repeated list; not certain",Claude
+264,R2,10,သံကလျ,သံကုလျ,The sign ု is not printed.,Claude
+266,R2,12,ဝေါဟာရ-နက်,ဝေါဟာရ-အနက်,အ is not printed.,Claude
+266,R3,4,အံ။ ဋီ,အံ၊ ဋီ,The double stroke is clearly printed.,Claude
+267,L2,5,သင်္ကေတသိဒ္ဓဲ,သင်္ကေတသိဒ္ဓ,Clearly printed this way; the word division beside it has the right form.,Claude
+267,R2,2,ရွံရှား,ရွံရှာ,း is clearly printed.,Claude
+268,L1,12,သင်္ကောစတိ-ကြည့်။,သင်္ကောစိတ-ကြည့်။,"Clearly printed this way, so the entry sends to itself; သင်္ကောစိတ (၂) has the same meaning, but it is not certain that it is meant.",Claude
+268,L2,3,အဒ္ဓမာဓီ,အဒ္ဓမာဂဓီ,ဂ is not printed.,Claude
+268,L2,6,ပစ္စုပ္ပဋ္ဌာန,ပစ္စုပဋ္ဌာန,The lower ပ is clearly printed.,Claude
+269,L2,7,စုံ့-ကျုံ့,ရှုံ့-ကျုံ့,စ is clearly printed; ရှုံ့ is probably meant.,Claude
+270,L1,9,လမုဒ္ဒရာ,သမုဒ္ဒရာ,လ is clearly printed.,Claude
+272,R1,4,ဝတ်စား,ဝင်စား,တ် is clearly printed.,Claude
+275,R2,3,စက်ဆုပဲသော,စက်ဆုပ်သော,The sign ဲ is clearly printed for ်.,Claude
+281,L2,1,သင်္ခနာဘိမယ,သင်္ခနာဘိသမယ,The index has သင်္ခနာဘိသမယ.,Claude
+281,R2,7,ဇာတကပါဠိ,စရိယာပိဋကပါဠိ,ဇာတကပါဠိ is clearly printed; the citation after it is စရိယာ။ ၄၀၇။,Claude
+281,R3,5,သင်္ခပါလဇာတကာလ,သင်္ခပါလဇာတကကာလ,The index has သင်္ခပါလဇာတကကာလ; one က is not printed.,Claude
+291,L1,5,အသင်္ချေယျအနက်,သင်္ချေယျအနက်,အ is clearly printed; the meaning asks for the word without it.,Claude
+291,R1,10,သံင်္ခါ,သင်္ခါ,The dot ံ is clearly printed beside the sign င်္; the headword in the same line has no dot.,Claude
+292,R3,5,(ထီ),သင်္ခါပုစ္ဆာ (ထီ),The headword itself is not printed; the word division beside it and the quotation give သင်္ခါပုစ္ဆာ. It is not in the index either.,Claude
+294,L2,6,ဝိသုဒ္ဓ်,ဝိသုဒ္ဓိ,The sign ် is printed for ိ.,Claude
+294,R1,11,ကာမဝစရ,ကာမာဝစရ,ာ after မ is not printed.,Claude
+294,R2,8,ထက်မျက်,ထက်မြက်,ျ is clearly printed; it is printed so again in 296:L1:5.,Claude
+295,L2,1,ဝီရိယဟုဆိုအပ်သော ပယောဂ-,ဝီရိယဟုဆိုအပ်သော) ပယောဂါဘိ-,"The closing bracket is not printed, and the name is printed ပယောဂ-သင်္ခါရ; 294:R1:11 has both right.",Claude
+306,R3,9,အံနုဋီ,အနုဋီ,The dot is clearly printed.,Claude
+308,L3,9,၁၅-ပါး,၅-ပါး,The figure ၁ is clearly printed.,Claude
+312,L2,7,အကြာင်း,အကြောင်း,The sign ေ is not printed.,Claude
+314,R2,1,သင်္ခါရာဝသေသသုခုမဘာဝပ္ပတ္ထိ,သင်္ခါရာဝသေသသုခုမဘာဝပ္ပတ္တိ,Clearly printed this way; the word division beside it has the right form.,Claude
+319,R3,7,ချုဉ်း,ချဉ်း,The sign ု is clearly printed.,Claude
+335,L2,9,ဂိဝါ,သိဝါ,"Clearly printed this way; the tree samī is called śivā in Sanskrit (so Apte, whom the entry names).",Claude
+335,R2,1,ဂိဝါ,သိဝါ,"Clearly printed this way, as in 335:L2:9.",Claude
+339,L2,4,အဋ္ဌကထာဲ။,အဋ္ဌကထာ။,The sign ဲ is clearly printed.,Claude
+341,R1,2,သင်္ဂဝတ္ထု,သင်္ဂဟဝတ္ထု,ဟ is not printed.,Claude
+342,R3,8,သင်္ဂတိတတ္တဘာဝ,သင်္ဂဟိတတ္တဘာဝ,တိ is clearly printed for ဟိ.,Claude
+346,L3,10,စည်းဝေရာအရပ်,စည်းဝေးရာအရပ်,The sign း is not printed.,Claude
+352,L2,6,ခုဒ္ဒက၊ ဌ။,ခုဒ္ဒက၊ ဋ္ဌ။,Single ဌ is printed.,Claude
+355,L1,4,အကျဉ်းချုံး၍-,(၁) အကျဉ်းချုံး၍-,The number (၁) is not printed; (၂) stands in 355:L1:6.,Claude
+356,L2,5,၃၈၆ - ၇၈။,၃၈၆ - ၇။,"The figures ၇၈ are clearly printed; ၇ or ၈ alone is meant, which one is not certain.",Claude
+357,L1,3,ငှက်မည်,ငှက်မြည်,The sign ြ is not printed.,Claude
+357,R2,7,ပဉ္စသံဂါယနာ,ပဉ္စမသံဂါယနာ,မ is not printed.,Claude
+357,R3,4,ဘဒ္ဒန္တဇဂရာဘိဝံသ,ဘဒ္ဒန္တဇာဂရာဘိဝံသ,ာ after ဇ is not printed; the bracket in the same line has ဇာဂရာ.,Claude
+358,L2,8,ဒက္ခဏာရာမ,ဒက္ခိဏာရာမ,The sign ိ is not printed.,Claude
+361,L2,6,ဖွဲ-ခြင်း,ဖွဲ့-ခြင်း,The dot ့ is not printed.,Claude
+362,R1,6,ထိုခိုက်,ထိခိုက်,The sign ု is clearly printed in the first syllable.,Claude
+367,L1,1,၄၀ ၁/၄,၄၀ ၁/၂ ထွာ,"The lower figure is a clear ၄, the same as in ၂၀ ၁/၄ beside it; ထွာ is not printed.",Claude
+376,R2,9,Ow åmo a*▢°,ဥတ္တရာသင်္ဂေဟိ,Printed in Latin letters: the keys of a Burmese font that was not set. The quoted text has antaravāsakauttarāsaṅgehi.,Claude
+378,R3,2,ပရမတ္ထဗြဟ္မာ,ပရမတ္ထဗြာဟ္မဏ,Clearly printed this way; the word explained is ဗြာဟ္မဏသစ္စာ.,Claude
+378,R3,2,ဗြဟ္မဏသစ္စာ,ဗြာဟ္မဏသစ္စာ,Clearly printed this way; the book has the right form later in the entry.,Claude
+380,R2,4,ပရမတ္ထဗြဟ္မာ,ပရမတ္ထဗြာဟ္မဏ,"Clearly printed this way, as in 378:R3:2.",Claude
+385,L2,9,ဟောကြေားတော်,ဟောကြားတော်,"Clearly printed this way, with a second ေ before ကြ.",Claude
+388,R2,1,သစ္စတပါပိ,သစ္စတပါပီ,"Clearly printed this way, short ိ; the sense has ပီ.",Claude
+388,R2,4,ပတပါပီ,သစ္စတပါပီ,Clearly printed this way; the sense below has the full word.,Claude
+392,L1,11,ထိုထွင်း,ထိုးထွင်း,Clearly printed this way; no trace of း.,Claude
+393,R3,2,သစ္စာပရမီ,သစ္စာပါရမီ,Clearly printed this way.,Claude
+394,L2,8,အကျုးဝင်,အကျုံးဝင်,"Clearly printed this way; there is no dot above, though ကျုံး on page 393 has it.",Claude
+394,R2,5,ဘုရားအလာင်း,ဘုရားအလောင်း,Clearly printed this way.,Claude
+405,R1,3,သစ္စာနုမိကဉာဏ,သစ္စာနုလောမိကဉာဏ,Clearly printed this way; the word division beside it has လော.,Claude
+407,L2,2,သစ္စာလးပါး,သစ္စာလေးပါး,Clearly printed this way.,Claude
+412,L2,7,မျက်မျောက်ပြု,မျက်မှောက်ပြု,Clearly printed this way.,Claude
+415,L2,2,သာက္ပီရရောတိ,သာက္ပီကရောတိ,printed so; the verb is ကရောတိ,Claude
+415,L2,3,ပိဋဲက,ပိဋက,printed so; a sign ဲ too many,Claude
+416,L2,5,မျက်မှောက်-သိ-,မျက်မှောက်ပြု-သိ-,Clearly printed this way; ပြု left out.,Claude
+416,R3,1,သစ္ဆိကတုကာမ,သစ္ဆိကာတုကာမ,Clearly printed this way; the word division beside it has ကာ.,Claude
+417,R3,11,သစ္ဆိကရိယတ္ထ,သစ္ဆိကိရိယတ္ထ,Clearly printed this way; the word division beside it has the right form.,Claude
+419,R1,8,z▢ ▢,ဖိုလ်၊,"Printed in Latin letters: the keys of a Burmese font that was not set. The same words stand in the next meaning (အရဟတ္တဖိုလ်, နိဗ္ဗာန်).",Claude
+421,R3,4,နိုင်းငံ,နိုင်ငံ,Clearly printed this way.,Claude
+424,L2,7,သဇာတိ,သဇတိ,"Clearly printed this way, with ာ; the verb referred to is သဇတိ.",Claude
+430,R1,6,ဆည်းပူ-အပ်သော,ဆည်းပူး-အပ်သော,printed so; း is missing; the same line has ဆည်းပူး,Claude
+436,L3,2,၄၀-နှာ,၄၀၂-နှာ,Clearly printed this way; no third figure. The meant number rests on the neighbouring entries.,Claude
+440,R3,6,စွတ်လွှတ်,စွန့်လွှတ်,Clearly printed this way.,Claude
+443,L2,4,အရံ,အရပ်,"Clearly printed this way; probably အရပ် is meant, not certain.",Claude
+445,R2,6,လှည့်တ်,လှည့်ပတ်,Clearly printed this way.,Claude
+449,L2,3,တိုက်ခပ်,တိုက်ခတ်,Clearly printed this way.,Claude
+452,R3,9,အကြာင်း,အကြောင်း,Clearly printed this way.,Claude
+456,L3,6,ဏေ + တိ ],ဏေ + တိ။,The closing bracket is printed twice; the first one is not wanted.,Claude
+456,R1,3,+ ဏေ +,+ ဏေ + တွာ ],The word division breaks off after the plus sign; its last part and the closing bracket are not printed.,Claude
+458,L2,2,သဉ္ဇန္ဃန္တာ,သဉ္ဇဂ္ဃန္တာ,Clearly printed this way; the next word on the line has ဂ္ဃ and looks different.,Claude
+460,R1,9,တေ့န,တေန,printed so; a dot too many,Claude
+462,L3,2,မီဖြစ်,မဖြစ်,Clearly printed this way; a sign stands above မ and touches ဖြ.,Claude
+466,L3,6,သဉ္ဇာဟတိဏ,သဉ္ဇာတတိဏ,Clearly printed this way; the word division beside it has the right form.,Claude
+473,L2,6,ဇာတဝဲလိကံ,ဇာတဝလိကံ,printed so; a sign ဲ too many; the headword has ဝလိ,Claude
+482,R2,8,ဧယျံ,ဧယျ,printed so; the headword ends in ဧယျ,Claude
+484,R2,11,"၉၀,၀၀၀,၀၀၀","၉,၀၀၀,၀၀၀",Clearly printed this way; the word beside it says nine million.,Claude
+484,R3,6,သဉ္ဇိုးငရဲ,သိဉ္ဇိုးငရဲ,Clearly printed this way; no ိ over သ.,Claude
+487,L2,5,ဝုဲဋ္ဌာန,ဝုဋ္ဌာန,Clearly printed this way: a short slanting stroke stands over ဝ.,Claude
+493,L3,8,အာကိဉ္စိညာ,အာကိဉ္စညာ,Clearly printed this way.,Claude
+502,R1,7,သညာ (၅),သညာ (၄),"Clearly printed this way; the figure is a clear ၅, but meaning 4 of သညာ is the wrong view that arises from perception.",Claude
+504,L3,10,(တိ,(တိ),The closing bracket is not printed.,Claude
+506,L2,10,သညာလျှင်,(၁) သညာလျှင်,"Clearly printed this way; no (၁) is printed, though (၂) follows.",Claude
+525,L2,3,ပုဏ္ဏား (ခြောက်),ပုဏ္ဏား ၆ (ခြောက်),No figure is printed before the bracket; compare the entries beside it.,Claude
+539,L3,10,သဏ္ဌာန်ပုံသဏ္ဌာန်,"သဏ္ဌာန်, ပုံသဏ္ဌာန်",No comma is printed.,Claude
+551,R3,10,အရာ-တစ်ပါး-,အရာ-တစ်ရာ-,Clearly printed this way; what is meant is only a guess.,Claude
+554,R3,4,တိုက်တက်,တိုးတက်,Clearly printed this way.,Claude
+557,L2,6,သတတဲနိဋ္ဌောတိ,သတတနိဋ္ဌောတိ,printed so; a sign ဲ too many,Claude
+557,R3,10,မမြဲ-မပြတ်,အမြဲ-မပြတ်,Clearly printed this way.,Claude
+562,L2,7,ပိုအချိန်,ပိုလ်အချိန်,Clearly printed this way; the next line has ပိုလ်.,Claude
+571,R2,6,ကုဋေတစ်သိန်း,ကုဋေသိန်းတစ်ရာ,"Clearly printed this way, and the next line goes on with ရှိ၏; the meant number rests on the parallel entries.",Claude
+574,R2,8,ဗုဗ္ဗေနိဝါသာ,ပုဗ္ဗေနိဝါသာ,"Clearly printed this way, a closed ဗ. The dash after သတိ is printed at the end of line 7.",Claude
+575,L2,6,မဟုတ်လျှော့သော,မယုတ်လျော့သော,Clearly printed this way.,Claude
+580,L3,11,သစ္ဆ်ကာတဗ္ဗဿာတိ,သစ္ဆိကာတဗ္ဗဿာတိ,printed so; ် for ိ,Claude
+583,R3,7,တိဟူသော,သတိဟူသော,Clearly printed this way.,Claude
+586,R2,1,ချစ်ခင်း,ချစ်ခြင်း,"Clearly printed this way; only this place was looked at, not 9.3.",Claude
+587,L1,1,"ချစ်ခင်း,","ချစ်ခြင်း,",printed so; the same slip stands at 586:R2:1,Claude
+589,L3,8,ပရိဂ္ဂါဟိတာ,ပရိဂ္ဂါဟိကာ,Clearly printed this way.,Claude
+592,R2,6,၁-သုတ်၊ ၃၊ ၁။,၁၀-သုတ်။ မ၊ ၁။,Clearly printed this way; the page numbers ၇၀၊ ၉၁ follow on the same line and belong to this citation.,Claude
+593,L3,11,သတိပဋ္ဌာနနေကဒေသ,သတိပဋ္ဌာနေကဒေသ,Clearly printed this way.,Claude
+602,R1,5,စိရိယာ,စရိယာ,ိ is clearly printed.,Claude
+614,L3,3,ခန္ဓငါးပါး,ခန္ဓာငါးပါး,Clearly printed this way.,Claude
+614,L3,11,ဇီဝိတန္ဒြေ,ဇီဝိတိန္ဒြေ,"Clearly printed this way; only this place was looked at, not 9.1.",Claude
+614,L3,11,ဝတ္ထ။,ဝတ္ထု။,"printed so; ဝတ္ထု “thing” is probably meant beside ဥစ္စာ, ဒြဗ်",Claude
+614,R1,9,ဇီဝိတန္ဒြေ,ဇီဝိတိန္ဒြေ,printed so; the same slip stands at 614:L3:11,Claude
+614,R3,7,တေဇာဓာတ်,တေဇောဓာတ်,Clearly printed this way.,Claude
+617,L2,13,စရားရပ်,စကားရပ်,Clearly printed this way; 617:L3:2 has စကားရပ်.,Claude
+622,L3,3,အတိုင်းအရှိသော,အတိုင်းအရှည်ရှိသော,Clearly printed this way.,Claude
+624,L2,2,သတ္တဌာန,သတ္တဋ္ဌာန,"Clearly printed this way, single ဌ.",Claude
+631,R1,8,သတ္တညတ္တိမုခ,သတ္တပညတ္တိမုခ,Clearly printed this way; the word division beside it has ပ.,Claude
+631,R3,5,သတ္တပညာသ +,သတ္တပညာသ + ကပ္ပ ],The second part of the word division and the closing bracket are not printed.,Claude
+632,L1,2,ဘေ။,ဘေဒ။,Clearly printed this way; ဒ left out.,Claude
+633,L3,2,သတ္တပဏ္ဏိ ထေရ်,သတ္တပဏ္ဏိယ ထေရ်,"Clearly printed this way; probably a slip, but the short form may be intended.",Claude
+635,L2,5,ယတ္ထဲ,ယတ္ထ,Clearly printed this way: a short slanting stroke stands after the word. The splitting is also wrong: the Pāḷi example begins here.,Claude
+635,R2,2,သတ္တပါဋလိယ +,[ သတ္တပါဋလိယ +,The opening bracket of the word division is not printed.,Claude
+636,R2,8,ဗောဇ္ဈာင်,ဗောဇ္ဈင်,Clearly printed this way.,Claude
+637,R3,6,သတ္တဗ္ဘန္တရရသီမာပေက္ခာ,သတ္တဗ္ဘန္တရသီမာပေက္ခာ,ရ is printed twice.,Claude
+638,L3,6,အတ္ထ၊,အတ္ထိ၊,Clearly printed this way.,Claude
+638,R3,3,"ထင်ရှိ,","ထင်ရှားရှိ,",Clearly printed this way.,Claude
+645,L2,9,၇-ပိုလွန်,၇-လ-ပိုလွန်,Clearly printed this way; လ left out.,Claude
+646,L2,5,သတ္တ မူ၊,သတ္တမူလက၊,Printed short.,Claude
+648,L1,5,"ငွေ, ပတ္တမြား","ငွေ, ပုလဲ, ပတ္တမြား",Clearly printed this way: only six things are printed for seven; which one is missing is a guess.,Claude
+648,R3,6,သတ္တရတနမဋိမဏ္ဍိတ,သတ္တရတနပဋိမဏ္ဍိတ,မ is clearly printed for ပ.,Claude
+649,L3,3,သတ္တရံတန,သတ္တရတန,The dot ံ is printed over ရ.,Claude
+659,L3,3,"pyg; 7-rs▢u ▢""n",စပါး ၇-မျိုး၊ ဓည,"Printed in Latin letters: the keys of a Burmese font that was not set. The keys and the sense give စပါး ၇-မျိုး, ဓည.",Claude
+664,R2,8,ကောင်းကပ်၍,ကောင်းစွာကပ်၍,Printed without စွာ.,Claude
+665,R1,6,ပယ်ဖြက်,ပယ်ဖျက်,The sign ြ is clearly printed.,Claude
+666,R1,4,မငြ်း,မြင်း,"The sign ြ is printed round င, not round မ.",Claude
+669,R3,9,သန္တာ၌,သန္တာန်၌,No န် is printed.,Claude
+670,L3,9,ဥကု,ဥတု,The letter က is clearly printed.,Claude
+673,L2,5,သတ္တဟတ္ထဲ,သတ္တဟတ္ထ,Clearly printed this way; the word division beside it has the right form.,Claude
+674,R3,5,သတ္တာဒိဝသယ,သတ္တာဒိဝိသယ,Clearly printed this way; the word division beside it has the right form.,Claude
+681,L2,6,ဖာနိတံ,ဖာဏိတံ,The letter န is clearly printed.,Claude
+681,R1,7,သတ္တာကာလိကပါဠိ,သတ္တာဟကာလိကပါဠိ,Clearly printed this way; the word division beside it has the right form.,Claude
+682,R1,10,ပရိနိဗ္ဗာန်-ပြု,(က) ပရိနိဗ္ဗာန်-ပြု,printed so; the number (က) is missing; (ခ) follows,Claude
+683,L3,7,အကြိမ်။),အကြိမ်။,The closing bracket is printed; no opening bracket stands before it in the entry.,Claude
+689,R2,2,ဓားကို,မြားကို,"ဓား is clearly printed; သရ is an arrow, and the next entry has မြား.",Claude
+690,R1,10,မလိန္ဒ,မိလိန္ဒ,The sign ိ is not printed.,Claude
+692,L2,4,ဝိဘာနီ,ဝိဘာဝိနီ,ဝိ is not printed.,Claude
+693,R2,11,o *▢ ar0,သင်္ဂဟမေဝ,Printed in Latin letters: the keys of a Burmese font that was not set. The quoted text has sattusaṅgahameva gacchati.,Claude
+694,R1,9,o w ▢ a'g,သတ္တုဿဒေါ။,Printed in Latin letters: the keys of a Burmese font that was not set. The quoted text has sattussado.,Claude
+697,R1,6,လည်း-ခြေ,လှည်း-ခြေ,Printed without the sign ှ.,Claude
+698,R2,8,သန်းလျက်,သန်လျက်,The sign း is clearly printed.,Claude
+699,L2,1,သတ္ထကိစ္ဆိန္န,သတ္ထကစ္ဆိန္န,Clearly printed this way; the word division beside it has the right form.,Claude
+700,L3,3,အိပ်ငယ်,အိတ်ငယ်,ပ် is clearly printed.,Claude
+706,L3,2,သတ္ထာနုပကမ္ပက,သတ္ထာနုကမ္ပက,"Headword, clearly printed this way; the meaning fits satthānukampaka.",Claude
+706,R1,2,မြဟ်စွာဘုရား,မြတ်စွာဘုရား,ဟ် is clearly printed.,Claude
+706,R2,4,နှစ်လုံးသွင်း,နှလုံးသွင်း,စ် is clearly printed.,Claude
+711,R1,1,(၇ အရက,(၇) အရက,printed so; the closing bracket is missing,Claude
+715,L2,10,မြတ်စွာဘုရားေ ဒသနာနည်း,မြတ်စွာဘုရား ဒေသနာနည်း,"The sign ေ is printed right after ဘုရား, before the space.",Claude
+715,L2,11,သတ္ထုဒသေနာနယံ,သတ္ထုဒေသနာနယံ,printed so; the sign ေ stands in the wrong place,Claude
+717,L2,4,သတ္ထုပရှိနိဗ္ဗာနေ,သတ္ထုပရိနိဗ္ဗာနေ,printed so; ရှိ for ရိ,Claude
+717,R1,2,အရတ္တမဂ်ဉာဏ်,အရဟတ္တမဂ်ဉာဏ်,No ဟ is printed.,Claude
+722,R3,2,၁ဇိရ,ဝဇိရ,"The first letter is open on the left, a clear ၁.",Claude
+726,L2,1,ကောတ္ထုဘ။ ],ကောတ္ထုဘ။ ),A square bracket closes the round one.,Claude
+729,R2,4,ကိလာသာ,ကိလေသာ,လာ is clearly printed.,Claude
+733,R2,11,သိဒသ,သဒိသ,"The sign ိ is printed on the first letter, not on the second.",Claude
+735,L2,6,အဘာ့ဝ,အဘာဝ,printed so; a dot too many,Claude
+735,R1,9,တူသည်-အမည်,တူသည့်-အမည်,No dot is printed under သည်.,Claude
+737,R2,6,သိဒသရူပ,သဒိသရူပ,"The sign ိ is printed on the first letter, not on the second.",Claude
+742,L2,2,multiplicati0n,multiplication,printed so; the figure 0 for the letter o,Claude
+745,R3,7,သဒ္ဒါ-ပါကတ,သဒ္ဒ-ပါကတ,printed so; ါ is probably too many; not certain,Claude
+748,R3,2,နှင်တန်၏,နှင်တံ၏,"န် is clearly printed; the goad is နှင်တံ (so at 593:R3:3). No words are missing in the print: ""by the mere sound (of the goad)"".",Claude
+749,R2,6,အတ္ထ,တဏှာ,Printed so; the headword needs taṇhā.,Claude
+749,R3,7,သဒ္ဒ + ကထန,သဒ္ဒတ္ထ + ကထန,Printed so; the headword needs saddattha.,Claude
+762,R3,7,မဟာန၊,မဟာနိ၊,The sign ိ is not printed.,Claude
+765,R3,7,ကြည်-န သဒ္ဒဟိံ,ကြည်-ပြီ။ န သဒ္ဒဟိံ,The end of the meaning is not printed; the example follows at once.,Claude
+768,R2,5,သည်လျှင်,စသည်လျှင်,No စ is printed.,Claude
+769,R2,9,မရိုးစည်သံ,မုရိုးစည်သံ,No sign ု is printed under မ.,Claude
+772,L2,6,?။ ],?။ ),A square bracket closes the round one.,Claude
+787,L3,1,သဒ္ဓါဟနာကာရ,သဒ္ဒဟနာကာရ,ဒ္ဓါ is clearly printed; printed the same way at 789:R3:2.,Claude
+789,L1,8,မစုတ်,မဆုတ်,စ is clearly printed. The word မနစ်မစုတ် runs over from 789:L1:7.,Claude
+789,R3,2,သဒ္ဓါဟနာကာရ,သဒ္ဒဟနာကာရ,printed so; the same slip stands at 787:L3:1,Claude
+792,L3,2,ဂုဏဂိသေသ,ဂုဏဝိသေသ,"ဂိ is clearly printed, open at the foot.",Claude
+795,L1,4,သဒ္ဓါဓိပေတေယျ,သဒ္ဓါဓိပတေယျ,"Headword, clearly printed this way; saddhādhipateyya is meant.",Claude
+796,R2,2,ထောက်ပန့်,ထောက်ပံ့,န့် is clearly printed; the book has ထောက်ပံ့ everywhere else.,Claude
+798,L2,4,အပါင်း,အပေါင်း,No ေ is printed.,Claude
+806,L2,1,ရေးရှု,ရှေးရှု,The first ရ is printed without the sign ှ.,Claude
+807,L3,5,သကဒါမိမဂ်,သကဒါဂါမိမဂ်,No ဂါ is printed.,Claude
+808,L2,5,(ပ),(ပု),The sign ု is not printed.,Claude
+817,L3,4,ပျက်ရယ်,ပြက်ရယ်,The sign ျ is clearly printed; the next entry has ပြက်ရယ်ပြု at 817:L3:7.,Claude
+819,L1,8,(ဌ ဝယ်,(ဋ္ဌ ဝယ်,"printed so; probably ဋ္ဌ, the sign of the commentary",Claude
+819,L2,7,လွှမ်းမို း,လွှမ်းမိုး ,printed so; a space inside the word,Claude
+824,L1,4,သနိဒဿနနတ္တိက,သနိဒဿနတ္တိက,"Headword, clearly printed with two န.",Claude
+827,L2,4,လောင်းကျွမ်း,လောင်ကျွမ်း,The sign း is clearly printed; the next word has လောင်.,Claude
+827,R1,3,နိဠိနိကာ,နိဠီနိကာ,A plain ိ stands over ဠ in the print.,Claude
+831,L1,7,ဂိမာန,ဝိမာန,"The first letter is open at the foot, a clear ဂ.",Claude
+831,L1,9,"ကိုယ်, စိတ်","ကိုယ်, နှုတ်","စိတ် is clearly printed; the headword has vāca and the gloss goes on with ကာယကံ, ဝစီကံ.",Claude
+837,L3,2,ခန္တာအစဉ်,ခန္ဓာအစဉ်,တ is clearly printed under န.,Claude
+842,L2,8,ကုန်လုံ,ကုံလုံ,န် is clearly printed.,Claude
+843,L2,9,သန္တဲပဏီတဘာဝ,သန္တပဏီတဘာဝ,printed so; a sign ဲ too many,Claude
+844,R2,8,ငြိမ်အေး,ငြိမ်းအေး,No း is printed after ငြိမ်.,Claude
+854,L3,8,ကုန်လှုပ်,တုန်လှုပ်,"The line is damaged at its beginning, but က is open at the foot of its left part and can be read.",Claude
+860,R2,3,သဘာ,သဘော,No ေ is printed.,Claude
+862,R3,6,ကူမြောက်စေ,ကူးမြောက်စေ,No း is printed.,Claude
+866,L3,4,ရသေ း,ရသေး,printed so; a space inside the word,Claude
+869,L3,9,(ထီန),(ထီ၊ န),The mark ၊ is not printed.,Claude
+869,R2,9,ဿန္တိ,ဿန္တိ ],The closing bracket of the word division is not printed.,Claude
+874,L2,9,ရှင်မဟာကဿ,ရှင်မဟာကဿပ,No ပ is printed.,Claude
+882,R3,7,လျော်တေ,လျှော်တေ,Printed without the sign ှ; 832:R1:1 has လျှော်တေ.,Claude
+887,L3,1,နန်သစ်,နန်းသစ်,No း is printed after နန်.,Claude
+895,L2,5,] သံ,[ သံ,A closing bracket is printed where the word division begins.,Claude
+902,R3,7,ဥပသကာ,ဥပါသကာ,No ါ is printed.,Claude
+903,L2,9,သံဓ္မာတိ-သံ။ [,သံဓ္မာတိ-သံ။ ],An opening bracket is printed where the word division ends.,Claude
+908,R3,9,သာဓာရယတိ,သံဓာရယတိ,Clearly printed this way; the Sanskrit form with the prefix saṃ is meant.,Claude
+913,R2,6,သန္မိ,သန္ဓိ,Clearly printed with မ; the headword သန္ဓိ is quoted.,Claude
+916,L2,4,ခိုးသသူ,ခိုးသောသူ,Two သ are clearly printed and no ော between them.,Claude
+918,R1,9,ခါထွက်,ခါတွက်,ထ is clearly printed.,Claude
+922,R3,2,တတ်ဆင်,ဝတ်ဆင်,The first letter is clearly တ.,Claude
